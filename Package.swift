@@ -191,6 +191,7 @@ let package = Package(
         .process("Resources/Feeds/https-www-waitingforreview-com-rss.feed"),
         .process("Resources/Feeds/https-www-groovelectric-com-groovelectric-xml.feed"),
         .process("Resources/Feeds/https-www-podrunner-com-podrunner-xml.feed"),
+        .process("Resources/Feeds/https-feeds-listennotes-com-listen-the-pod-luck-club-RV5g9NISeoB-rss.feed"),
       ]
     )
   ]
