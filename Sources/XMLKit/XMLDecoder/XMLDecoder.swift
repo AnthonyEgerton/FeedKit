@@ -228,7 +228,8 @@ class _XMLDecoder: Decoder {
   ///   missing.
   func decodeIfPresent<T: LosslessStringConvertible>(_ node: XMLNode, as type: T.Type, for key: some CodingKey) throws -> T? {
     guard
-      let child = node.child(for: key.stringValue),
+      let children = node.children,
+      let child = children.first(where: { $0.name == key.stringValue && $0.text != nil }),
       let text = child.text
     else {
       throw DecodingError.dataCorrupted(.init(
