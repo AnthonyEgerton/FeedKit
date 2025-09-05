@@ -78,6 +78,8 @@ class XMLKeyedDecodingContainer<Key: CodingKey>: KeyedDecodingContainerProtocol 
 
   func decode(_ type: Bool.Type, forKey key: Key) throws -> Bool { try decoder.decode(node, as: type, for: key) }
 
+  func decodeIfPresent(_ type: Bool.Type, forKey key: Key) throws -> Bool? { try decodeIfPresent(node, as: type, for: key) }
+
   // MARK: - String
   func decode(_ type: String.Type, forKey key: Key) throws -> String {
     if key.stringValue == "@text" {
@@ -119,6 +121,9 @@ class XMLKeyedDecodingContainer<Key: CodingKey>: KeyedDecodingContainerProtocol 
 
   func decode(_ type: Float.Type, forKey key: Key) throws -> Float { try decoder.decode(node, as: type, for: key) }
   func decode(_ type: Double.Type, forKey key: Key) throws -> Double { try decoder.decode(node, as: type, for: key) }
+
+  func decodeIfPresent(_ type: Float.Type, forKey key: Key) throws -> Float? { try decodeIfPresent(node, as: type, for: key) }
+  func decodeIfPresent(_ type: Double.Type, forKey key: Key) throws -> Double? { try decodeIfPresent(node, as: type, for: key) }
 
   // MARK: - Type
 

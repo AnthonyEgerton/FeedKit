@@ -171,13 +171,29 @@ class _XMLDecoder: Decoder {
   /// - Returns: A decoded value of the specified type.
   /// - Throws: An error if the text is nil or conversion fails.
   func decode<T: LosslessStringConvertible>(_ node: XMLNode, as type: T.Type) throws -> T {
-    guard let text = node.text, let value = T(text) else {
+    guard let value = try decodeIfPresent(node, as: type) else {
       throw DecodingError.valueNotFound(type, .init(
         codingPath: codingPath,
         debugDescription: "Expected text but found nil"
       ))
     }
     return value
+  }
+
+  /// Decodes an `XMLNode` into an optional `LosslessStringConvertible` type.
+  /// - Parameters:
+  ///   - element: The XML element to decode.
+  ///   - type: The type to decode the element as.
+  /// - Returns: An optional decoded value of the specified type. If the value cannot be converted it returns nil.
+  /// - Throws: An error if the text is nil.
+  func decodeIfPresent<T: LosslessStringConvertible>(_ node: XMLNode, as type: T.Type) throws -> T? {
+    guard let text = node.text else {
+      throw DecodingError.valueNotFound(type, .init(
+        codingPath: codingPath,
+        debugDescription: "Expected text but found nil"
+      ))
+    }
+    return T(text)
   }
 
   /// Decodes an `XMLNode` into a `LosslessStringConvertible` type.
@@ -220,7 +236,6 @@ class _XMLDecoder: Decoder {
         debugDescription: "Failed to decode \(type) value from key: \(key.stringValue)"
       ))
     }
-    let value = T(text)
-    return value
+    return T(text)
   }
 }

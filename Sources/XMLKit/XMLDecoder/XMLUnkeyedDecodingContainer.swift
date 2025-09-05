@@ -78,6 +78,9 @@ class XMLUnkeyedDecodingContainer: UnkeyedDecodingContainer {
   func decode(_ type: Float.Type) throws -> Float { try decoder.decode(node, as: type) }
   func decode(_ type: Double.Type) throws -> Double { try decoder.decode(node, as: type) }
 
+  func decodeIfPresent(_ type: Float.Type) throws -> Float? { try decoder.decodeIfPresent(node, as: type) }
+  func decodeIfPresent(_ type: Double.Type) throws -> Double? { try decoder.decodeIfPresent(node, as: type) }
+
   // MARK: - Int
 
   func decode(_ type: Int.Type) throws -> Int { try decoder.decode(node, as: type) }
@@ -85,6 +88,12 @@ class XMLUnkeyedDecodingContainer: UnkeyedDecodingContainer {
   func decode(_ type: Int16.Type) throws -> Int16 { try decoder.decode(node, as: type) }
   func decode(_ type: Int32.Type) throws -> Int32 { try decoder.decode(node, as: type) }
   func decode(_ type: Int64.Type) throws -> Int64 { try decoder.decode(node, as: type) }
+
+  func decodeIfPresent(_ type: Int.Type) throws -> Int? { try decoder.decodeIfPresent(node, as: type) }
+  func decodeIfPresent(_ type: Int8.Type) throws -> Int8? { try decoder.decodeIfPresent(node, as: type) }
+  func decodeIfPresent(_ type: Int16.Type) throws -> Int16? { try decoder.decodeIfPresent(node, as: type) }
+  func decodeIfPresent(_ type: Int32.Type) throws -> Int32? { try decoder.decodeIfPresent(node, as: type) }
+  func decodeIfPresent(_ type: Int64.Type) throws -> Int64? { try decoder.decodeIfPresent(node, as: type) }
 
   // MARK: - Int
 
@@ -94,6 +103,12 @@ class XMLUnkeyedDecodingContainer: UnkeyedDecodingContainer {
   func decode(_ type: UInt32.Type) throws -> UInt32 { try decoder.decode(node, as: type) }
   func decode(_ type: UInt64.Type) throws -> UInt64 { try decoder.decode(node, as: type) }
 
+  func decodeIfPresent(_ type: UInt.Type) throws -> UInt? { try decoder.decodeIfPresent(node, as: type) }
+  func decodeIfPresent(_ type: UInt8.Type) throws -> UInt8? { try decoder.decodeIfPresent(node, as: type) }
+  func decodeIfPresent(_ type: UInt16.Type) throws -> UInt16? { try decoder.decodeIfPresent(node, as: type) }
+  func decodeIfPresent(_ type: UInt32.Type) throws -> UInt32? { try decoder.decodeIfPresent(node, as: type) }
+  func decodeIfPresent(_ type: UInt64.Type) throws -> UInt64? { try decoder.decodeIfPresent(node, as: type) }
+  
   // MARK: - Type
 
   func decode<T>(_ type: T.Type) throws -> T where T: Decodable {
