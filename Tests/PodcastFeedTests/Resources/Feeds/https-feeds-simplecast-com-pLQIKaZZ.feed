@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:media="http://search.yahoo.com/mrss/" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+  <channel>
+    <atom:link href="https://feeds.simplecast.com/pLQIKaZZ" rel="self" title="MP3 Audio" type="application/atom+xml"/>
+    <atom:link href="https://simplecast.superfeedr.com" rel="hub" xmlns="http://www.w3.org/2005/Atom"/>
+    <generator>https://simplecast.com</generator>
+    <title>Work Chat: The podcast that&apos;s about more than just your job</title>
+    <description>Work Chat is a podcast about the humanity behind and in work. We explore the current state of work, what &quot;modern work&quot; or &quot;the future of work&quot; means, how work came to mean what it does today, what it meant in the past, why work sucks so much today, and how we build a society that celebrate the choices we all make to build, do, and create things with other people, teams, and the relationships we build through them.</description>
+    <copyright>2025 Work Right, LLC</copyright>
+    <language>en</language>
+    <pubDate>Thu, 10 Apr 2025 18:42:02 +0000</pubDate>
+    <lastBuildDate>Thu, 10 Apr 2025 19:05:54 +0000</lastBuildDate>
+    <image>
+      <link>https://workchat.fm</link>
+      <title>Work Chat: The podcast that&apos;s about more than just your job</title>
+      <url>https://image.simplecastcdn.com/images/7130af32-b771-4b8e-8750-6e7e3e9aebd7/3c64126e-5004-4141-a4b8-aaa6d5f8b8a3/3000x3000/workchat-artwork.jpg?aid=rss_feed</url>
+    </image>
+    <link>https://workchat.fm</link>
+    <itunes:type>episodic</itunes:type>
+    <itunes:summary>Work Chat is a podcast about the humanity behind and in work. We explore the current state of work, what &quot;modern work&quot; or &quot;the future of work&quot; means, how work came to mean what it does today, what it meant in the past, why work sucks so much today, and how we build a society that celebrate the choices we all make to build, do, and create things with other people, teams, and the relationships we build through them.</itunes:summary>
+    <itunes:author>Bryan Guffey</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://image.simplecastcdn.com/images/7130af32-b771-4b8e-8750-6e7e3e9aebd7/3c64126e-5004-4141-a4b8-aaa6d5f8b8a3/3000x3000/workchat-artwork.jpg?aid=rss_feed"/>
+    <itunes:new-feed-url>https://feeds.simplecast.com/pLQIKaZZ</itunes:new-feed-url>
+    <itunes:keywords>agile, community, future of work, history, modern work, psychology, teams, teamwork, work</itunes:keywords>
+    <itunes:owner>
+      <itunes:name>Bryan Guffey</itunes:name>
+      <itunes:email>bryan@workchat.fm</itunes:email>
+    </itunes:owner>
+    <itunes:category text="Business">
+      <itunes:category text="Careers"/>
+    </itunes:category>
+    <itunes:category text="Society &amp; Culture">
+      <itunes:category text="Relationships"/>
+    </itunes:category>
+    <itunes:category text="Science">
+      <itunes:category text="Social Sciences"/>
+    </itunes:category>
+    <item>
+      <guid isPermaLink="false">498c33fa-2f4a-43d6-936c-5f8785f4a742</guid>
+      <title>Episode 1: John Cutler</title>
+      <description><![CDATA[<ul><li>John's Substack: <a href="https://cutlefish.substack.com/" target="_blank">The Beautiful Mess</a></li><li><a href="https://www.gamedeveloper.com/design/postmortem-cutler-creative-s-i-last-call-i-" target="_blank">Postmortem: Cutler Creative's <i>Last Call</i></a></li><li><a href="https://www.dotwork.com/" target="_blank">Dotwork</a></li><li>Dotwork's <a href="https://www.theuncertaintyproject.org/" target="_blank">Uncertainty Project</a></li><li><a href="https://agilemanifesto.org/" target="_blank">Manifesto for Agile Software Development</a></li><li><a href="https://www.linkedin.com/in/johnpcutler">John's LinkedIn (where he's most active today)</a></li><li><a href="https://en.wikipedia.org/wiki/Viaweb" target="_blank">Viaweb</a></li><li><a href="https://www.atlassian.com/jira" target="_blank">Atlassian Jira</a></li><li><a href="https://www.pdma.org/page/review_principles_pr" target="_blank"><i>The Principles of Product Development Flow</i></a> by Don Reinertsen</li><li><a href="https://stratechery.com/" target="_blank">Stratechery</a> by Ben Thompson</li></ul>
+<p><p>You can send feedback to <a href="mailto:feedback@workchat.fm" target="_blank">feedback@workchat.fm</a></p><p>&nbsp;</p><p>You can find Bryan on social at the following locations:</p><ul><li>LinkedIn: <a href="https://www.linkedin.com/in/bguffey" target="_blank">https://www.linkedin.com/in/bguffey</a></li><li>Bluesky: <a href="https://bsky.app/profile/chaosgreml.in" target="_blank">https://bsky.app/profile/chaosgreml.in</a></li></ul></p>]]></description>
+      <pubDate>Thu, 10 Apr 2025 18:42:02 +0000</pubDate>
+      <author>bryan@workchat.fm (John Cutler, Bryan Guffey)</author>
+      <link>https://workchat.fm/episodes/work-chat-001-john-cutler-cocKwFRN</link>
+      <content:encoded><![CDATA[<ul><li>John's Substack: <a href="https://cutlefish.substack.com/" target="_blank">The Beautiful Mess</a></li><li><a href="https://www.gamedeveloper.com/design/postmortem-cutler-creative-s-i-last-call-i-" target="_blank">Postmortem: Cutler Creative's <i>Last Call</i></a></li><li><a href="https://www.dotwork.com/" target="_blank">Dotwork</a></li><li>Dotwork's <a href="https://www.theuncertaintyproject.org/" target="_blank">Uncertainty Project</a></li><li><a href="https://agilemanifesto.org/" target="_blank">Manifesto for Agile Software Development</a></li><li><a href="https://www.linkedin.com/in/johnpcutler">John's LinkedIn (where he's most active today)</a></li><li><a href="https://en.wikipedia.org/wiki/Viaweb" target="_blank">Viaweb</a></li><li><a href="https://www.atlassian.com/jira" target="_blank">Atlassian Jira</a></li><li><a href="https://www.pdma.org/page/review_principles_pr" target="_blank"><i>The Principles of Product Development Flow</i></a> by Don Reinertsen</li><li><a href="https://stratechery.com/" target="_blank">Stratechery</a> by Ben Thompson</li></ul>
+<p><p>You can send feedback to <a href="mailto:feedback@workchat.fm" target="_blank">feedback@workchat.fm</a></p><p>&nbsp;</p><p>You can find Bryan on social at the following locations:</p><ul><li>LinkedIn: <a href="https://www.linkedin.com/in/bguffey" target="_blank">https://www.linkedin.com/in/bguffey</a></li><li>Bluesky: <a href="https://bsky.app/profile/chaosgreml.in" target="_blank">https://bsky.app/profile/chaosgreml.in</a></li></ul></p>]]></content:encoded>
+      <enclosure length="54169383" type="audio/mpeg" url="https://cdn.simplecast.com/audio/467d48fe-579a-41af-a6c2-90700f832322/episodes/f811c1b8-304d-4b1d-b46a-508b3d83f844/audio/958de916-0a5d-4e71-8a55-40ca7c33655a/default_tc.mp3?aid=rss_feed&amp;feed=pLQIKaZZ"/>
+      <itunes:title>Episode 1: John Cutler</itunes:title>
+      <itunes:author>John Cutler, Bryan Guffey</itunes:author>
+      <itunes:duration>00:56:14</itunes:duration>
+      <itunes:summary>In this inaugural episode of Work Chat, host Bryan Guffey sits down with John Cutler, currently the head of product at DotWork. They explore John&apos;s non-traditional career path from video game development to product management, discussing how the field evolved alongside him. The conversation dives deep into organizational dynamics, the nature of trust within companies, and how product operations fundamentally relates to company management. John and Bryan share insights on creating effective teams, the importance of limiting work in progress, and how to foster environments where honest feedback and improvement can thrive. They reflect on the challenges of modern work environments, particularly in a post-pandemic world, and suggest that building trust-centered &quot;pods&quot; of 30-50 people might be the most realistic way to create positive change in organizations.</itunes:summary>
+      <itunes:subtitle>In this inaugural episode of Work Chat, host Bryan Guffey sits down with John Cutler, currently the head of product at DotWork. They explore John&apos;s non-traditional career path from video game development to product management, discussing how the field evolved alongside him. The conversation dives deep into organizational dynamics, the nature of trust within companies, and how product operations fundamentally relates to company management. John and Bryan share insights on creating effective teams, the importance of limiting work in progress, and how to foster environments where honest feedback and improvement can thrive. They reflect on the challenges of modern work environments, particularly in a post-pandemic world, and suggest that building trust-centered &quot;pods&quot; of 30-50 people might be the most realistic way to create positive change in organizations.</itunes:subtitle>
+      <itunes:keywords>workplace transformation, leadership, team dynamics, professional identity, organizational design, feedback systems, post-pandemic workplace, technology evolution, career transitions, product operations, silicon valley, company values, limiting work in progress, agile methodologies, product management, work culture, trust in teams, knowledge work, remote work, organizational change</itunes:keywords>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>1</itunes:episode>
+    </item>
+  </channel>
+</rss>

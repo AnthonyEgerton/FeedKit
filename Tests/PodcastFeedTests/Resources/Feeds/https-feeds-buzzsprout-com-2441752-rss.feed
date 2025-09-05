@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<?xml-stylesheet href="https://feeds.buzzsprout.com/styles.xsl" type="text/xsl"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:psc="http://podlove.org/simple-chapters" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <atom:link href="https://feeds.buzzsprout.com/2441752.rss" rel="self" type="application/rss+xml" />
+  <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" xmlns="http://www.w3.org/2005/Atom" />
+  <title>focustrap - digital accessibility podcast</title>
+
+  <lastBuildDate>Fri, 29 Aug 2025 08:05:22 +0200</lastBuildDate>
+  <link>https://focusring.io/podcast-focustrap</link>
+  <language>en-us</language>
+  <copyright>© 2025 focustrap - digital accessibility podcast</copyright>
+  <podcast:locked>yes</podcast:locked>
+    <podcast:guid>374325ae-2825-5f6c-8bde-891b109102cb</podcast:guid>
+  <itunes:author>focusring.io</itunes:author>
+  <itunes:type>episodic</itunes:type>
+  <itunes:explicit>false</itunes:explicit>
+  <description><![CDATA[<p>focustrap is podcast dedicated to digital accessibility. Our mission is to share knowledge, experiences, and insights that help create a more inclusive digital world, while also exploring the technical approaches that make it possible.</p>]]></description>
+  <generator>Buzzsprout (https://www.buzzsprout.com)</generator>
+  <itunes:keywords>digital inclusion, digital accessibility, a11y, WCAG, accessibility, focustrap, focusring.io</itunes:keywords>
+  <itunes:owner>
+    <itunes:name>focusring.io</itunes:name>
+  </itunes:owner>
+  <image>
+     <url>https://storage.buzzsprout.com/6oifuol01ey50jldds52lget2l1q?.jpg</url>
+     <title>focustrap - digital accessibility podcast</title>
+     <link>https://focusring.io/podcast-focustrap</link>
+  </image>
+  <itunes:image href="https://storage.buzzsprout.com/6oifuol01ey50jldds52lget2l1q?.jpg" />
+  <itunes:category text="Technology" />
+  <podcast:person role="host" href="https://www.timdamen.blog/" img="https://storage.buzzsprout.com/0dnumly54s18jotqlw6vleo65an7">Tim Damen</podcast:person>
+  <item>
+    <itunes:title>Accessibility by design | #11 Dean Birkett</itunes:title>
+    <title>Accessibility by design | #11 Dean Birkett</title>
+    <itunes:summary><![CDATA[Send us a text Dean Birkett and Tim Damen discuss the role of consultancy and how to empower internal teams through training. Real-world examples illustrate the impact of accessibility on individuals, while the discussion also explores the future of accessibility technology, the maturity levels within organizations, and the influence of AI. The conversation concludes with inspiring messages for accessibility advocates, highlighting the ongoing journey towards inclusive design. Chapters 00:00 ...]]></itunes:summary>
+    <description><![CDATA[<p><a target="_blank" href="https://www.buzzsprout.com/twilio/text_messages/2441752/open_sms">Send us a text</a></p><p>Dean Birkett and Tim Damen discuss the role of consultancy and how to empower internal teams through training. Real-world examples illustrate the impact of accessibility on individuals, while the discussion also explores the future of accessibility technology, the maturity levels within organizations, and the influence of AI. The conversation concludes with inspiring messages for accessibility advocates, highlighting the ongoing journey towards inclusive design.</p><p><b>Chapters</b><br/>00:00 Introduction to Digital Accessibility<br/>00:05 The Journey into Accessibility<br/>02:48 The Role of UX in Accessibility<br/>05:43 Designing for Accessibility<br/>08:55 The Importance of Early Involvement<br/>11:48 Auditing and Continuous Improvement<br/>14:45 Empowering Teams through Training<br/>17:37 Real-World Impact of Accessibility<br/>20:40 Centering Conversations on People<br/>23:39 Future Opportunities in Accessibility<br/>26:15 The Importance of Personal Experience in Accessibility<br/>27:45 Maturity Levels in Accessibility Practices<br/>29:54 Building a Champions Network for Accessibility<br/>30:55 Evolving Conversations in Accessibility<br/>32:21 Incorporating Accessibility by Design<br/>32:50 Framing Accessibility Discussions<br/>35:13 Connecting with Users for Testing<br/>38:28 Trends and Challenges in Accessibility<br/>46:06 Inspiring Messages for Accessibility Advocates<br/><br/></p><p><b>Follow us:<br/></b><a href='https://focusring.io/podcast-focustrap'>focusring.io/podcast-focustrap</a><br/><br/><a href='https://www.linkedin.com/company/focusring'>Linkedin</a><br/><br/><a href='https://x.com/focusring_io'>Twitter</a></p>]]></description>
+    <content:encoded><![CDATA[<p><a target="_blank" href="https://www.buzzsprout.com/twilio/text_messages/2441752/open_sms">Send us a text</a></p><p>Dean Birkett and Tim Damen discuss the role of consultancy and how to empower internal teams through training. Real-world examples illustrate the impact of accessibility on individuals, while the discussion also explores the future of accessibility technology, the maturity levels within organizations, and the influence of AI. The conversation concludes with inspiring messages for accessibility advocates, highlighting the ongoing journey towards inclusive design.</p><p><b>Chapters</b><br/>00:00 Introduction to Digital Accessibility<br/>00:05 The Journey into Accessibility<br/>02:48 The Role of UX in Accessibility<br/>05:43 Designing for Accessibility<br/>08:55 The Importance of Early Involvement<br/>11:48 Auditing and Continuous Improvement<br/>14:45 Empowering Teams through Training<br/>17:37 Real-World Impact of Accessibility<br/>20:40 Centering Conversations on People<br/>23:39 Future Opportunities in Accessibility<br/>26:15 The Importance of Personal Experience in Accessibility<br/>27:45 Maturity Levels in Accessibility Practices<br/>29:54 Building a Champions Network for Accessibility<br/>30:55 Evolving Conversations in Accessibility<br/>32:21 Incorporating Accessibility by Design<br/>32:50 Framing Accessibility Discussions<br/>35:13 Connecting with Users for Testing<br/>38:28 Trends and Challenges in Accessibility<br/>46:06 Inspiring Messages for Accessibility Advocates<br/><br/></p><p><b>Follow us:<br/></b><a href='https://focusring.io/podcast-focustrap'>focusring.io/podcast-focustrap</a><br/><br/><a href='https://www.linkedin.com/company/focusring'>Linkedin</a><br/><br/><a href='https://x.com/focusring_io'>Twitter</a></p>]]></content:encoded>
+    <itunes:author>focusring.io</itunes:author>
+    <enclosure url="https://www.buzzsprout.com/2441752/episodes/17748274-accessibility-by-design-11-dean-birkett.mp3" length="36171056" type="audio/mpeg" />
+    <guid isPermaLink="false">Buzzsprout-17748274</guid>
+    <pubDate>Fri, 29 Aug 2025 08:00:00 +0200</pubDate>
+    <podcast:transcript url="https://www.buzzsprout.com/2441752/17748274/transcript" type="text/html" />
+    <podcast:transcript url="https://www.buzzsprout.com/2441752/17748274/transcript.json" type="application/json" />
+    <podcast:transcript url="https://www.buzzsprout.com/2441752/17748274/transcript.vtt" type="text/vtt" />
+    <itunes:duration>3010</itunes:duration>
+    <itunes:keywords>Keywords  accessibility, UX design, project management, automation, user research, training, technology, digital inclusion, AI, consultancy</itunes:keywords>
+    <itunes:season>2</itunes:season>
+    <itunes:episode>11</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>Accessibility perspective of a person with blindness | #10 Rik Wouters</itunes:title>
+    <title>Accessibility perspective of a person with blindness | #10 Rik Wouters</title>
+    <itunes:summary><![CDATA[Send us a text In this conversation, Rik Wouters, Expert by Experience Digital Inclusion at Bureau EDDI, discusses the importance of digital accessibility for everyone, particularly for individuals with disabilities. He emphasizes the role of assistive technologies, the significance of the WCAG guidelines, and the challenges posed by legacy systems. The discussion also covers the need for user-centric design, the importance of feedback, and the future of inclusive design. 00:00: Introduction ...]]></itunes:summary>
+    <description><![CDATA[<p><a target="_blank" href="https://www.buzzsprout.com/twilio/text_messages/2441752/open_sms">Send us a text</a></p><p>In this conversation, Rik Wouters, Expert by Experience Digital Inclusion at Bureau EDDI, discusses the importance of digital accessibility for everyone, particularly for individuals with disabilities. He emphasizes the role of assistive technologies, the significance of the WCAG guidelines, and the challenges posed by legacy systems. The discussion also covers the need for user-centric design, the importance of feedback, and the future of inclusive design.</p><ul><li>00:00: Introduction to Digital Accessibility</li><li>02:47: Understanding Digital Accessibility</li><li>05:45: The Evolution of Accessibility Technology</li><li>08:51: Challenges in Digital Accessibility</li><li>11:45: The Role of WCAG Guidelines</li><li>14:47: The Impact of User Experience on Accessibility</li><li>17:53: The Future of Digital Accessibility</li><li>20:42: Conclusion and Final Thoughts</li><li>23:19: The Shift to Self-Service Banking</li><li>27:22: Consistency in User Experience</li><li>31:14: Accessibility Challenges in Development</li><li>35:25: The Importance of User Feedback</li><li>39:27: Inclusive Design Practices</li><li>43:26: Engaging Users in the Development Process</li></ul><p><b>Follow us:<br/></b><a href='https://focusring.io/podcast-focustrap'>focusring.io/podcast-focustrap</a><br/><br/><a href='https://www.linkedin.com/company/focusring'>Linkedin</a><br/><br/><a href='https://x.com/focusring_io'>Twitter</a></p>]]></description>
+    <content:encoded><![CDATA[<p><a target="_blank" href="https://www.buzzsprout.com/twilio/text_messages/2441752/open_sms">Send us a text</a></p><p>In this conversation, Rik Wouters, Expert by Experience Digital Inclusion at Bureau EDDI, discusses the importance of digital accessibility for everyone, particularly for individuals with disabilities. He emphasizes the role of assistive technologies, the significance of the WCAG guidelines, and the challenges posed by legacy systems. The discussion also covers the need for user-centric design, the importance of feedback, and the future of inclusive design.</p><ul><li>00:00: Introduction to Digital Accessibility</li><li>02:47: Understanding Digital Accessibility</li><li>05:45: The Evolution of Accessibility Technology</li><li>08:51: Challenges in Digital Accessibility</li><li>11:45: The Role of WCAG Guidelines</li><li>14:47: The Impact of User Experience on Accessibility</li><li>17:53: The Future of Digital Accessibility</li><li>20:42: Conclusion and Final Thoughts</li><li>23:19: The Shift to Self-Service Banking</li><li>27:22: Consistency in User Experience</li><li>31:14: Accessibility Challenges in Development</li><li>35:25: The Importance of User Feedback</li><li>39:27: Inclusive Design Practices</li><li>43:26: Engaging Users in the Development Process</li></ul><p><b>Follow us:<br/></b><a href='https://focusring.io/podcast-focustrap'>focusring.io/podcast-focustrap</a><br/><br/><a href='https://www.linkedin.com/company/focusring'>Linkedin</a><br/><br/><a href='https://x.com/focusring_io'>Twitter</a></p>]]></content:encoded>
+    <itunes:author>focusring.io</itunes:author>
+    <enclosure url="https://www.buzzsprout.com/2441752/episodes/17623179-accessibility-perspective-of-a-person-with-blindness-10-rik-wouters.mp3" length="34994348" type="audio/mpeg" />
+    <guid isPermaLink="false">Buzzsprout-17623179</guid>
+    <pubDate>Wed, 06 Aug 2025 09:00:00 +0200</pubDate>
+    <itunes:duration>2912</itunes:duration>
+    <itunes:keywords>WCAG, focusring, focustrap, digital accessibility, a11y, web development</itunes:keywords>
+    <itunes:season>2</itunes:season>
+    <itunes:episode>10</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>Accessibility Leadership | #9 Anuradha Kumari</itunes:title>
+    <title>Accessibility Leadership | #9 Anuradha Kumari</title>
+    <itunes:summary><![CDATA[Send us a text In this conversation, Tim Damen and Anuradha Kumari discuss the importance of accessibility in web development, sharing their personal journeys and insights on fostering an inclusive culture within organizations. They emphasize the need for awareness, education, and collaboration among teams to ensure that accessibility is prioritized in all aspects of product development. The discussion also highlights the significance of user testing, feedback, and the role of leadership in a...]]></itunes:summary>
+    <description><![CDATA[<p><a target="_blank" href="https://www.buzzsprout.com/twilio/text_messages/2441752/open_sms">Send us a text</a></p><p>In this conversation, Tim Damen and Anuradha Kumari discuss the importance of accessibility in web development, sharing their personal journeys and insights on fostering an inclusive culture within organizations. They emphasize the need for awareness, education, and collaboration among teams to ensure that accessibility is prioritized in all aspects of product development. The discussion also highlights the significance of user testing, feedback, and the role of leadership in advocating for accessibility. Anuradha shares her experiences in engaging stakeholders and the importance of integrating accessibility into the development process, while Tim emphasizes the need for tools and resources to support these efforts. Together, they envision a future where accessibility is a standard practice in the industry, not just a compliance requirement.</p><p><b>Follow us:<br/></b><a href='https://focusring.io/podcast-focustrap'>focusring.io/podcast-focustrap</a><br/><br/><a href='https://www.linkedin.com/company/focusring'>Linkedin</a><br/><br/><a href='https://x.com/focusring_io'>Twitter</a></p>]]></description>
+    <content:encoded><![CDATA[<p><a target="_blank" href="https://www.buzzsprout.com/twilio/text_messages/2441752/open_sms">Send us a text</a></p><p>In this conversation, Tim Damen and Anuradha Kumari discuss the importance of accessibility in web development, sharing their personal journeys and insights on fostering an inclusive culture within organizations. They emphasize the need for awareness, education, and collaboration among teams to ensure that accessibility is prioritized in all aspects of product development. The discussion also highlights the significance of user testing, feedback, and the role of leadership in advocating for accessibility. Anuradha shares her experiences in engaging stakeholders and the importance of integrating accessibility into the development process, while Tim emphasizes the need for tools and resources to support these efforts. Together, they envision a future where accessibility is a standard practice in the industry, not just a compliance requirement.</p><p><b>Follow us:<br/></b><a href='https://focusring.io/podcast-focustrap'>focusring.io/podcast-focustrap</a><br/><br/><a href='https://www.linkedin.com/company/focusring'>Linkedin</a><br/><br/><a href='https://x.com/focusring_io'>Twitter</a></p>]]></content:encoded>
+    <itunes:author>focusring.io</itunes:author>
+    <enclosure url="https://www.buzzsprout.com/2441752/episodes/17157419-accessibility-leadership-9-anuradha-kumari.mp3" length="39546187" type="audio/mpeg" />
+    <guid isPermaLink="false">Buzzsprout-17157419</guid>
+    <pubDate>Wed, 14 May 2025 12:00:00 +0200</pubDate>
+    <itunes:duration>3291</itunes:duration>
+    <itunes:keywords>WCAG, focusring, focustrap, digital accessibility, a11y, web development</itunes:keywords>
+    <itunes:season>1</itunes:season>
+    <itunes:episode>9</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>Accessibility Advocacy, Automation and Best Practices | #8 Quintin Balsdon</itunes:title>
+    <title>Accessibility Advocacy, Automation and Best Practices | #8 Quintin Balsdon</title>
+    <itunes:summary><![CDATA[Send us a text In this episode of Focus Trap, Tim Damen speaks with Quinten Balsdon, a technology advocate, about the importance of digital accessibility. They discuss Quinten's journey into accessibility advocacy, the challenges faced in developing accessible applications, and the role of engineers in creating inclusive technology. The conversation also touches on the future of accessibility, particularly in relation to AI, and the need for collaboration and training within engineering teams...]]></itunes:summary>
+    <description><![CDATA[<p><a target="_blank" href="https://www.buzzsprout.com/twilio/text_messages/2441752/open_sms">Send us a text</a></p><p>In this episode of Focus Trap, Tim Damen speaks with Quinten Balsdon, a technology advocate, about the importance of digital accessibility. They discuss Quinten&apos;s journey into accessibility advocacy, the challenges faced in developing accessible applications, and the role of engineers in creating inclusive technology. The conversation also touches on the future of accessibility, particularly in relation to AI, and the need for collaboration and training within engineering teams to ensure that accessibility is integrated into every stage of the development process.</p><p><b>Follow us:<br/></b><a href='https://focusring.io/podcast-focustrap'>focusring.io/podcast-focustrap</a><br/><br/><a href='https://www.linkedin.com/company/focusring'>Linkedin</a><br/><br/><a href='https://x.com/focusring_io'>Twitter</a></p>]]></description>
+    <content:encoded><![CDATA[<p><a target="_blank" href="https://www.buzzsprout.com/twilio/text_messages/2441752/open_sms">Send us a text</a></p><p>In this episode of Focus Trap, Tim Damen speaks with Quinten Balsdon, a technology advocate, about the importance of digital accessibility. They discuss Quinten&apos;s journey into accessibility advocacy, the challenges faced in developing accessible applications, and the role of engineers in creating inclusive technology. The conversation also touches on the future of accessibility, particularly in relation to AI, and the need for collaboration and training within engineering teams to ensure that accessibility is integrated into every stage of the development process.</p><p><b>Follow us:<br/></b><a href='https://focusring.io/podcast-focustrap'>focusring.io/podcast-focustrap</a><br/><br/><a href='https://www.linkedin.com/company/focusring'>Linkedin</a><br/><br/><a href='https://x.com/focusring_io'>Twitter</a></p>]]></content:encoded>
+    <itunes:author>focusring.io</itunes:author>
+    <enclosure url="https://www.buzzsprout.com/2441752/episodes/17025988-accessibility-advocacy-automation-and-best-practices-8-quintin-balsdon.mp3" length="40554676" type="audio/mpeg" />
+    <guid isPermaLink="false">Buzzsprout-17025988</guid>
+    <pubDate>Wed, 23 Apr 2025 07:00:00 +0200</pubDate>
+    <itunes:duration>3375</itunes:duration>
+    <itunes:keywords>WCAG, focusring, focustrap, digital accessibility, a11y, web development</itunes:keywords>
+    <itunes:season>1</itunes:season>
+    <itunes:episode>8</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>Managing Accessibility in Web Development | #7 Joran Quinten</itunes:title>
+    <title>Managing Accessibility in Web Development | #7 Joran Quinten</title>
+    <itunes:summary><![CDATA[Send us a text In this episode of focustrap, Tim Damen and Joran Quinten discuss the importance of accessibility in web development, sharing personal and organizational successes in improving accessibility standards. They delve into Joran's experience writing a book on web applications, the challenges of balancing accessibility with security, and the role of design systems in fostering inclusivity. The conversation also touches on the impact of legislation like the European Accessibility Act ...]]></itunes:summary>
+    <description><![CDATA[<p><a target="_blank" href="https://www.buzzsprout.com/twilio/text_messages/2441752/open_sms">Send us a text</a></p><p>In this episode of focustrap, Tim Damen and Joran Quinten discuss the importance of accessibility in web development, sharing personal and organizational successes in improving accessibility standards. They delve into Joran&apos;s experience writing a book on web applications, the challenges of balancing accessibility with security, and the role of design systems in fostering inclusivity. The conversation also touches on the impact of legislation like the European Accessibility Act (EAA) and the importance of user testing with individuals who have disabilities. As Joran transitions into a management role, he reflects on the importance of staying updated with technology trends and the ongoing challenges of ensuring accessibility in software development.</p><p><b>Follow us:<br/></b><a href='https://focusring.io/podcast-focustrap'>focusring.io/podcast-focustrap</a><br/><br/><a href='https://www.linkedin.com/company/focusring'>Linkedin</a><br/><br/><a href='https://x.com/focusring_io'>Twitter</a></p>]]></description>
+    <content:encoded><![CDATA[<p><a target="_blank" href="https://www.buzzsprout.com/twilio/text_messages/2441752/open_sms">Send us a text</a></p><p>In this episode of focustrap, Tim Damen and Joran Quinten discuss the importance of accessibility in web development, sharing personal and organizational successes in improving accessibility standards. They delve into Joran&apos;s experience writing a book on web applications, the challenges of balancing accessibility with security, and the role of design systems in fostering inclusivity. The conversation also touches on the impact of legislation like the European Accessibility Act (EAA) and the importance of user testing with individuals who have disabilities. As Joran transitions into a management role, he reflects on the importance of staying updated with technology trends and the ongoing challenges of ensuring accessibility in software development.</p><p><b>Follow us:<br/></b><a href='https://focusring.io/podcast-focustrap'>focusring.io/podcast-focustrap</a><br/><br/><a href='https://www.linkedin.com/company/focusring'>Linkedin</a><br/><br/><a href='https://x.com/focusring_io'>Twitter</a></p>]]></content:encoded>
+    <itunes:author>focusring.io</itunes:author>
+    <enclosure url="https://www.buzzsprout.com/2441752/episodes/16943766-managing-accessibility-in-web-development-7-joran-quinten.mp3" length="42440166" type="audio/mpeg" />
+    <guid isPermaLink="false">Buzzsprout-16943766</guid>
+    <pubDate>Wed, 09 Apr 2025 11:00:00 +0200</pubDate>
+    <itunes:duration>3532</itunes:duration>
+    <itunes:keywords>WCAG, focusring, focustrap, digital accessibility, a11y, web development</itunes:keywords>
+    <itunes:season>1</itunes:season>
+    <itunes:episode>7</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>Automating accessibility testing with Abra and facilitating standards at W3C | #6 Jan Jaap de Groot</itunes:title>
+    <title>Automating accessibility testing with Abra and facilitating standards at W3C | #6 Jan Jaap de Groot</title>
+    <itunes:summary><![CDATA[Send us a text In this episode of focustrap, Tim Damen speaks with Jan Jaap de Groot, a prominent figure in digital accessibility. They discuss Jan Jaap's journey into the field, the mission of the Foundation Apt, and the importance of accessibility in app development. The conversation covers various topics, including the differences between Android and iOS accessibility, the role of the Mobile Accessibility Task Force, and the challenges faced in creating accessibility standards. They also d...]]></itunes:summary>
+    <description><![CDATA[<p><a target="_blank" href="https://www.buzzsprout.com/twilio/text_messages/2441752/open_sms">Send us a text</a></p><p>In this episode of focustrap, Tim Damen speaks with Jan Jaap de Groot, a prominent figure in digital accessibility. They discuss Jan Jaap&apos;s journey into the field, the mission of the Foundation Apt, and the importance of accessibility in app development. The conversation covers various topics, including the differences between Android and iOS accessibility, the role of the Mobile Accessibility Task Force, and the challenges faced in creating accessibility standards. They also delve into the future of accessibility with AI, the impact of the European Accessibility Act, and the necessity for companies to integrate accessibility into their development processes. The episode emphasizes the ongoing nature of accessibility work and the importance of user testing and training.</p><p><b>Follow us:<br/></b><a href='https://focusring.io/podcast-focustrap'>focusring.io/podcast-focustrap</a><br/><br/><a href='https://www.linkedin.com/company/focusring'>Linkedin</a><br/><br/><a href='https://x.com/focusring_io'>Twitter</a></p>]]></description>
+    <content:encoded><![CDATA[<p><a target="_blank" href="https://www.buzzsprout.com/twilio/text_messages/2441752/open_sms">Send us a text</a></p><p>In this episode of focustrap, Tim Damen speaks with Jan Jaap de Groot, a prominent figure in digital accessibility. They discuss Jan Jaap&apos;s journey into the field, the mission of the Foundation Apt, and the importance of accessibility in app development. The conversation covers various topics, including the differences between Android and iOS accessibility, the role of the Mobile Accessibility Task Force, and the challenges faced in creating accessibility standards. They also delve into the future of accessibility with AI, the impact of the European Accessibility Act, and the necessity for companies to integrate accessibility into their development processes. The episode emphasizes the ongoing nature of accessibility work and the importance of user testing and training.</p><p><b>Follow us:<br/></b><a href='https://focusring.io/podcast-focustrap'>focusring.io/podcast-focustrap</a><br/><br/><a href='https://www.linkedin.com/company/focusring'>Linkedin</a><br/><br/><a href='https://x.com/focusring_io'>Twitter</a></p>]]></content:encoded>
+    <itunes:author>focusring.io</itunes:author>
+    <enclosure url="https://www.buzzsprout.com/2441752/episodes/16884106-automating-accessibility-testing-with-abra-and-facilitating-standards-at-w3c-6-jan-jaap-de-groot.mp3" length="42978785" type="audio/mpeg" />
+    <guid isPermaLink="false">Buzzsprout-16884106</guid>
+    <pubDate>Mon, 31 Mar 2025 07:00:00 +0200</pubDate>
+    <itunes:duration>3577</itunes:duration>
+    <itunes:keywords>WCAG, focusring, focustrap, digital accessibility, a11y, web development</itunes:keywords>
+    <itunes:season>1</itunes:season>
+    <itunes:episode>6</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>The Journey to Inclusive Design | #5 Emma Dawson</itunes:title>
+    <title>The Journey to Inclusive Design | #5 Emma Dawson</title>
+    <itunes:summary><![CDATA[Send us a text In this conversation, Tim Damen and Emma Dawson explore the significance of digital accessibility, Emma's journey from teaching to web development, and the growing importance of accessibility in the tech industry. They discuss the upcoming European Accessibility Act, strategies for embedding accessibility into organizations, and the role of education and advocacy in creating inclusive digital experiences. Emma shares insights on the challenges and opportunities in the field, em...]]></itunes:summary>
+    <description><![CDATA[<p><a target="_blank" href="https://www.buzzsprout.com/twilio/text_messages/2441752/open_sms">Send us a text</a></p><p>In this conversation, Tim Damen and Emma Dawson explore the significance of digital accessibility, Emma&apos;s journey from teaching to web development, and the growing importance of accessibility in the tech industry. They discuss the upcoming European Accessibility Act, strategies for embedding accessibility into organizations, and the role of education and advocacy in creating inclusive digital experiences. Emma shares insights on the challenges and opportunities in the field, emphasizing the need for a long-term commitment to accessibility.</p><p><b>Follow us:<br/></b><a href='https://focusring.io/podcast-focustrap'>focusring.io/podcast-focustrap</a><br/><br/><a href='https://www.linkedin.com/company/focusring'>Linkedin</a><br/><br/><a href='https://x.com/focusring_io'>Twitter</a></p>]]></description>
+    <content:encoded><![CDATA[<p><a target="_blank" href="https://www.buzzsprout.com/twilio/text_messages/2441752/open_sms">Send us a text</a></p><p>In this conversation, Tim Damen and Emma Dawson explore the significance of digital accessibility, Emma&apos;s journey from teaching to web development, and the growing importance of accessibility in the tech industry. They discuss the upcoming European Accessibility Act, strategies for embedding accessibility into organizations, and the role of education and advocacy in creating inclusive digital experiences. Emma shares insights on the challenges and opportunities in the field, emphasizing the need for a long-term commitment to accessibility.</p><p><b>Follow us:<br/></b><a href='https://focusring.io/podcast-focustrap'>focusring.io/podcast-focustrap</a><br/><br/><a href='https://www.linkedin.com/company/focusring'>Linkedin</a><br/><br/><a href='https://x.com/focusring_io'>Twitter</a></p>]]></content:encoded>
+    <link>https://focusring.io/podcast-focustrap/the-journey-to-inclusive-design-emma-dawson</link>
+    <itunes:author>focusring.io</itunes:author>
+    <enclosure url="https://www.buzzsprout.com/2441752/episodes/16827599-the-journey-to-inclusive-design-5-emma-dawson.mp3" length="34979884" type="audio/mpeg" />
+    <guid isPermaLink="false">Buzzsprout-16827599</guid>
+    <pubDate>Thu, 20 Mar 2025 08:00:00 +0100</pubDate>
+    <itunes:duration>2910</itunes:duration>
+    <itunes:keywords>WCAG, focusring, focustrap, digital accessibility, a11y, web development</itunes:keywords>
+    <itunes:season>1</itunes:season>
+    <itunes:episode>5</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>Stack Overflow&#39;s Accessibility Journey | #4 Giamir Buoncristiani</itunes:title>
+    <title>Stack Overflow&#39;s Accessibility Journey | #4 Giamir Buoncristiani</title>
+    <itunes:summary><![CDATA[Send us a text In this episode, Tim Damen and Giamir Buoncristiani discuss the evolving landscape of digital accessibility, focusing on the initiatives taken by Stack Overflow in 2024. They explore the challenges of color contrast, the importance of automated accessibility testing, and the implications of the European Accessibility Act. Giamir shares insights on measuring accessibility, the role of accessibility champions within teams, and the significance of community involvement in reportin...]]></itunes:summary>
+    <description><![CDATA[<p><a target="_blank" href="https://www.buzzsprout.com/twilio/text_messages/2441752/open_sms">Send us a text</a></p><p>In this episode, Tim Damen and Giamir Buoncristiani discuss the evolving landscape of digital accessibility, focusing on the initiatives taken by Stack Overflow in 2024. They explore the challenges of color contrast, the importance of automated accessibility testing, and the implications of the European Accessibility Act. Giamir shares insights on measuring accessibility, the role of accessibility champions within teams, and the significance of community involvement in reporting accessibility issues. The conversation highlights the proactive steps organizations can take to enhance accessibility and the importance of continuous improvement in this area.</p><p><b>Follow us:<br/></b><a href='https://focusring.io/podcast-focustrap'>focusring.io/podcast-focustrap</a><br/><br/><a href='https://www.linkedin.com/company/focusring'>Linkedin</a><br/><br/><a href='https://x.com/focusring_io'>Twitter</a></p>]]></description>
+    <content:encoded><![CDATA[<p><a target="_blank" href="https://www.buzzsprout.com/twilio/text_messages/2441752/open_sms">Send us a text</a></p><p>In this episode, Tim Damen and Giamir Buoncristiani discuss the evolving landscape of digital accessibility, focusing on the initiatives taken by Stack Overflow in 2024. They explore the challenges of color contrast, the importance of automated accessibility testing, and the implications of the European Accessibility Act. Giamir shares insights on measuring accessibility, the role of accessibility champions within teams, and the significance of community involvement in reporting accessibility issues. The conversation highlights the proactive steps organizations can take to enhance accessibility and the importance of continuous improvement in this area.</p><p><b>Follow us:<br/></b><a href='https://focusring.io/podcast-focustrap'>focusring.io/podcast-focustrap</a><br/><br/><a href='https://www.linkedin.com/company/focusring'>Linkedin</a><br/><br/><a href='https://x.com/focusring_io'>Twitter</a></p>]]></content:encoded>
+    <link>https://focusring.io/podcast-focustrap/accessibility-insights-from-stack-overflow</link>
+    <itunes:author>focusring.io</itunes:author>
+    <enclosure url="https://www.buzzsprout.com/2441752/episodes/16774268-stack-overflow-s-accessibility-journey-4-giamir-buoncristiani.mp3" length="32823247" type="audio/mpeg" />
+    <guid isPermaLink="false">Buzzsprout-16774268</guid>
+    <pubDate>Wed, 12 Mar 2025 09:00:00 +0100</pubDate>
+    <itunes:duration>2731</itunes:duration>
+    <itunes:keywords>WCAG, focusring, focustrap, digital accessibility, a11y, web development</itunes:keywords>
+    <itunes:season>1</itunes:season>
+    <itunes:episode>4</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>The Role of Accessibility in Banking | #3 Bianca Prins</itunes:title>
+    <title>The Role of Accessibility in Banking | #3 Bianca Prins</title>
+    <itunes:summary><![CDATA[Send us a text In this insightful conversation, Tim Damen interviews Bianca Prins, the Global Head of Accessibility at ING, who shares her personal journey into the field of accessibility, driven by her own visual disability. Bianca discusses the importance of integrating accessibility into banking services, emphasizing that it is not just about compliance but about ensuring equality in access to financial products. She highlights the need for a culture of accessibility within organizations, ...]]></itunes:summary>
+    <description><![CDATA[<p><a target="_blank" href="https://www.buzzsprout.com/twilio/text_messages/2441752/open_sms">Send us a text</a></p><p>In this insightful conversation, Tim Damen interviews Bianca Prins, the Global Head of Accessibility at ING, who shares her personal journey into the field of accessibility, driven by her own visual disability. Bianca discusses the importance of integrating accessibility into banking services, emphasizing that it is not just about compliance but about ensuring equality in access to financial products. She highlights the need for a culture of accessibility within organizations, the role of training and awareness, and the challenges of navigating compliance versus true accessibility. Bianca advocates for continuous training and the involvement of all employees in accessibility efforts, stressing that it should be a collective responsibility across all levels of an organization.</p><p><b>Follow us:<br/></b><a href='https://focusring.io/podcast-focustrap'>focusring.io/podcast-focustrap</a><br/><br/><a href='https://www.linkedin.com/company/focusring'>Linkedin</a><br/><br/><a href='https://x.com/focusring_io'>Twitter</a></p>]]></description>
+    <content:encoded><![CDATA[<p><a target="_blank" href="https://www.buzzsprout.com/twilio/text_messages/2441752/open_sms">Send us a text</a></p><p>In this insightful conversation, Tim Damen interviews Bianca Prins, the Global Head of Accessibility at ING, who shares her personal journey into the field of accessibility, driven by her own visual disability. Bianca discusses the importance of integrating accessibility into banking services, emphasizing that it is not just about compliance but about ensuring equality in access to financial products. She highlights the need for a culture of accessibility within organizations, the role of training and awareness, and the challenges of navigating compliance versus true accessibility. Bianca advocates for continuous training and the involvement of all employees in accessibility efforts, stressing that it should be a collective responsibility across all levels of an organization.</p><p><b>Follow us:<br/></b><a href='https://focusring.io/podcast-focustrap'>focusring.io/podcast-focustrap</a><br/><br/><a href='https://www.linkedin.com/company/focusring'>Linkedin</a><br/><br/><a href='https://x.com/focusring_io'>Twitter</a></p>]]></content:encoded>
+    <itunes:author>focusring.io</itunes:author>
+    <enclosure url="https://www.buzzsprout.com/2441752/episodes/16737712-the-role-of-accessibility-in-banking-3-bianca-prins.mp3" length="42065245" type="audio/mpeg" />
+    <guid isPermaLink="false">Buzzsprout-16737712</guid>
+    <pubDate>Wed, 05 Mar 2025 10:00:00 +0100</pubDate>
+    <itunes:duration>3501</itunes:duration>
+    <itunes:keywords>WCAG, focusring.io, focustrap, digital accessibility, a11y, web development</itunes:keywords>
+    <itunes:season>1</itunes:season>
+    <itunes:episode>3</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>Accessibility in Web Development | #2 Martijn Fleurkens</itunes:title>
+    <title>Accessibility in Web Development | #2 Martijn Fleurkens</title>
+    <itunes:summary><![CDATA[Send us a text In this episode, Tim Damen and Martijn Fleurkens discuss the critical importance of accessibility in web development. They explore personal motivations for advocating for accessibility, the role of education, and the impact of legislation on accessibility practices. The conversation emphasizes the need for a mindset shift within organizations, continuous improvement, and the integration of accessibility into the development process. They also highlight the significance of user ...]]></itunes:summary>
+    <description><![CDATA[<p><a target="_blank" href="https://www.buzzsprout.com/twilio/text_messages/2441752/open_sms">Send us a text</a></p><p>In this episode, Tim Damen and Martijn Fleurkens discuss the critical importance of accessibility in web development. They explore personal motivations for advocating for accessibility, the role of education, and the impact of legislation on accessibility practices. The conversation emphasizes the need for a mindset shift within organizations, continuous improvement, and the integration of accessibility into the development process. They also highlight the significance of user testing with diverse groups and the business case for making digital products accessible. The episode concludes with key takeaways and strategies for organizations to enhance their accessibility efforts.</p><p><b>Follow us:<br/></b><a href='https://focusring.io/podcast-focustrap'>focusring.io/podcast-focustrap</a><br/><br/><a href='https://www.linkedin.com/company/focusring'>Linkedin</a><br/><br/><a href='https://x.com/focusring_io'>Twitter</a></p>]]></description>
+    <content:encoded><![CDATA[<p><a target="_blank" href="https://www.buzzsprout.com/twilio/text_messages/2441752/open_sms">Send us a text</a></p><p>In this episode, Tim Damen and Martijn Fleurkens discuss the critical importance of accessibility in web development. They explore personal motivations for advocating for accessibility, the role of education, and the impact of legislation on accessibility practices. The conversation emphasizes the need for a mindset shift within organizations, continuous improvement, and the integration of accessibility into the development process. They also highlight the significance of user testing with diverse groups and the business case for making digital products accessible. The episode concludes with key takeaways and strategies for organizations to enhance their accessibility efforts.</p><p><b>Follow us:<br/></b><a href='https://focusring.io/podcast-focustrap'>focusring.io/podcast-focustrap</a><br/><br/><a href='https://www.linkedin.com/company/focusring'>Linkedin</a><br/><br/><a href='https://x.com/focusring_io'>Twitter</a></p>]]></content:encoded>
+    <itunes:author>focusring.io</itunes:author>
+    <enclosure url="https://www.buzzsprout.com/2441752/episodes/16608916-accessibility-in-web-development-2-martijn-fleurkens.mp3" length="30801978" type="audio/mpeg" />
+    <guid isPermaLink="false">Buzzsprout-16608916</guid>
+    <pubDate>Wed, 12 Feb 2025 11:00:00 +0100</pubDate>
+    <itunes:duration>2562</itunes:duration>
+    <itunes:keywords>WCAG, focusring.io, focustrap, digital accessibility, a11y, web development</itunes:keywords>
+    <itunes:season>1</itunes:season>
+    <itunes:episode>2</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>Unlocking Digital Accessibility: A Conversation with Anastasiia Batarei</itunes:title>
+    <title>Unlocking Digital Accessibility: A Conversation with Anastasiia Batarei</title>
+    <itunes:summary><![CDATA[Send us a text In this conversation, Tim Damen and Anastasiia Batarei discuss the importance of digital accessibility, its impact on user experience, and advocating for inclusive design. Anastasiia shares her journey into accessibility advocacy, highlights her achievements, and discusses the challenges faced in implementing accessibility practices. They explore the role of legislation, trends for 2025, and the importance of certification in the field. The conversation emphasizes the need for ...]]></itunes:summary>
+    <description><![CDATA[<p><a target="_blank" href="https://www.buzzsprout.com/twilio/text_messages/2441752/open_sms">Send us a text</a></p><p>In this conversation, Tim Damen and Anastasiia Batarei discuss the importance of digital accessibility, its impact on user experience, and advocating for inclusive design. Anastasiia shares her journey into accessibility advocacy, highlights her achievements, and discusses the challenges faced in implementing accessibility practices. They explore the role of legislation, trends for 2025, and the importance of certification in the field. The conversation emphasizes the need for continuous education, monitoring, and improvement in accessibility to create a more inclusive digital environment.</p><p><b>Follow us:<br/></b><a href='https://focusring.io/podcast-focustrap'>focusring.io/podcast-focustrap</a><br/><br/><a href='https://www.linkedin.com/company/focusring'>Linkedin</a><br/><br/><a href='https://x.com/focusring_io'>Twitter</a></p>]]></description>
+    <content:encoded><![CDATA[<p><a target="_blank" href="https://www.buzzsprout.com/twilio/text_messages/2441752/open_sms">Send us a text</a></p><p>In this conversation, Tim Damen and Anastasiia Batarei discuss the importance of digital accessibility, its impact on user experience, and advocating for inclusive design. Anastasiia shares her journey into accessibility advocacy, highlights her achievements, and discusses the challenges faced in implementing accessibility practices. They explore the role of legislation, trends for 2025, and the importance of certification in the field. The conversation emphasizes the need for continuous education, monitoring, and improvement in accessibility to create a more inclusive digital environment.</p><p><b>Follow us:<br/></b><a href='https://focusring.io/podcast-focustrap'>focusring.io/podcast-focustrap</a><br/><br/><a href='https://www.linkedin.com/company/focusring'>Linkedin</a><br/><br/><a href='https://x.com/focusring_io'>Twitter</a></p>]]></content:encoded>
+    <link>https://focusring.io/podcast-focustrap</link>
+    <itunes:author>focusring.io</itunes:author>
+    <enclosure url="https://www.buzzsprout.com/2441752/episodes/16517858-unlocking-digital-accessibility-a-conversation-with-anastasiia-batarei.mp3" length="39670059" type="audio/mpeg" />
+    <guid isPermaLink="false">Buzzsprout-16517858</guid>
+    <pubDate>Tue, 28 Jan 2025 15:00:00 +0100</pubDate>
+    <itunes:duration>3301</itunes:duration>
+    <itunes:keywords>WCAG, focusring.io, focustrap, digital accessibility, a11y</itunes:keywords>
+    <itunes:season>1</itunes:season>
+    <itunes:episode>2</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+    <podcast:person role="guest" href="https://www.linkedin.com/in/anastasiia-batarei/" img="https://storage.buzzsprout.com/y3dnhz6z32l1msx1s5yl52pmo6zj">Anastasiia Batarei</podcast:person>
+    <podcast:person role="host" href="https://www.timdamen.blog/" img="https://storage.buzzsprout.com/0dnumly54s18jotqlw6vleo65an7">Tim Damen</podcast:person>
+  </item>
+  <item>
+    <itunes:title>Introducing Focustrap: A New Digital Accessibility Podcast</itunes:title>
+    <title>Introducing Focustrap: A New Digital Accessibility Podcast</title>
+    <itunes:summary><![CDATA[Send us a text Welcome to focustrap, a podcast dedicated to digital accessibility. In this introductory episode, host Tim Damen outlines the vision and format of this new podcast focused on making the digital world more accessible for everyone. Follow us: focusring.io/podcast-focustrap  Linkedin  Twitter ]]></itunes:summary>
+    <description><![CDATA[<p><a target="_blank" href="https://www.buzzsprout.com/twilio/text_messages/2441752/open_sms">Send us a text</a></p><p>Welcome to focustrap, a podcast dedicated to digital accessibility. In this introductory episode, host <a href='https://www.linkedin.com/in/tim-damen-20a1b4106'>Tim Damen</a> outlines the vision and format of this new podcast focused on making the digital world more accessible for everyone.</p><p><b>Follow us:<br/></b><a href='https://focusring.io/podcast-focustrap'>focusring.io/podcast-focustrap</a><br/><br/><a href='https://www.linkedin.com/company/focusring'>Linkedin</a><br/><br/><a href='https://x.com/focusring_io'>Twitter</a></p>]]></description>
+    <content:encoded><![CDATA[<p><a target="_blank" href="https://www.buzzsprout.com/twilio/text_messages/2441752/open_sms">Send us a text</a></p><p>Welcome to focustrap, a podcast dedicated to digital accessibility. In this introductory episode, host <a href='https://www.linkedin.com/in/tim-damen-20a1b4106'>Tim Damen</a> outlines the vision and format of this new podcast focused on making the digital world more accessible for everyone.</p><p><b>Follow us:<br/></b><a href='https://focusring.io/podcast-focustrap'>focusring.io/podcast-focustrap</a><br/><br/><a href='https://www.linkedin.com/company/focusring'>Linkedin</a><br/><br/><a href='https://x.com/focusring_io'>Twitter</a></p>]]></content:encoded>
+    <itunes:author>focusring.io</itunes:author>
+    <enclosure url="https://www.buzzsprout.com/2441752/episodes/16482381-introducing-focustrap-a-new-digital-accessibility-podcast.mp3" length="1106089" type="audio/mpeg" />
+    <guid isPermaLink="false">Buzzsprout-16482381</guid>
+    <pubDate>Wed, 22 Jan 2025 12:00:00 +0100</pubDate>
+    <itunes:duration>88</itunes:duration>
+    <itunes:keywords></itunes:keywords>
+    <itunes:season>1</itunes:season>
+    <itunes:episode>1</itunes:episode>
+    <itunes:episodeType>trailer</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+</channel>
+</rss>

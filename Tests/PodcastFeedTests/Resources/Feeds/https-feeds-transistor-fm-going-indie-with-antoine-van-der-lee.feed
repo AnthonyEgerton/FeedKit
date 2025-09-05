@@ -1,0 +1,634 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet href="stylesheet.xsl" type="text/xsl"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:sy="http://purl.org/rss/1.0/modules/syndication/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+  <channel>
+    <atom:link rel="self" type="application/atom+xml" href="https://feeds.transistor.fm/going-indie-with-antoine-van-der-lee" title="MP3 Audio"/>
+    <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
+    <podcast:podping usesPodping="true"/>
+    <title>Going Indie with Antoine van der Lee</title>
+    <generator>Transistor (https://transistor.fm)</generator>
+    <itunes:new-feed-url>https://feeds.transistor.fm/going-indie-with-antoine-van-der-lee</itunes:new-feed-url>
+    <description>Welcome to Going Indie with Antoine van der Lee, the podcast that dives deep into the world of independent creators and developers. Join Antoine as he chats with indie creators from around the globe, sharing their stories, insights, and the challenges they’ve overcome. From turning side projects into successful businesses to breaking free from the 9-to-5 grind, each episode uncovers the habits, strategies, and tools that help these creators thrive on their own terms.
+
+Whether you’re dreaming of independence, looking to refine your indie career, or seeking inspiration to take the leap, this podcast delivers real-world advice and practical tips. Each month, Antoine welcomes a new guest to discuss their journey, offering you a valuable peek into the mindset of those who’ve successfully gone indie.
+
+Tune in to hear from experienced creators and discover how you can make the leap to independence, freedom, and business success.
+
+Ready to turn your passion into independence? Follow Antoine's course, "From Side Project to Going Indie", at &lt;a href="www.going-indie.com" target="_blank"&gt;going-indie.com&lt;/a&gt;.</description>
+    <copyright>© 2024 SwiftLee B.V.</copyright>
+    <podcast:guid>6b874d67-f170-5b6f-8e17-3bcea3a979bc</podcast:guid>
+    <podcast:locked owner="youtube@avanderlee.com">no</podcast:locked>
+    <language>en</language>
+    <pubDate>Mon, 07 Apr 2025 15:07:52 +0200</pubDate>
+    <lastBuildDate>Mon, 07 Apr 2025 15:12:04 +0200</lastBuildDate>
+    <link>https://www.going-indie.com</link>
+    <image>
+      <url>https://img.transistor.fm/ERJIPff8UvmR9t_jPh-jgOZnCPaShBjhl9Y0juUDHTM/rs:fill:3000:3000:1/q:60/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9mYzg0/MmYyNzk3Mzg5YjA0/ODY4YTE2NWI5MzVh/NzFiOS5qcGc.jpg</url>
+      <title>Going Indie with Antoine van der Lee</title>
+      <link>https://www.going-indie.com</link>
+    </image>
+    <itunes:category text="Business">
+      <itunes:category text="Entrepreneurship"/>
+    </itunes:category>
+    <itunes:category text="Business">
+      <itunes:category text="Careers"/>
+    </itunes:category>
+    <itunes:type>episodic</itunes:type>
+    <itunes:author>Antoine van der Lee</itunes:author>
+    <itunes:image href="https://img.transistor.fm/ERJIPff8UvmR9t_jPh-jgOZnCPaShBjhl9Y0juUDHTM/rs:fill:3000:3000:1/q:60/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9mYzg0/MmYyNzk3Mzg5YjA0/ODY4YTE2NWI5MzVh/NzFiOS5qcGc.jpg"/>
+    <itunes:summary>Welcome to Going Indie with Antoine van der Lee, the podcast that dives deep into the world of independent creators and developers. Join Antoine as he chats with indie creators from around the globe, sharing their stories, insights, and the challenges they’ve overcome. From turning side projects into successful businesses to breaking free from the 9-to-5 grind, each episode uncovers the habits, strategies, and tools that help these creators thrive on their own terms.
+
+Whether you’re dreaming of independence, looking to refine your indie career, or seeking inspiration to take the leap, this podcast delivers real-world advice and practical tips. Each month, Antoine welcomes a new guest to discuss their journey, offering you a valuable peek into the mindset of those who’ve successfully gone indie.
+
+Tune in to hear from experienced creators and discover how you can make the leap to independence, freedom, and business success.
+
+Ready to turn your passion into independence? Follow Antoine's course, "From Side Project to Going Indie", at &lt;a href="www.going-indie.com" target="_blank"&gt;going-indie.com&lt;/a&gt;.</itunes:summary>
+    <itunes:subtitle>Welcome to Going Indie with Antoine van der Lee, the podcast that dives deep into the world of independent creators and developers.</itunes:subtitle>
+    <itunes:keywords>going indie, independent, freedom, revenue, growth, career</itunes:keywords>
+    <itunes:owner>
+      <itunes:name>Antoine van der Lee</itunes:name>
+    </itunes:owner>
+    <itunes:complete>No</itunes:complete>
+    <itunes:explicit>No</itunes:explicit>
+    <item>
+      <title>Building a Business on Swift on the Server, Vapor &amp; Open Source - Tim Condon</title>
+      <itunes:episode>6</itunes:episode>
+      <podcast:episode>6</podcast:episode>
+      <itunes:title>Building a Business on Swift on the Server, Vapor &amp; Open Source - Tim Condon</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">84706388-4d39-47ce-974d-2e386526518f</guid>
+      <link>https://share.transistor.fm/s/941efac7</link>
+      <description>
+        <![CDATA[<p>In this episode of the Going Indie Podcast, host Antoine chats with Tim Condon, an influential figure in the Swift on the Server community and founder of Broken Hands. They explore Tim's journey to becoming an independent developer, managing multiple projects like Vapor and organizing the Server Side Swift Conference. Tim shares valuable insights on hiring employees, creating a sustainable business, and maintaining a healthy work-life balance. The conversation also covers Tim's experience with speaking at conferences, building a personal brand, and navigating the initial challenges of going indie. This episode offers plenty of practical advice and inspiration for aspiring indie developers.</p><p>This episode is sponsored by <a href="https://www.swiftconcurrencycourse.com">www.swiftconcurrencycourse.com</a>: The Essential Swift Concurrency Course for a Seamless Swift 6 Migration.</p><p>Ready to turn your passion into independence? Follow Antoine's course, "From Side Project to Going Indie", at <a href="https://www.going-indie.com">going-indie.com</a>. By purchasing the course through <a href="https://courses.avanderlee.com/p/from-side-project-to-going-indie?affcode=2082304_z-mw7zhs">this link</a>, 20% of the price will go directly to Tim Condon, supporting his indie journey.</p><p>TIMESTAMPS<br></p><ul><li>(00:00) - Introduction: Overcoming Financial Fears</li>
+<li>(00:11) - Meet Tim Condon: Swift on the Server Pioneer</li>
+<li>(00:27) - Tim's Journey to Going Indie</li>
+<li>(00:37) - Balancing Projects and Personal Life</li>
+<li>(01:02) - Conferences and Branding</li>
+<li>(02:03) - Tim's Background and Experience</li>
+<li>(03:07) - Discovering Server-Side Swift</li>
+<li>(04:33) - Challenges and Opportunities in Tech</li>
+<li>(06:48) - Going Indie: The Transition Phase</li>
+<li>(08:56) - Impact of COVID-19 on Indie Work</li>
+<li>(09:47) - Building a Sustainable Business</li>
+<li>(11:18) - The Importance of Networking</li>
+<li>(13:46) - Consultancy and Passive Income</li>
+<li>(15:20) - Navigating Career Changes</li>
+<li>(20:25) - Cultural Differences in Entrepreneurship</li>
+<li>(22:34) - Sponsor: www.swiftconcurrencycourse.com</li>
+<li>(25:48) - The Role of Conferences and Open Source</li>
+<li>(28:33) - Public Speaking and Personal Growth</li>
+<li>(29:32) - Practicing Conference Talks</li>
+<li>(30:03) - Overcoming the Fear of Public Speaking</li>
+<li>(30:16) - The Value of Personal Branding</li>
+<li>(30:55) - Positive Feedback and Self-Critique</li>
+<li>(31:26) - Engaging with Conference Attendees</li>
+<li>(34:07) - Creating Opportunities Through Speaking</li>
+<li>(35:36) - Navigating Networking as an Introvert</li>
+<li>(39:10) - Hiring Your First Employee</li>
+<li>(43:44) - Managing a Growing Team</li>
+<li>(55:31) - Balancing Work and Personal Life</li>
+<li>(59:06) - Final Thoughts and Advice for Aspiring Indies</li>
+</ul><br>VIDEO<br><a href="https://www.youtube.com/watch?v=whgEfhioTws" title="Click here to watch a video of this episode.">Click here to watch a video of this episode.</a><br>
+<br>ABOUT OUR GUEST<br>X: <a href="https://x.com/0xTim">x.com/0xTim</a><br>Bluesky: <a href="https://bsky.app/profile/0xtim.bsky.social">bsky.app/profile/0xtim.bsky.social</a><br>Website: <a href="https://www.timc.dev">timc.dev</a><br>Broken Hands: <a href="https://www.brokenhands.io">brokenhands.io</a><p>ABOUT OUR PODCAST<br>Join Antoine van der Lee on Going Indie, the podcast that explores the journeys of independent creators and developers. Each month, Antoine chats with indie creators from around the world, uncovering the strategies, challenges, and habits that helped them turn side projects into thriving businesses. Whether you dream of going indie or want to refine your journey, this podcast delivers real-world insights and practical advice. Ready to take the leap? Follow Antoine’s course, From Side Project to Going Indie, at https://www.going-indie.com.</p><p>Check out the full podcast here:<br><a href="https://www.youtube.com/playlist?list=PLg4qABgFp_nR8uTWuI9EoUa2TFma4ifFv">https://www.youtube.com/playlist?list=PLg4qABgFp_nR8uTWuI9EoUa2TFma4ifFv</a><br>Don’t forget to subscribe!</p><p>Check out my course if you're ready to start your indie journey:<br><a href="https://www.going-indie.com">https://www.going-indie.com</a></p><p>THIS PODCAST IS MADE POSSIBLE BY SWIFTLEE<br><a href="https://www.avanderlee.com">https://www.avanderlee.com</a></p><p>AND ROCKETSIM<br>The "Essential Developer Tool for App Developers" as recommended by Apple:<br><a href="https://www.rocketsim.app">https://www.rocketsim.app</a></p><p>GET IN TOUCH<br>Contact us on <a href="mailto:youtube@avanderlee.com">youtube@avanderlee.com</a></p><p>SPONSOR THE NEXT EPISODE<br>You can find all the details here: <a href="https://podcast.going-indie.com/sponsor">https://podcast.going-indie.com/sponsor</a></p><p>FOLLOW US ON SOCIAL<br>Get updates or reach out to Get updates on our Social Media Profiles!<br>Twitter: <a href="https://twitter.com/twannl">https://twitter.com/twannl</a><br>Bluesky: <a href="https://bsky.app/profile/avanderlee.com">https://bsky.app/profile/avanderlee.com</a><br>Spotify: <a href="https://bsky.app/profile/avanderlee.com">https://open.spotify.com/show/41dH1bzaTZ2ZZsZ9g6UD2a</a></p>]]>
+      </description>
+      <content:encoded>
+        <![CDATA[<p>In this episode of the Going Indie Podcast, host Antoine chats with Tim Condon, an influential figure in the Swift on the Server community and founder of Broken Hands. They explore Tim's journey to becoming an independent developer, managing multiple projects like Vapor and organizing the Server Side Swift Conference. Tim shares valuable insights on hiring employees, creating a sustainable business, and maintaining a healthy work-life balance. The conversation also covers Tim's experience with speaking at conferences, building a personal brand, and navigating the initial challenges of going indie. This episode offers plenty of practical advice and inspiration for aspiring indie developers.</p><p>This episode is sponsored by <a href="https://www.swiftconcurrencycourse.com">www.swiftconcurrencycourse.com</a>: The Essential Swift Concurrency Course for a Seamless Swift 6 Migration.</p><p>Ready to turn your passion into independence? Follow Antoine's course, "From Side Project to Going Indie", at <a href="https://www.going-indie.com">going-indie.com</a>. By purchasing the course through <a href="https://courses.avanderlee.com/p/from-side-project-to-going-indie?affcode=2082304_z-mw7zhs">this link</a>, 20% of the price will go directly to Tim Condon, supporting his indie journey.</p><p>TIMESTAMPS<br></p><ul><li>(00:00) - Introduction: Overcoming Financial Fears</li>
+<li>(00:11) - Meet Tim Condon: Swift on the Server Pioneer</li>
+<li>(00:27) - Tim's Journey to Going Indie</li>
+<li>(00:37) - Balancing Projects and Personal Life</li>
+<li>(01:02) - Conferences and Branding</li>
+<li>(02:03) - Tim's Background and Experience</li>
+<li>(03:07) - Discovering Server-Side Swift</li>
+<li>(04:33) - Challenges and Opportunities in Tech</li>
+<li>(06:48) - Going Indie: The Transition Phase</li>
+<li>(08:56) - Impact of COVID-19 on Indie Work</li>
+<li>(09:47) - Building a Sustainable Business</li>
+<li>(11:18) - The Importance of Networking</li>
+<li>(13:46) - Consultancy and Passive Income</li>
+<li>(15:20) - Navigating Career Changes</li>
+<li>(20:25) - Cultural Differences in Entrepreneurship</li>
+<li>(22:34) - Sponsor: www.swiftconcurrencycourse.com</li>
+<li>(25:48) - The Role of Conferences and Open Source</li>
+<li>(28:33) - Public Speaking and Personal Growth</li>
+<li>(29:32) - Practicing Conference Talks</li>
+<li>(30:03) - Overcoming the Fear of Public Speaking</li>
+<li>(30:16) - The Value of Personal Branding</li>
+<li>(30:55) - Positive Feedback and Self-Critique</li>
+<li>(31:26) - Engaging with Conference Attendees</li>
+<li>(34:07) - Creating Opportunities Through Speaking</li>
+<li>(35:36) - Navigating Networking as an Introvert</li>
+<li>(39:10) - Hiring Your First Employee</li>
+<li>(43:44) - Managing a Growing Team</li>
+<li>(55:31) - Balancing Work and Personal Life</li>
+<li>(59:06) - Final Thoughts and Advice for Aspiring Indies</li>
+</ul><br>VIDEO<br><a href="https://www.youtube.com/watch?v=whgEfhioTws" title="Click here to watch a video of this episode.">Click here to watch a video of this episode.</a><br>
+<br>ABOUT OUR GUEST<br>X: <a href="https://x.com/0xTim">x.com/0xTim</a><br>Bluesky: <a href="https://bsky.app/profile/0xtim.bsky.social">bsky.app/profile/0xtim.bsky.social</a><br>Website: <a href="https://www.timc.dev">timc.dev</a><br>Broken Hands: <a href="https://www.brokenhands.io">brokenhands.io</a><p>ABOUT OUR PODCAST<br>Join Antoine van der Lee on Going Indie, the podcast that explores the journeys of independent creators and developers. Each month, Antoine chats with indie creators from around the world, uncovering the strategies, challenges, and habits that helped them turn side projects into thriving businesses. Whether you dream of going indie or want to refine your journey, this podcast delivers real-world insights and practical advice. Ready to take the leap? Follow Antoine’s course, From Side Project to Going Indie, at https://www.going-indie.com.</p><p>Check out the full podcast here:<br><a href="https://www.youtube.com/playlist?list=PLg4qABgFp_nR8uTWuI9EoUa2TFma4ifFv">https://www.youtube.com/playlist?list=PLg4qABgFp_nR8uTWuI9EoUa2TFma4ifFv</a><br>Don’t forget to subscribe!</p><p>Check out my course if you're ready to start your indie journey:<br><a href="https://www.going-indie.com">https://www.going-indie.com</a></p><p>THIS PODCAST IS MADE POSSIBLE BY SWIFTLEE<br><a href="https://www.avanderlee.com">https://www.avanderlee.com</a></p><p>AND ROCKETSIM<br>The "Essential Developer Tool for App Developers" as recommended by Apple:<br><a href="https://www.rocketsim.app">https://www.rocketsim.app</a></p><p>GET IN TOUCH<br>Contact us on <a href="mailto:youtube@avanderlee.com">youtube@avanderlee.com</a></p><p>SPONSOR THE NEXT EPISODE<br>You can find all the details here: <a href="https://podcast.going-indie.com/sponsor">https://podcast.going-indie.com/sponsor</a></p><p>FOLLOW US ON SOCIAL<br>Get updates or reach out to Get updates on our Social Media Profiles!<br>Twitter: <a href="https://twitter.com/twannl">https://twitter.com/twannl</a><br>Bluesky: <a href="https://bsky.app/profile/avanderlee.com">https://bsky.app/profile/avanderlee.com</a><br>Spotify: <a href="https://bsky.app/profile/avanderlee.com">https://open.spotify.com/show/41dH1bzaTZ2ZZsZ9g6UD2a</a></p>]]>
+      </content:encoded>
+      <pubDate>Mon, 07 Apr 2025 15:07:09 +0200</pubDate>
+      <author>Antoine van der Lee</author>
+      <enclosure url="https://media.transistor.fm/941efac7/93cc1a30.mp3" length="59441871" type="audio/mpeg"/>
+      <itunes:author>Antoine van der Lee</itunes:author>
+      <itunes:duration>3713</itunes:duration>
+      <itunes:summary>
+        <![CDATA[<p>In this episode of the Going Indie Podcast, host Antoine chats with Tim Condon, an influential figure in the Swift on the Server community and founder of Broken Hands. They explore Tim's journey to becoming an independent developer, managing multiple projects like Vapor and organizing the Server Side Swift Conference. Tim shares valuable insights on hiring employees, creating a sustainable business, and maintaining a healthy work-life balance. The conversation also covers Tim's experience with speaking at conferences, building a personal brand, and navigating the initial challenges of going indie. This episode offers plenty of practical advice and inspiration for aspiring indie developers.</p><p>This episode is sponsored by <a href="https://www.swiftconcurrencycourse.com">www.swiftconcurrencycourse.com</a>: The Essential Swift Concurrency Course for a Seamless Swift 6 Migration.</p><p>Ready to turn your passion into independence? Follow Antoine's course, "From Side Project to Going Indie", at <a href="https://www.going-indie.com">going-indie.com</a>. By purchasing the course through <a href="https://courses.avanderlee.com/p/from-side-project-to-going-indie?affcode=2082304_z-mw7zhs">this link</a>, 20% of the price will go directly to Tim Condon, supporting his indie journey.</p><p>TIMESTAMPS<br></p><ul><li>(00:00) - Introduction: Overcoming Financial Fears</li>
+<li>(00:11) - Meet Tim Condon: Swift on the Server Pioneer</li>
+<li>(00:27) - Tim's Journey to Going Indie</li>
+<li>(00:37) - Balancing Projects and Personal Life</li>
+<li>(01:02) - Conferences and Branding</li>
+<li>(02:03) - Tim's Background and Experience</li>
+<li>(03:07) - Discovering Server-Side Swift</li>
+<li>(04:33) - Challenges and Opportunities in Tech</li>
+<li>(06:48) - Going Indie: The Transition Phase</li>
+<li>(08:56) - Impact of COVID-19 on Indie Work</li>
+<li>(09:47) - Building a Sustainable Business</li>
+<li>(11:18) - The Importance of Networking</li>
+<li>(13:46) - Consultancy and Passive Income</li>
+<li>(15:20) - Navigating Career Changes</li>
+<li>(20:25) - Cultural Differences in Entrepreneurship</li>
+<li>(22:34) - Sponsor: www.swiftconcurrencycourse.com</li>
+<li>(25:48) - The Role of Conferences and Open Source</li>
+<li>(28:33) - Public Speaking and Personal Growth</li>
+<li>(29:32) - Practicing Conference Talks</li>
+<li>(30:03) - Overcoming the Fear of Public Speaking</li>
+<li>(30:16) - The Value of Personal Branding</li>
+<li>(30:55) - Positive Feedback and Self-Critique</li>
+<li>(31:26) - Engaging with Conference Attendees</li>
+<li>(34:07) - Creating Opportunities Through Speaking</li>
+<li>(35:36) - Navigating Networking as an Introvert</li>
+<li>(39:10) - Hiring Your First Employee</li>
+<li>(43:44) - Managing a Growing Team</li>
+<li>(55:31) - Balancing Work and Personal Life</li>
+<li>(59:06) - Final Thoughts and Advice for Aspiring Indies</li>
+</ul><br>VIDEO<br><a href="https://www.youtube.com/watch?v=whgEfhioTws" title="Click here to watch a video of this episode.">Click here to watch a video of this episode.</a><br>
+<br>ABOUT OUR GUEST<br>X: <a href="https://x.com/0xTim">x.com/0xTim</a><br>Bluesky: <a href="https://bsky.app/profile/0xtim.bsky.social">bsky.app/profile/0xtim.bsky.social</a><br>Website: <a href="https://www.timc.dev">timc.dev</a><br>Broken Hands: <a href="https://www.brokenhands.io">brokenhands.io</a><p>ABOUT OUR PODCAST<br>Join Antoine van der Lee on Going Indie, the podcast that explores the journeys of independent creators and developers. Each month, Antoine chats with indie creators from around the world, uncovering the strategies, challenges, and habits that helped them turn side projects into thriving businesses. Whether you dream of going indie or want to refine your journey, this podcast delivers real-world insights and practical advice. Ready to take the leap? Follow Antoine’s course, From Side Project to Going Indie, at https://www.going-indie.com.</p><p>Check out the full podcast here:<br><a href="https://www.youtube.com/playlist?list=PLg4qABgFp_nR8uTWuI9EoUa2TFma4ifFv">https://www.youtube.com/playlist?list=PLg4qABgFp_nR8uTWuI9EoUa2TFma4ifFv</a><br>Don’t forget to subscribe!</p><p>Check out my course if you're ready to start your indie journey:<br><a href="https://www.going-indie.com">https://www.going-indie.com</a></p><p>THIS PODCAST IS MADE POSSIBLE BY SWIFTLEE<br><a href="https://www.avanderlee.com">https://www.avanderlee.com</a></p><p>AND ROCKETSIM<br>The "Essential Developer Tool for App Developers" as recommended by Apple:<br><a href="https://www.rocketsim.app">https://www.rocketsim.app</a></p><p>GET IN TOUCH<br>Contact us on <a href="mailto:youtube@avanderlee.com">youtube@avanderlee.com</a></p><p>SPONSOR THE NEXT EPISODE<br>You can find all the details here: <a href="https://podcast.going-indie.com/sponsor">https://podcast.going-indie.com/sponsor</a></p><p>FOLLOW US ON SOCIAL<br>Get updates or reach out to Get updates on our Social Media Profiles!<br>Twitter: <a href="https://twitter.com/twannl">https://twitter.com/twannl</a><br>Bluesky: <a href="https://bsky.app/profile/avanderlee.com">https://bsky.app/profile/avanderlee.com</a><br>Spotify: <a href="https://bsky.app/profile/avanderlee.com">https://open.spotify.com/show/41dH1bzaTZ2ZZsZ9g6UD2a</a></p>]]>
+      </itunes:summary>
+      <itunes:keywords>going indie, independent, freedom, revenue, growth, career</itunes:keywords>
+      <itunes:explicit>No</itunes:explicit>
+      <podcast:transcript url="https://share.transistor.fm/s/941efac7/transcript.txt" type="text/plain"/>
+      <podcast:chapters url="https://share.transistor.fm/s/941efac7/chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>The Power of Consistency: a Path to Indie Development - Pol Piella</title>
+      <itunes:episode>5</itunes:episode>
+      <podcast:episode>5</podcast:episode>
+      <itunes:title>The Power of Consistency: a Path to Indie Development - Pol Piella</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">8658573f-e290-4fe8-b4e1-a37f00340d6e</guid>
+      <link>https://share.transistor.fm/s/507d5ca4</link>
+      <description>
+        <![CDATA[<p>The Power of Consistency: a Path to Indie Development - Pol Piella</p><p>In this episode of the Going Indie Podcast, host Antoine chats with Pol Piella, an indie developer known for his apps like NowPlaying and Helm, and his iOS CI newsletter. They discuss Pol's transition to indie development, balancing multiple projects, and the dynamics of working with a partner. Pol shares insights on splitting revenue, handling App Store releases, and the importance of consistency. The conversation also delves into Pol's personal journey, including his move from the UK to Spain and how personal events influenced his decision to go indie. Pol emphasizes the importance of building a public profile, taking time off, and setting clear priorities. This episode is packed with actionable advice and inspiration for aspiring indie developers.</p><p>This episode is sponsored by https://www.revenuecat.com: Build and grow your subscription business</p><p>Ready to turn your passion into independence? Follow Antoine's course, "From Side Project to Going Indie", at going-indie.com. By purchasing the course through the following link, 20% of the price will go directly to Pol Piella, supporting his indie journey: https://courses.avanderlee.com/p/from-side-project-to-going-indie?affcode=2082304_qvgl8xvo</p><p>TIMESTAMPS<br></p><ul><li>(00:00) - Introduction and Personal Reflections</li>
+<li>(00:05) - Welcome to the Going Indie Podcast</li>
+<li>(00:44) - Meet Pol Piella: Journey to Indie Development</li>
+<li>(02:06) - Balancing Projects and Moving Countries</li>
+<li>(03:08) - Early Career and Learning Experiences</li>
+<li>(04:50) - Challenges and Personal Growth</li>
+<li>(08:16) - The Decision to Go Indie</li>
+<li>(12:27) - Creating and Publishing Content</li>
+<li>(18:36) - Developing the QR Code App</li>
+<li>(28:39) - Sponsor: www.revenuecat.com</li>
+<li>(29:20) - Managing Time and Preparing for Independence</li>
+<li>(37:52) - Leveraging Full-Time Job Experience</li>
+<li>(38:32) - Negotiating Work-Life Balance</li>
+<li>(39:43) - Managing Side Projects and Full-Time Jobs</li>
+<li>(41:49) - Transitioning to Indie Work</li>
+<li>(55:04) - Collaborating with a Partner</li>
+<li>(01:03:16) - Future Plans and AI Exploration</li>
+<li>(01:05:53) - Advice for Aspiring Indie Developers</li>
+<li>(01:09:15) - Conclusion and Final Thoughts</li>
+</ul><br>VIDEO<br><a href="https://www.youtube.com/watch?v=-4Kfew95lww" title="Click here to watch a video of this episode.">Click here to watch a video of this episode.</a><br>
+<br>ABOUT OUR GUEST<br>X: https://x.com/polpielladev<br>Bluesky: https://bsky.app/profile/polpielladev.bsky.social<br>Website: https://www.polpiella.dev<br>Newsletter: https://www.ioscinewsletter.com<br>NowPlaying: https://nowplaying.page<br>Helm: https://helm-app.com<p>ABOUT OUR PODCAST<br>Join Antoine van der Lee on Going Indie, the podcast that explores the journeys of independent creators and developers. Each month, Antoine chats with indie creators from around the world, uncovering the strategies, challenges, and habits that helped them turn side projects into thriving businesses. Whether you dream of going indie or want to refine your journey, this podcast delivers real-world insights and practical advice. Ready to take the leap? Follow Antoine’s course, From Side Project to Going Indie, at https://www.going-indie.com.</p><p>Check out the full podcast here:<br>https://www.youtube.com/playlist?list=PLg4qABgFp_nR8uTWuI9EoUa2TFma4ifFv<br>Don’t forget to subscribe!</p><p>Check out my course if you're ready to start your indie journey:<br>https://www.going-indie.com</p><p>THIS PODCAST IS MADE POSSIBLE BY SWIFTLEE<br>https://www.avanderlee.com</p><p>AND ROCKETSIM<br>The "Essential Developer Tool for App Developers" as recommended by Apple:<br>https://www.rocketsim.app</p><p>GET IN TOUCH<br>Contact us on youtube@avanderlee.com</p><p>SPONSOR THE NEXT EPISODE<br>You can find all the details here: https://podcast.going-indie.com/sponsor</p><p>FOLLOW US ON SOCIAL<br>Get updates or reach out to Get updates on our Social Media Profiles!<br>Twitter: https://twitter.com/twannl<br>Bluesky: https://bsky.app/profile/avanderlee.com<br>Spotify: https://open.spotify.com/show/41dH1bzaTZ2ZZsZ9g6UD2a</p>]]>
+      </description>
+      <content:encoded>
+        <![CDATA[<p>The Power of Consistency: a Path to Indie Development - Pol Piella</p><p>In this episode of the Going Indie Podcast, host Antoine chats with Pol Piella, an indie developer known for his apps like NowPlaying and Helm, and his iOS CI newsletter. They discuss Pol's transition to indie development, balancing multiple projects, and the dynamics of working with a partner. Pol shares insights on splitting revenue, handling App Store releases, and the importance of consistency. The conversation also delves into Pol's personal journey, including his move from the UK to Spain and how personal events influenced his decision to go indie. Pol emphasizes the importance of building a public profile, taking time off, and setting clear priorities. This episode is packed with actionable advice and inspiration for aspiring indie developers.</p><p>This episode is sponsored by https://www.revenuecat.com: Build and grow your subscription business</p><p>Ready to turn your passion into independence? Follow Antoine's course, "From Side Project to Going Indie", at going-indie.com. By purchasing the course through the following link, 20% of the price will go directly to Pol Piella, supporting his indie journey: https://courses.avanderlee.com/p/from-side-project-to-going-indie?affcode=2082304_qvgl8xvo</p><p>TIMESTAMPS<br></p><ul><li>(00:00) - Introduction and Personal Reflections</li>
+<li>(00:05) - Welcome to the Going Indie Podcast</li>
+<li>(00:44) - Meet Pol Piella: Journey to Indie Development</li>
+<li>(02:06) - Balancing Projects and Moving Countries</li>
+<li>(03:08) - Early Career and Learning Experiences</li>
+<li>(04:50) - Challenges and Personal Growth</li>
+<li>(08:16) - The Decision to Go Indie</li>
+<li>(12:27) - Creating and Publishing Content</li>
+<li>(18:36) - Developing the QR Code App</li>
+<li>(28:39) - Sponsor: www.revenuecat.com</li>
+<li>(29:20) - Managing Time and Preparing for Independence</li>
+<li>(37:52) - Leveraging Full-Time Job Experience</li>
+<li>(38:32) - Negotiating Work-Life Balance</li>
+<li>(39:43) - Managing Side Projects and Full-Time Jobs</li>
+<li>(41:49) - Transitioning to Indie Work</li>
+<li>(55:04) - Collaborating with a Partner</li>
+<li>(01:03:16) - Future Plans and AI Exploration</li>
+<li>(01:05:53) - Advice for Aspiring Indie Developers</li>
+<li>(01:09:15) - Conclusion and Final Thoughts</li>
+</ul><br>VIDEO<br><a href="https://www.youtube.com/watch?v=-4Kfew95lww" title="Click here to watch a video of this episode.">Click here to watch a video of this episode.</a><br>
+<br>ABOUT OUR GUEST<br>X: https://x.com/polpielladev<br>Bluesky: https://bsky.app/profile/polpielladev.bsky.social<br>Website: https://www.polpiella.dev<br>Newsletter: https://www.ioscinewsletter.com<br>NowPlaying: https://nowplaying.page<br>Helm: https://helm-app.com<p>ABOUT OUR PODCAST<br>Join Antoine van der Lee on Going Indie, the podcast that explores the journeys of independent creators and developers. Each month, Antoine chats with indie creators from around the world, uncovering the strategies, challenges, and habits that helped them turn side projects into thriving businesses. Whether you dream of going indie or want to refine your journey, this podcast delivers real-world insights and practical advice. Ready to take the leap? Follow Antoine’s course, From Side Project to Going Indie, at https://www.going-indie.com.</p><p>Check out the full podcast here:<br>https://www.youtube.com/playlist?list=PLg4qABgFp_nR8uTWuI9EoUa2TFma4ifFv<br>Don’t forget to subscribe!</p><p>Check out my course if you're ready to start your indie journey:<br>https://www.going-indie.com</p><p>THIS PODCAST IS MADE POSSIBLE BY SWIFTLEE<br>https://www.avanderlee.com</p><p>AND ROCKETSIM<br>The "Essential Developer Tool for App Developers" as recommended by Apple:<br>https://www.rocketsim.app</p><p>GET IN TOUCH<br>Contact us on youtube@avanderlee.com</p><p>SPONSOR THE NEXT EPISODE<br>You can find all the details here: https://podcast.going-indie.com/sponsor</p><p>FOLLOW US ON SOCIAL<br>Get updates or reach out to Get updates on our Social Media Profiles!<br>Twitter: https://twitter.com/twannl<br>Bluesky: https://bsky.app/profile/avanderlee.com<br>Spotify: https://open.spotify.com/show/41dH1bzaTZ2ZZsZ9g6UD2a</p>]]>
+      </content:encoded>
+      <pubDate>Mon, 10 Mar 2025 09:01:32 +0100</pubDate>
+      <author>Antoine van der Lee</author>
+      <enclosure url="https://media.transistor.fm/507d5ca4/097b8ae7.mp3" length="66835193" type="audio/mpeg"/>
+      <itunes:author>Antoine van der Lee</itunes:author>
+      <itunes:duration>4175</itunes:duration>
+      <itunes:summary>
+        <![CDATA[<p>The Power of Consistency: a Path to Indie Development - Pol Piella</p><p>In this episode of the Going Indie Podcast, host Antoine chats with Pol Piella, an indie developer known for his apps like NowPlaying and Helm, and his iOS CI newsletter. They discuss Pol's transition to indie development, balancing multiple projects, and the dynamics of working with a partner. Pol shares insights on splitting revenue, handling App Store releases, and the importance of consistency. The conversation also delves into Pol's personal journey, including his move from the UK to Spain and how personal events influenced his decision to go indie. Pol emphasizes the importance of building a public profile, taking time off, and setting clear priorities. This episode is packed with actionable advice and inspiration for aspiring indie developers.</p><p>This episode is sponsored by https://www.revenuecat.com: Build and grow your subscription business</p><p>Ready to turn your passion into independence? Follow Antoine's course, "From Side Project to Going Indie", at going-indie.com. By purchasing the course through the following link, 20% of the price will go directly to Pol Piella, supporting his indie journey: https://courses.avanderlee.com/p/from-side-project-to-going-indie?affcode=2082304_qvgl8xvo</p><p>TIMESTAMPS<br></p><ul><li>(00:00) - Introduction and Personal Reflections</li>
+<li>(00:05) - Welcome to the Going Indie Podcast</li>
+<li>(00:44) - Meet Pol Piella: Journey to Indie Development</li>
+<li>(02:06) - Balancing Projects and Moving Countries</li>
+<li>(03:08) - Early Career and Learning Experiences</li>
+<li>(04:50) - Challenges and Personal Growth</li>
+<li>(08:16) - The Decision to Go Indie</li>
+<li>(12:27) - Creating and Publishing Content</li>
+<li>(18:36) - Developing the QR Code App</li>
+<li>(28:39) - Sponsor: www.revenuecat.com</li>
+<li>(29:20) - Managing Time and Preparing for Independence</li>
+<li>(37:52) - Leveraging Full-Time Job Experience</li>
+<li>(38:32) - Negotiating Work-Life Balance</li>
+<li>(39:43) - Managing Side Projects and Full-Time Jobs</li>
+<li>(41:49) - Transitioning to Indie Work</li>
+<li>(55:04) - Collaborating with a Partner</li>
+<li>(01:03:16) - Future Plans and AI Exploration</li>
+<li>(01:05:53) - Advice for Aspiring Indie Developers</li>
+<li>(01:09:15) - Conclusion and Final Thoughts</li>
+</ul><br>VIDEO<br><a href="https://www.youtube.com/watch?v=-4Kfew95lww" title="Click here to watch a video of this episode.">Click here to watch a video of this episode.</a><br>
+<br>ABOUT OUR GUEST<br>X: https://x.com/polpielladev<br>Bluesky: https://bsky.app/profile/polpielladev.bsky.social<br>Website: https://www.polpiella.dev<br>Newsletter: https://www.ioscinewsletter.com<br>NowPlaying: https://nowplaying.page<br>Helm: https://helm-app.com<p>ABOUT OUR PODCAST<br>Join Antoine van der Lee on Going Indie, the podcast that explores the journeys of independent creators and developers. Each month, Antoine chats with indie creators from around the world, uncovering the strategies, challenges, and habits that helped them turn side projects into thriving businesses. Whether you dream of going indie or want to refine your journey, this podcast delivers real-world insights and practical advice. Ready to take the leap? Follow Antoine’s course, From Side Project to Going Indie, at https://www.going-indie.com.</p><p>Check out the full podcast here:<br>https://www.youtube.com/playlist?list=PLg4qABgFp_nR8uTWuI9EoUa2TFma4ifFv<br>Don’t forget to subscribe!</p><p>Check out my course if you're ready to start your indie journey:<br>https://www.going-indie.com</p><p>THIS PODCAST IS MADE POSSIBLE BY SWIFTLEE<br>https://www.avanderlee.com</p><p>AND ROCKETSIM<br>The "Essential Developer Tool for App Developers" as recommended by Apple:<br>https://www.rocketsim.app</p><p>GET IN TOUCH<br>Contact us on youtube@avanderlee.com</p><p>SPONSOR THE NEXT EPISODE<br>You can find all the details here: https://podcast.going-indie.com/sponsor</p><p>FOLLOW US ON SOCIAL<br>Get updates or reach out to Get updates on our Social Media Profiles!<br>Twitter: https://twitter.com/twannl<br>Bluesky: https://bsky.app/profile/avanderlee.com<br>Spotify: https://open.spotify.com/show/41dH1bzaTZ2ZZsZ9g6UD2a</p>]]>
+      </itunes:summary>
+      <itunes:keywords>going indie, independent, freedom, revenue, growth, career</itunes:keywords>
+      <itunes:explicit>No</itunes:explicit>
+      <podcast:transcript url="https://share.transistor.fm/s/507d5ca4/transcript.txt" type="text/plain"/>
+      <podcast:chapters url="https://share.transistor.fm/s/507d5ca4/chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>How Blackbox Won an Apple Design Award, twice! – Ryan McLeod</title>
+      <itunes:episode>4</itunes:episode>
+      <podcast:episode>4</podcast:episode>
+      <itunes:title>How Blackbox Won an Apple Design Award, twice! – Ryan McLeod</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">6c0a8a63-0330-46d1-bff5-a4e2cac33ed0</guid>
+      <link>https://share.transistor.fm/s/9d231516</link>
+      <description>
+        <![CDATA[<p>From Apple Design Award to Indie Success: Ryan McLeod’s Journey</p><p>In this episode of the Going Indie Podcast, host Antoine chats with Ryan McLeod, the indie developer behind the award-winning game Blackbox. Ryan, a two-time Apple Design Award winner, shares his journey from indie beginnings to expanding Blackbox for Apple Vision Pro. They discuss the challenges of balancing development with marketing, the impact of Apple’s recognition, and the creative process behind his unique puzzle game. Ryan also reflects on working solo versus building a team, the long-term mindset needed for indie success, and the power of community among indie developers. Don’t miss this insightful conversation packed with lessons and inspiration!</p><p>This episode is sponsored by <a href="https://www.rocketsim.app?utm_source=going-indie&amp;utm_medium=transistor&amp;utm_campaign=s1e4_ryan_mcleod">RocketSim: Build Apps Faster using 30+ features for Xcode's Simulator</a></p><p>Ready to turn your passion into independence? Follow Antoine's course, "From Side Project to Going Indie", at <a href="https://www.going-indie.com">going-indie.com</a>. By purchasing the course through <a href="https://courses.avanderlee.com/?affcode=2082304_cz7tmr0u">this link</a>, 20% of the price will go directly to Ryan McLeod, supporting his indie journey.</p><p>TIMESTAMPS<br></p><ul><li>(00:00) - Winning the Apple Design Award</li>
+<li>(00:11) - Introducing Ryan McLeod and Blackbox</li>
+<li>(01:20) - Ryan's Journey to Indie Development</li>
+<li>(02:16) - The Birth of Blackbox</li>
+<li>(03:10) - Challenges and Creativity in Game Development</li>
+<li>(06:14) - Monetization Strategies and Early Struggles</li>
+<li>(06:50) - The Launch and Initial Reception</li>
+<li>(09:18) - Adjusting Monetization and User Feedback</li>
+<li>(11:15) - The Reality of Indie Success</li>
+<li>(12:07) - Marketing and User Engagement</li>
+<li>(13:14) - Balancing Ethics and Business</li>
+<li>(17:54) - Sponsored by www.rocketsim.app</li>
+<li>(18:46) - The Importance of Analytics</li>
+<li>(33:50) - Maintaining and Updating Blackbox</li>
+<li>(37:06) - Navigating Keynote Reactions and Device Updates</li>
+<li>(37:38) - Balancing Perfection and Practicality in Development</li>
+<li>(38:14) - From Side Project to Going Indie with www.going-indie.com</li>
+<li>(38:37) - Strategies for Efficient Project Setup</li>
+<li>(41:03) - The Importance of Apple Features and Support</li>
+<li>(46:41) - Building Credibility and Maintaining Relationships</li>
+<li>(53:15) - Winning the Apple Design Award</li>
+<li>(56:13) - Venturing into Apple Vision Pro</li>
+<li>(01:01:42) - The Challenges and Rewards of Indie Development</li>
+<li>(01:10:41) - The Importance of Community and Support Networks</li>
+<li>(01:13:31) - Final Thoughts and Advice for Aspiring Indie Developers</li>
+</ul><br>VIDEO<br><a href="https://www.youtube.com/watch?v=yGcmr591rVI" title="Click here to watch a video of this episode.">Click here to watch a video of this episode.</a><br>
+<br>ABOUT OUR GUEST<br>X: <a href="https://x.com/warpling">x.com/warpling</a><br>Bluesky: <a href="https://bsky.app/profile/warpling.bsky.social">bsky.app/profile/warpling.bsky.social</a><br>Blackbox: <a href="https://www.blackboxpuzzles.com">blackboxpuzzles.com</a><p>ABOUT OUR PODCAST<br>Join Antoine van der Lee on Going Indie, the podcast that explores the journeys of independent creators and developers. Each month, Antoine chats with indie creators from around the world, uncovering the strategies, challenges, and habits that helped them turn side projects into thriving businesses. Whether you dream of going indie or want to refine your journey, this podcast delivers real-world insights and practical advice. Ready to take the leap? Follow Antoine’s course, From Side Project to Going Indie, at <a href="https://www.going-indie.com/">going-indie.com</a>.</p><p>Check out the full podcast here:<br><a href="https://www.youtube.com/playlist?list=PLg4qABgFp_nR8uTWuI9EoUa2TFma4ifFv">https://www.youtube.com/playlist?list=PLg4qABgFp_nR8uTWuI9EoUa2TFma4ifFv</a><br>Don’t forget to subscribe!</p><p>Check out my course if you're ready to start your indie journey:<br><a href="https://www.going-indie.com/">https://www.going-indie.com</a></p><p>THIS PODCAST IS MADE POSSIBLE BY SWIFTLEE<br><a href="https://www.avanderlee.com/">https://www.avanderlee.com</a></p><p>AND ROCKETSIM<br>The "Essential Developer Tool for App Developers" as recommended by Apple:<br><a href="https://www.rocketsim.app/">https://www.rocketsim.app</a></p><p>GET IN TOUCH<br>Contact us at <a href="mailto:youtube@avanderlee.com">youtube@avanderlee.com</a></p><p>SPONSOR THE NEXT EPISODE<br>You can find all the details here: <a href="https://podcast.going-indie.com/sponsor">https://podcast.going-indie.com/sponsor</a></p><p>FOLLOW US ON SOCIAL<br>Get updates or reach out to Get updates on our Social Media Profiles!<br>Twitter: <a href="https://twitter.com/twannl">twitter.com/twannl</a><br>Bluesky: <a href="https://bsky.app/profile/avanderlee.com">bsky.app/profile/avanderlee.com</a><br>Spotify: <a href="https://open.spotify.com/show/41dH1bzaTZ2ZZsZ9g6UD2a">open.spotify.com/show/41dH1bzaTZ2ZZsZ9g6UD2a</a></p>]]>
+      </description>
+      <content:encoded>
+        <![CDATA[<p>From Apple Design Award to Indie Success: Ryan McLeod’s Journey</p><p>In this episode of the Going Indie Podcast, host Antoine chats with Ryan McLeod, the indie developer behind the award-winning game Blackbox. Ryan, a two-time Apple Design Award winner, shares his journey from indie beginnings to expanding Blackbox for Apple Vision Pro. They discuss the challenges of balancing development with marketing, the impact of Apple’s recognition, and the creative process behind his unique puzzle game. Ryan also reflects on working solo versus building a team, the long-term mindset needed for indie success, and the power of community among indie developers. Don’t miss this insightful conversation packed with lessons and inspiration!</p><p>This episode is sponsored by <a href="https://www.rocketsim.app?utm_source=going-indie&amp;utm_medium=transistor&amp;utm_campaign=s1e4_ryan_mcleod">RocketSim: Build Apps Faster using 30+ features for Xcode's Simulator</a></p><p>Ready to turn your passion into independence? Follow Antoine's course, "From Side Project to Going Indie", at <a href="https://www.going-indie.com">going-indie.com</a>. By purchasing the course through <a href="https://courses.avanderlee.com/?affcode=2082304_cz7tmr0u">this link</a>, 20% of the price will go directly to Ryan McLeod, supporting his indie journey.</p><p>TIMESTAMPS<br></p><ul><li>(00:00) - Winning the Apple Design Award</li>
+<li>(00:11) - Introducing Ryan McLeod and Blackbox</li>
+<li>(01:20) - Ryan's Journey to Indie Development</li>
+<li>(02:16) - The Birth of Blackbox</li>
+<li>(03:10) - Challenges and Creativity in Game Development</li>
+<li>(06:14) - Monetization Strategies and Early Struggles</li>
+<li>(06:50) - The Launch and Initial Reception</li>
+<li>(09:18) - Adjusting Monetization and User Feedback</li>
+<li>(11:15) - The Reality of Indie Success</li>
+<li>(12:07) - Marketing and User Engagement</li>
+<li>(13:14) - Balancing Ethics and Business</li>
+<li>(17:54) - Sponsored by www.rocketsim.app</li>
+<li>(18:46) - The Importance of Analytics</li>
+<li>(33:50) - Maintaining and Updating Blackbox</li>
+<li>(37:06) - Navigating Keynote Reactions and Device Updates</li>
+<li>(37:38) - Balancing Perfection and Practicality in Development</li>
+<li>(38:14) - From Side Project to Going Indie with www.going-indie.com</li>
+<li>(38:37) - Strategies for Efficient Project Setup</li>
+<li>(41:03) - The Importance of Apple Features and Support</li>
+<li>(46:41) - Building Credibility and Maintaining Relationships</li>
+<li>(53:15) - Winning the Apple Design Award</li>
+<li>(56:13) - Venturing into Apple Vision Pro</li>
+<li>(01:01:42) - The Challenges and Rewards of Indie Development</li>
+<li>(01:10:41) - The Importance of Community and Support Networks</li>
+<li>(01:13:31) - Final Thoughts and Advice for Aspiring Indie Developers</li>
+</ul><br>VIDEO<br><a href="https://www.youtube.com/watch?v=yGcmr591rVI" title="Click here to watch a video of this episode.">Click here to watch a video of this episode.</a><br>
+<br>ABOUT OUR GUEST<br>X: <a href="https://x.com/warpling">x.com/warpling</a><br>Bluesky: <a href="https://bsky.app/profile/warpling.bsky.social">bsky.app/profile/warpling.bsky.social</a><br>Blackbox: <a href="https://www.blackboxpuzzles.com">blackboxpuzzles.com</a><p>ABOUT OUR PODCAST<br>Join Antoine van der Lee on Going Indie, the podcast that explores the journeys of independent creators and developers. Each month, Antoine chats with indie creators from around the world, uncovering the strategies, challenges, and habits that helped them turn side projects into thriving businesses. Whether you dream of going indie or want to refine your journey, this podcast delivers real-world insights and practical advice. Ready to take the leap? Follow Antoine’s course, From Side Project to Going Indie, at <a href="https://www.going-indie.com/">going-indie.com</a>.</p><p>Check out the full podcast here:<br><a href="https://www.youtube.com/playlist?list=PLg4qABgFp_nR8uTWuI9EoUa2TFma4ifFv">https://www.youtube.com/playlist?list=PLg4qABgFp_nR8uTWuI9EoUa2TFma4ifFv</a><br>Don’t forget to subscribe!</p><p>Check out my course if you're ready to start your indie journey:<br><a href="https://www.going-indie.com/">https://www.going-indie.com</a></p><p>THIS PODCAST IS MADE POSSIBLE BY SWIFTLEE<br><a href="https://www.avanderlee.com/">https://www.avanderlee.com</a></p><p>AND ROCKETSIM<br>The "Essential Developer Tool for App Developers" as recommended by Apple:<br><a href="https://www.rocketsim.app/">https://www.rocketsim.app</a></p><p>GET IN TOUCH<br>Contact us at <a href="mailto:youtube@avanderlee.com">youtube@avanderlee.com</a></p><p>SPONSOR THE NEXT EPISODE<br>You can find all the details here: <a href="https://podcast.going-indie.com/sponsor">https://podcast.going-indie.com/sponsor</a></p><p>FOLLOW US ON SOCIAL<br>Get updates or reach out to Get updates on our Social Media Profiles!<br>Twitter: <a href="https://twitter.com/twannl">twitter.com/twannl</a><br>Bluesky: <a href="https://bsky.app/profile/avanderlee.com">bsky.app/profile/avanderlee.com</a><br>Spotify: <a href="https://open.spotify.com/show/41dH1bzaTZ2ZZsZ9g6UD2a">open.spotify.com/show/41dH1bzaTZ2ZZsZ9g6UD2a</a></p>]]>
+      </content:encoded>
+      <pubDate>Mon, 03 Feb 2025 09:37:12 +0100</pubDate>
+      <author>Antoine van der Lee</author>
+      <enclosure url="https://media.transistor.fm/9d231516/1d6d2edb.mp3" length="72851892" type="audio/mpeg"/>
+      <itunes:author>Antoine van der Lee</itunes:author>
+      <itunes:duration>4551</itunes:duration>
+      <itunes:summary>
+        <![CDATA[<p>From Apple Design Award to Indie Success: Ryan McLeod’s Journey</p><p>In this episode of the Going Indie Podcast, host Antoine chats with Ryan McLeod, the indie developer behind the award-winning game Blackbox. Ryan, a two-time Apple Design Award winner, shares his journey from indie beginnings to expanding Blackbox for Apple Vision Pro. They discuss the challenges of balancing development with marketing, the impact of Apple’s recognition, and the creative process behind his unique puzzle game. Ryan also reflects on working solo versus building a team, the long-term mindset needed for indie success, and the power of community among indie developers. Don’t miss this insightful conversation packed with lessons and inspiration!</p><p>This episode is sponsored by <a href="https://www.rocketsim.app?utm_source=going-indie&amp;utm_medium=transistor&amp;utm_campaign=s1e4_ryan_mcleod">RocketSim: Build Apps Faster using 30+ features for Xcode's Simulator</a></p><p>Ready to turn your passion into independence? Follow Antoine's course, "From Side Project to Going Indie", at <a href="https://www.going-indie.com">going-indie.com</a>. By purchasing the course through <a href="https://courses.avanderlee.com/?affcode=2082304_cz7tmr0u">this link</a>, 20% of the price will go directly to Ryan McLeod, supporting his indie journey.</p><p>TIMESTAMPS<br></p><ul><li>(00:00) - Winning the Apple Design Award</li>
+<li>(00:11) - Introducing Ryan McLeod and Blackbox</li>
+<li>(01:20) - Ryan's Journey to Indie Development</li>
+<li>(02:16) - The Birth of Blackbox</li>
+<li>(03:10) - Challenges and Creativity in Game Development</li>
+<li>(06:14) - Monetization Strategies and Early Struggles</li>
+<li>(06:50) - The Launch and Initial Reception</li>
+<li>(09:18) - Adjusting Monetization and User Feedback</li>
+<li>(11:15) - The Reality of Indie Success</li>
+<li>(12:07) - Marketing and User Engagement</li>
+<li>(13:14) - Balancing Ethics and Business</li>
+<li>(17:54) - Sponsored by www.rocketsim.app</li>
+<li>(18:46) - The Importance of Analytics</li>
+<li>(33:50) - Maintaining and Updating Blackbox</li>
+<li>(37:06) - Navigating Keynote Reactions and Device Updates</li>
+<li>(37:38) - Balancing Perfection and Practicality in Development</li>
+<li>(38:14) - From Side Project to Going Indie with www.going-indie.com</li>
+<li>(38:37) - Strategies for Efficient Project Setup</li>
+<li>(41:03) - The Importance of Apple Features and Support</li>
+<li>(46:41) - Building Credibility and Maintaining Relationships</li>
+<li>(53:15) - Winning the Apple Design Award</li>
+<li>(56:13) - Venturing into Apple Vision Pro</li>
+<li>(01:01:42) - The Challenges and Rewards of Indie Development</li>
+<li>(01:10:41) - The Importance of Community and Support Networks</li>
+<li>(01:13:31) - Final Thoughts and Advice for Aspiring Indie Developers</li>
+</ul><br>VIDEO<br><a href="https://www.youtube.com/watch?v=yGcmr591rVI" title="Click here to watch a video of this episode.">Click here to watch a video of this episode.</a><br>
+<br>ABOUT OUR GUEST<br>X: <a href="https://x.com/warpling">x.com/warpling</a><br>Bluesky: <a href="https://bsky.app/profile/warpling.bsky.social">bsky.app/profile/warpling.bsky.social</a><br>Blackbox: <a href="https://www.blackboxpuzzles.com">blackboxpuzzles.com</a><p>ABOUT OUR PODCAST<br>Join Antoine van der Lee on Going Indie, the podcast that explores the journeys of independent creators and developers. Each month, Antoine chats with indie creators from around the world, uncovering the strategies, challenges, and habits that helped them turn side projects into thriving businesses. Whether you dream of going indie or want to refine your journey, this podcast delivers real-world insights and practical advice. Ready to take the leap? Follow Antoine’s course, From Side Project to Going Indie, at <a href="https://www.going-indie.com/">going-indie.com</a>.</p><p>Check out the full podcast here:<br><a href="https://www.youtube.com/playlist?list=PLg4qABgFp_nR8uTWuI9EoUa2TFma4ifFv">https://www.youtube.com/playlist?list=PLg4qABgFp_nR8uTWuI9EoUa2TFma4ifFv</a><br>Don’t forget to subscribe!</p><p>Check out my course if you're ready to start your indie journey:<br><a href="https://www.going-indie.com/">https://www.going-indie.com</a></p><p>THIS PODCAST IS MADE POSSIBLE BY SWIFTLEE<br><a href="https://www.avanderlee.com/">https://www.avanderlee.com</a></p><p>AND ROCKETSIM<br>The "Essential Developer Tool for App Developers" as recommended by Apple:<br><a href="https://www.rocketsim.app/">https://www.rocketsim.app</a></p><p>GET IN TOUCH<br>Contact us at <a href="mailto:youtube@avanderlee.com">youtube@avanderlee.com</a></p><p>SPONSOR THE NEXT EPISODE<br>You can find all the details here: <a href="https://podcast.going-indie.com/sponsor">https://podcast.going-indie.com/sponsor</a></p><p>FOLLOW US ON SOCIAL<br>Get updates or reach out to Get updates on our Social Media Profiles!<br>Twitter: <a href="https://twitter.com/twannl">twitter.com/twannl</a><br>Bluesky: <a href="https://bsky.app/profile/avanderlee.com">bsky.app/profile/avanderlee.com</a><br>Spotify: <a href="https://open.spotify.com/show/41dH1bzaTZ2ZZsZ9g6UD2a">open.spotify.com/show/41dH1bzaTZ2ZZsZ9g6UD2a</a></p>]]>
+      </itunes:summary>
+      <itunes:keywords>going indie, independent, freedom, revenue, growth, career</itunes:keywords>
+      <itunes:explicit>No</itunes:explicit>
+      <podcast:transcript url="https://share.transistor.fm/s/9d231516/transcript.txt" type="text/plain"/>
+      <podcast:chapters url="https://share.transistor.fm/s/9d231516/chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>From Apple Design Award to Indie Developer - Klemens Strasser</title>
+      <itunes:episode>3</itunes:episode>
+      <podcast:episode>3</podcast:episode>
+      <itunes:title>From Apple Design Award to Indie Developer - Klemens Strasser</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">e3a7deea-1460-4bbf-a147-5cfb28cdd8e1</guid>
+      <link>https://share.transistor.fm/s/2380d6d1</link>
+      <description>
+        <![CDATA[<p>From Apple Design Award to Indie Developer: Klemens Strasser’s Inspiring Journey</p><p>In this episode of the Going Indie Podcast, host Antoine delves into the fascinating journey of indie developer Klemens Strasser. Klemens, who transitioned from a student Apple Design Award winner to a full-time indie developer, shares his experiences and insights. They discuss his strategy for balancing multiple apps, the importance of accessibility, and lessons learned from his time working on the renowned app Fantastical. Klemens also provides valuable advice for aspiring indie developers, shedding light on marketing, paywall optimization, and maintaining a healthy work-life balance. Don’t miss this inspiring story filled with practical tips and honest reflections. </p><p>This episode is sponsored by <a href="https://www.superwall.com?utm_source=swiftlee&amp;utm_medium=sponsorship&amp;utm_campaign=going_indie_podcast_s1e3">Superwall: Quickly build &amp; test paywalls without shipping updates</a>.</p><p>Ready to turn your passion into independence? Follow Antoine's course, "From Side Project to Going Indie", at <a href="http://www.going-indie.com/?affcode=2082304_hewrelwt">going-indie.com</a>. By purchasing the course through <a href="http://www.going-indie.com/?affcode=2082304_hewrelwt">this link</a>, 20% of the price will go directly to Klemens, supporting his indie journey.</p><p>TIMESTAMPS<br></p><ul><li>(00:00) - Introduction to the Apple Design Awards</li>
+<li>(00:13) - Welcome to the Going Indie Podcast</li>
+<li>(00:48) - Meet Klemens Strasser: Indie Developer</li>
+<li>(02:07) - Journey to Becoming an iOS Developer</li>
+<li>(03:10) - Working on Fantastical</li>
+<li>(10:21) - Winning the Apple Design Award</li>
+<li>(26:11) - The Importance of Accessibility</li>
+<li>(31:53) - Sponsored by www.superwall.com</li>
+<li>(32:35) - Joining the Indie House at WWDC</li>
+<li>(32:40) - The Indie Journey Begins</li>
+<li>(33:12) - Taking the Leap: Planning and Financial Security</li>
+<li>(35:38) - App Development and Paywall Strategies</li>
+<li>(37:14) - The Importance of Marketing and User Feedback</li>
+<li>(41:16) - Balancing Multiple Projects and Learning from Experience</li>
+<li>(01:04:41) - Work-Life Balance and Staying Creative</li>
+<li>(01:09:58) - Closing Thoughts and Advice for Aspiring Indies</li>
+</ul><br>VIDEO<br><a href="https://www.youtube.com/watch?v=re3EU1tb6dY" title="Click here to watch a video of this episode.">Click here to watch a video of this episode.</a><br>
+<br>ABOUT OUR GUEST<br>X: <a href="https://x.com/klemensstrasser">x.com/klemensstrasser</a><br>Bluesky: <a href="https://bsky.app/profile/strasser.bsky.social">bsky.app/profile/strasser.bsky.social</a><br>Art of Fauna - Nature Puzzles: <a href="https://apps.apple.com/app/apple-store/id1630468596">apps.apple.com/app/apple-store/id1630468596</a><br>Personal website: <a href="https://strasser.app">strasser.app</a><p>ABOUT OUR PODCAST<br>Join Antoine van der Lee on Going Indie, the podcast that explores the journeys of independent creators and developers. Each month, Antoine chats with indie creators from around the world, uncovering the strategies, challenges, and habits that helped them turn side projects into thriving businesses. Whether you dream of going indie or want to refine your journey, this podcast delivers real-world insights and practical advice. Ready to take the leap? Follow Antoine’s course, From Side Project to Going Indie, at <a href="https://www.going-indie.com/">going-indie.com</a>.</p><p>Check out the full podcast here:<br><a href="https://www.youtube.com/playlist?list=PLg4qABgFp_nR8uTWuI9EoUa2TFma4ifFv">https://www.youtube.com/playlist?list=PLg4qABgFp_nR8uTWuI9EoUa2TFma4ifFv</a><br>Don’t forget to subscribe!</p><p>Check out my course if you're ready to start your indie journey:<br><a href="https://www.going-indie.com/">https://www.going-indie.com</a></p><p>THIS PODCAST IS MADE POSSIBLE BY SWIFTLEE<br><a href="https://www.avanderlee.com/">https://www.avanderlee.com</a></p><p>AND ROCKETSIM<br>The "Essential Developer Tool for App Developers" as recommended by Apple:<br><a href="https://www.rocketsim.app/">https://www.rocketsim.app</a></p><p>GET IN TOUCH<br>Contact us on <a href="mailto:youtube@avanderlee.com">youtube@avanderlee.com</a></p><p>SPONSOR THE NEXT EPISODE<br>You can find all the details here: <a href="https://podcast.going-indie.com/sponsor">https://podcast.going-indie.com/sponsor</a></p><p>FOLLOW US ON SOCIAL<br>Get updates or reach out to Get updates on our Social Media Profiles!<br>Twitter: <a href="https://twitter.com/twannl">twitter.com/twannl</a><br>Bluesky: <a href="https://bsky.app/profile/avanderlee.com">bsky.app/profile/avanderlee.com</a><br>Spotify: <a href="https://open.spotify.com/show/41dH1bzaTZ2ZZsZ9g6UD2a">open.spotify.com/show/41dH1bzaTZ2ZZsZ9g6UD2a</a></p>]]>
+      </description>
+      <content:encoded>
+        <![CDATA[<p>From Apple Design Award to Indie Developer: Klemens Strasser’s Inspiring Journey</p><p>In this episode of the Going Indie Podcast, host Antoine delves into the fascinating journey of indie developer Klemens Strasser. Klemens, who transitioned from a student Apple Design Award winner to a full-time indie developer, shares his experiences and insights. They discuss his strategy for balancing multiple apps, the importance of accessibility, and lessons learned from his time working on the renowned app Fantastical. Klemens also provides valuable advice for aspiring indie developers, shedding light on marketing, paywall optimization, and maintaining a healthy work-life balance. Don’t miss this inspiring story filled with practical tips and honest reflections. </p><p>This episode is sponsored by <a href="https://www.superwall.com?utm_source=swiftlee&amp;utm_medium=sponsorship&amp;utm_campaign=going_indie_podcast_s1e3">Superwall: Quickly build &amp; test paywalls without shipping updates</a>.</p><p>Ready to turn your passion into independence? Follow Antoine's course, "From Side Project to Going Indie", at <a href="http://www.going-indie.com/?affcode=2082304_hewrelwt">going-indie.com</a>. By purchasing the course through <a href="http://www.going-indie.com/?affcode=2082304_hewrelwt">this link</a>, 20% of the price will go directly to Klemens, supporting his indie journey.</p><p>TIMESTAMPS<br></p><ul><li>(00:00) - Introduction to the Apple Design Awards</li>
+<li>(00:13) - Welcome to the Going Indie Podcast</li>
+<li>(00:48) - Meet Klemens Strasser: Indie Developer</li>
+<li>(02:07) - Journey to Becoming an iOS Developer</li>
+<li>(03:10) - Working on Fantastical</li>
+<li>(10:21) - Winning the Apple Design Award</li>
+<li>(26:11) - The Importance of Accessibility</li>
+<li>(31:53) - Sponsored by www.superwall.com</li>
+<li>(32:35) - Joining the Indie House at WWDC</li>
+<li>(32:40) - The Indie Journey Begins</li>
+<li>(33:12) - Taking the Leap: Planning and Financial Security</li>
+<li>(35:38) - App Development and Paywall Strategies</li>
+<li>(37:14) - The Importance of Marketing and User Feedback</li>
+<li>(41:16) - Balancing Multiple Projects and Learning from Experience</li>
+<li>(01:04:41) - Work-Life Balance and Staying Creative</li>
+<li>(01:09:58) - Closing Thoughts and Advice for Aspiring Indies</li>
+</ul><br>VIDEO<br><a href="https://www.youtube.com/watch?v=re3EU1tb6dY" title="Click here to watch a video of this episode.">Click here to watch a video of this episode.</a><br>
+<br>ABOUT OUR GUEST<br>X: <a href="https://x.com/klemensstrasser">x.com/klemensstrasser</a><br>Bluesky: <a href="https://bsky.app/profile/strasser.bsky.social">bsky.app/profile/strasser.bsky.social</a><br>Art of Fauna - Nature Puzzles: <a href="https://apps.apple.com/app/apple-store/id1630468596">apps.apple.com/app/apple-store/id1630468596</a><br>Personal website: <a href="https://strasser.app">strasser.app</a><p>ABOUT OUR PODCAST<br>Join Antoine van der Lee on Going Indie, the podcast that explores the journeys of independent creators and developers. Each month, Antoine chats with indie creators from around the world, uncovering the strategies, challenges, and habits that helped them turn side projects into thriving businesses. Whether you dream of going indie or want to refine your journey, this podcast delivers real-world insights and practical advice. Ready to take the leap? Follow Antoine’s course, From Side Project to Going Indie, at <a href="https://www.going-indie.com/">going-indie.com</a>.</p><p>Check out the full podcast here:<br><a href="https://www.youtube.com/playlist?list=PLg4qABgFp_nR8uTWuI9EoUa2TFma4ifFv">https://www.youtube.com/playlist?list=PLg4qABgFp_nR8uTWuI9EoUa2TFma4ifFv</a><br>Don’t forget to subscribe!</p><p>Check out my course if you're ready to start your indie journey:<br><a href="https://www.going-indie.com/">https://www.going-indie.com</a></p><p>THIS PODCAST IS MADE POSSIBLE BY SWIFTLEE<br><a href="https://www.avanderlee.com/">https://www.avanderlee.com</a></p><p>AND ROCKETSIM<br>The "Essential Developer Tool for App Developers" as recommended by Apple:<br><a href="https://www.rocketsim.app/">https://www.rocketsim.app</a></p><p>GET IN TOUCH<br>Contact us on <a href="mailto:youtube@avanderlee.com">youtube@avanderlee.com</a></p><p>SPONSOR THE NEXT EPISODE<br>You can find all the details here: <a href="https://podcast.going-indie.com/sponsor">https://podcast.going-indie.com/sponsor</a></p><p>FOLLOW US ON SOCIAL<br>Get updates or reach out to Get updates on our Social Media Profiles!<br>Twitter: <a href="https://twitter.com/twannl">twitter.com/twannl</a><br>Bluesky: <a href="https://bsky.app/profile/avanderlee.com">bsky.app/profile/avanderlee.com</a><br>Spotify: <a href="https://open.spotify.com/show/41dH1bzaTZ2ZZsZ9g6UD2a">open.spotify.com/show/41dH1bzaTZ2ZZsZ9g6UD2a</a></p>]]>
+      </content:encoded>
+      <pubDate>Sun, 05 Jan 2025 14:38:19 +0100</pubDate>
+      <author>Antoine van der Lee</author>
+      <enclosure url="https://media.transistor.fm/2380d6d1/1a57b154.mp3" length="69854698" type="audio/mpeg"/>
+      <itunes:author>Antoine van der Lee</itunes:author>
+      <itunes:duration>4364</itunes:duration>
+      <itunes:summary>
+        <![CDATA[<p>From Apple Design Award to Indie Developer: Klemens Strasser’s Inspiring Journey</p><p>In this episode of the Going Indie Podcast, host Antoine delves into the fascinating journey of indie developer Klemens Strasser. Klemens, who transitioned from a student Apple Design Award winner to a full-time indie developer, shares his experiences and insights. They discuss his strategy for balancing multiple apps, the importance of accessibility, and lessons learned from his time working on the renowned app Fantastical. Klemens also provides valuable advice for aspiring indie developers, shedding light on marketing, paywall optimization, and maintaining a healthy work-life balance. Don’t miss this inspiring story filled with practical tips and honest reflections. </p><p>This episode is sponsored by <a href="https://www.superwall.com?utm_source=swiftlee&amp;utm_medium=sponsorship&amp;utm_campaign=going_indie_podcast_s1e3">Superwall: Quickly build &amp; test paywalls without shipping updates</a>.</p><p>Ready to turn your passion into independence? Follow Antoine's course, "From Side Project to Going Indie", at <a href="http://www.going-indie.com/?affcode=2082304_hewrelwt">going-indie.com</a>. By purchasing the course through <a href="http://www.going-indie.com/?affcode=2082304_hewrelwt">this link</a>, 20% of the price will go directly to Klemens, supporting his indie journey.</p><p>TIMESTAMPS<br></p><ul><li>(00:00) - Introduction to the Apple Design Awards</li>
+<li>(00:13) - Welcome to the Going Indie Podcast</li>
+<li>(00:48) - Meet Klemens Strasser: Indie Developer</li>
+<li>(02:07) - Journey to Becoming an iOS Developer</li>
+<li>(03:10) - Working on Fantastical</li>
+<li>(10:21) - Winning the Apple Design Award</li>
+<li>(26:11) - The Importance of Accessibility</li>
+<li>(31:53) - Sponsored by www.superwall.com</li>
+<li>(32:35) - Joining the Indie House at WWDC</li>
+<li>(32:40) - The Indie Journey Begins</li>
+<li>(33:12) - Taking the Leap: Planning and Financial Security</li>
+<li>(35:38) - App Development and Paywall Strategies</li>
+<li>(37:14) - The Importance of Marketing and User Feedback</li>
+<li>(41:16) - Balancing Multiple Projects and Learning from Experience</li>
+<li>(01:04:41) - Work-Life Balance and Staying Creative</li>
+<li>(01:09:58) - Closing Thoughts and Advice for Aspiring Indies</li>
+</ul><br>VIDEO<br><a href="https://www.youtube.com/watch?v=re3EU1tb6dY" title="Click here to watch a video of this episode.">Click here to watch a video of this episode.</a><br>
+<br>ABOUT OUR GUEST<br>X: <a href="https://x.com/klemensstrasser">x.com/klemensstrasser</a><br>Bluesky: <a href="https://bsky.app/profile/strasser.bsky.social">bsky.app/profile/strasser.bsky.social</a><br>Art of Fauna - Nature Puzzles: <a href="https://apps.apple.com/app/apple-store/id1630468596">apps.apple.com/app/apple-store/id1630468596</a><br>Personal website: <a href="https://strasser.app">strasser.app</a><p>ABOUT OUR PODCAST<br>Join Antoine van der Lee on Going Indie, the podcast that explores the journeys of independent creators and developers. Each month, Antoine chats with indie creators from around the world, uncovering the strategies, challenges, and habits that helped them turn side projects into thriving businesses. Whether you dream of going indie or want to refine your journey, this podcast delivers real-world insights and practical advice. Ready to take the leap? Follow Antoine’s course, From Side Project to Going Indie, at <a href="https://www.going-indie.com/">going-indie.com</a>.</p><p>Check out the full podcast here:<br><a href="https://www.youtube.com/playlist?list=PLg4qABgFp_nR8uTWuI9EoUa2TFma4ifFv">https://www.youtube.com/playlist?list=PLg4qABgFp_nR8uTWuI9EoUa2TFma4ifFv</a><br>Don’t forget to subscribe!</p><p>Check out my course if you're ready to start your indie journey:<br><a href="https://www.going-indie.com/">https://www.going-indie.com</a></p><p>THIS PODCAST IS MADE POSSIBLE BY SWIFTLEE<br><a href="https://www.avanderlee.com/">https://www.avanderlee.com</a></p><p>AND ROCKETSIM<br>The "Essential Developer Tool for App Developers" as recommended by Apple:<br><a href="https://www.rocketsim.app/">https://www.rocketsim.app</a></p><p>GET IN TOUCH<br>Contact us on <a href="mailto:youtube@avanderlee.com">youtube@avanderlee.com</a></p><p>SPONSOR THE NEXT EPISODE<br>You can find all the details here: <a href="https://podcast.going-indie.com/sponsor">https://podcast.going-indie.com/sponsor</a></p><p>FOLLOW US ON SOCIAL<br>Get updates or reach out to Get updates on our Social Media Profiles!<br>Twitter: <a href="https://twitter.com/twannl">twitter.com/twannl</a><br>Bluesky: <a href="https://bsky.app/profile/avanderlee.com">bsky.app/profile/avanderlee.com</a><br>Spotify: <a href="https://open.spotify.com/show/41dH1bzaTZ2ZZsZ9g6UD2a">open.spotify.com/show/41dH1bzaTZ2ZZsZ9g6UD2a</a></p>]]>
+      </itunes:summary>
+      <itunes:keywords>going indie, independent, freedom, revenue, growth, career</itunes:keywords>
+      <itunes:explicit>No</itunes:explicit>
+      <podcast:transcript url="https://share.transistor.fm/s/2380d6d1/transcript.txt" type="text/plain"/>
+      <podcast:chapters url="https://share.transistor.fm/s/2380d6d1/chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>The Golden Ratio - Hidde van der Ploeg</title>
+      <itunes:episode>2</itunes:episode>
+      <podcast:episode>2</podcast:episode>
+      <itunes:title>The Golden Ratio - Hidde van der Ploeg</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">1ed3e70d-87f1-4191-8fec-15f7cb16eba8</guid>
+      <link>https://share.transistor.fm/s/bbe4cf3c</link>
+      <description>
+        <![CDATA[<p>Exploring the Indie Journey: From Designer to Successful App Developer</p><p>In this episode of Going Indie Podcast, we sit down with Hidde van der Ploeg, an indie developer and designer. Hidde shares his journey from being a designer to teaching himself to code and building successful apps like Gola, NowPlaying, and Helm. He talks about starting with Objective-C, transitioning to Swift, and the challenges and triumphs along the way. Hidde also discusses the importance of design consistency, dealing with client projects, the role of inspiration, and why collaboration can be beneficial for indie developers. This episode is a treasure trove of insights for aspiring indie developers, designers, and anyone interested in the intersection of design and development.</p><p>This episode is sponsored by <a href="https://go.adapty.io/adapty.main">Adapty: Revenue manage­ment platform for mobile apps</a>.</p><p>Ready to turn your passion into independence? Follow Antoine's course, "From Side Project to Going Indie", at <a href="https://www.going-indie.com">going-indie.com</a>.</p><p>TIMESTAMPS<br></p><ul><li>(00:00) - Introduction to the Golden Ratio</li>
+<li>(00:13) - Welcome to the Deep Podcast</li>
+<li>(00:21) - Interview with Hidde van der Ploeg</li>
+<li>(00:35) - Hidde's Journey from Designer to Developer</li>
+<li>(03:20) - Learning to Code: Hidde's Experience</li>
+<li>(05:20) - First App Development Challenges</li>
+<li>(06:03) - The Evolution of Hidde's Apps</li>
+<li>(06:54) - The Importance of WatchOS</li>
+<li>(10:51) - Transitioning to Full-Time Indie Development</li>
+<li>(19:29) - Adapty Sponsorship</li>
+<li>(20:19) - How you can go Indie</li>
+<li>(21:05) - Balancing Client Work and Indie Projects</li>
+<li>(23:03) - Design Inspiration and Style</li>
+<li>(29:53) - Understanding the Design Process</li>
+<li>(30:29) - Starting with a Problem</li>
+<li>(31:05) - Designing for Clarity and Personal Touch</li>
+<li>(33:09) - Balancing Functionality and Aesthetics</li>
+<li>(37:03) - Importance of Consistency in Design</li>
+<li>(38:39) - Hierarchy and Spacing in Design</li>
+<li>(42:29) - Learning Design Through Practice</li>
+<li>(52:49) - Collaborating and Sharing Ideas</li>
+<li>(54:37) - Challenges and Solutions in Indie Development</li>
+<li>(55:28) - Working with Partners and Revenue Sharing</li>
+<li>(58:57) - Concluding Thoughts and Inspirations</li>
+</ul><br>VIDEO<br><a href="https://www.youtube.com/watch?v=a-txaJNI6iM" title="Click here to watch a video of this episode.">Click here to watch a video of this episode.</a><br>
+<br>ABOUT OUR GUEST<br>Twitter: <a href="https://twitter.com/hiddevdploeg">twitter.com/hiddevdploeg</a><br>Helm for App Store Connect: <a href="https://www.helm-app.com">helm-app.com</a><p>ABOUT OUR PODCAST<br>Join Antoine van der Lee on Going Indie, the podcast that explores the journeys of independent creators and developers. Each month, Antoine chats with indie creators from around the world, uncovering the strategies, challenges, and habits that helped them turn side projects into thriving businesses. Whether you dream of going indie or want to refine your journey, this podcast delivers real-world insights and practical advice. Ready to take the leap? Follow Antoine’s course, From Side Project to Going Indie, at <a href="https://www.going-indie.com">going-indie.com</a>.</p><p>Check out the full podcast here:<br><a href="https://www.youtube.com/playlist?list=PLg4qABgFp_nR8uTWuI9EoUa2TFma4ifFv">https://www.youtube.com/playlist?list=PLg4qABgFp_nR8uTWuI9EoUa2TFma4ifFv</a><br>Don’t forget to subscribe!</p><p>Check out my course if you're ready to start your indie journey:<br><a href="https://www.going-indie.com">https://www.going-indie.com</a></p><p>THIS PODCAST IS MADE POSSIBLE BY SWIFTLEE<br><a href="https://www.avanderlee.com">https://www.avanderlee.com</a></p><p>AND ROCKETSIM<br>The "Essential Developer Tool for App Developers" as recommended by Apple:<br><a href="https://www.rocketsim.app">https://www.rocketsim.app</a></p><p>GET IN TOUCH<br>Contact us on <a href="mailto:youtube@avanderlee.com">youtube@avanderlee.com</a></p><p>SPONSOR THE NEXT EPISODE<br>You can find all the details here: <a href="https://podcast.going-indie.com/sponsor">https://podcast.going-indie.com/sponsor</a></p><p>FOLLOW US ON SOCIAL<br>Get updates or reach out to Get updates on our Social Media Profiles!<br>Twitter: <a href="https://twitter.com/twannl">twitter.com/twannl</a><br>Spotify: <a href="https://open.spotify.com/show/41dH1bzaTZ2ZZsZ9g6UD2a">open.spotify.com/show/41dH1bzaTZ2ZZsZ9g6UD2a</a></p>]]>
+      </description>
+      <content:encoded>
+        <![CDATA[<p>Exploring the Indie Journey: From Designer to Successful App Developer</p><p>In this episode of Going Indie Podcast, we sit down with Hidde van der Ploeg, an indie developer and designer. Hidde shares his journey from being a designer to teaching himself to code and building successful apps like Gola, NowPlaying, and Helm. He talks about starting with Objective-C, transitioning to Swift, and the challenges and triumphs along the way. Hidde also discusses the importance of design consistency, dealing with client projects, the role of inspiration, and why collaboration can be beneficial for indie developers. This episode is a treasure trove of insights for aspiring indie developers, designers, and anyone interested in the intersection of design and development.</p><p>This episode is sponsored by <a href="https://go.adapty.io/adapty.main">Adapty: Revenue manage­ment platform for mobile apps</a>.</p><p>Ready to turn your passion into independence? Follow Antoine's course, "From Side Project to Going Indie", at <a href="https://www.going-indie.com">going-indie.com</a>.</p><p>TIMESTAMPS<br></p><ul><li>(00:00) - Introduction to the Golden Ratio</li>
+<li>(00:13) - Welcome to the Deep Podcast</li>
+<li>(00:21) - Interview with Hidde van der Ploeg</li>
+<li>(00:35) - Hidde's Journey from Designer to Developer</li>
+<li>(03:20) - Learning to Code: Hidde's Experience</li>
+<li>(05:20) - First App Development Challenges</li>
+<li>(06:03) - The Evolution of Hidde's Apps</li>
+<li>(06:54) - The Importance of WatchOS</li>
+<li>(10:51) - Transitioning to Full-Time Indie Development</li>
+<li>(19:29) - Adapty Sponsorship</li>
+<li>(20:19) - How you can go Indie</li>
+<li>(21:05) - Balancing Client Work and Indie Projects</li>
+<li>(23:03) - Design Inspiration and Style</li>
+<li>(29:53) - Understanding the Design Process</li>
+<li>(30:29) - Starting with a Problem</li>
+<li>(31:05) - Designing for Clarity and Personal Touch</li>
+<li>(33:09) - Balancing Functionality and Aesthetics</li>
+<li>(37:03) - Importance of Consistency in Design</li>
+<li>(38:39) - Hierarchy and Spacing in Design</li>
+<li>(42:29) - Learning Design Through Practice</li>
+<li>(52:49) - Collaborating and Sharing Ideas</li>
+<li>(54:37) - Challenges and Solutions in Indie Development</li>
+<li>(55:28) - Working with Partners and Revenue Sharing</li>
+<li>(58:57) - Concluding Thoughts and Inspirations</li>
+</ul><br>VIDEO<br><a href="https://www.youtube.com/watch?v=a-txaJNI6iM" title="Click here to watch a video of this episode.">Click here to watch a video of this episode.</a><br>
+<br>ABOUT OUR GUEST<br>Twitter: <a href="https://twitter.com/hiddevdploeg">twitter.com/hiddevdploeg</a><br>Helm for App Store Connect: <a href="https://www.helm-app.com">helm-app.com</a><p>ABOUT OUR PODCAST<br>Join Antoine van der Lee on Going Indie, the podcast that explores the journeys of independent creators and developers. Each month, Antoine chats with indie creators from around the world, uncovering the strategies, challenges, and habits that helped them turn side projects into thriving businesses. Whether you dream of going indie or want to refine your journey, this podcast delivers real-world insights and practical advice. Ready to take the leap? Follow Antoine’s course, From Side Project to Going Indie, at <a href="https://www.going-indie.com">going-indie.com</a>.</p><p>Check out the full podcast here:<br><a href="https://www.youtube.com/playlist?list=PLg4qABgFp_nR8uTWuI9EoUa2TFma4ifFv">https://www.youtube.com/playlist?list=PLg4qABgFp_nR8uTWuI9EoUa2TFma4ifFv</a><br>Don’t forget to subscribe!</p><p>Check out my course if you're ready to start your indie journey:<br><a href="https://www.going-indie.com">https://www.going-indie.com</a></p><p>THIS PODCAST IS MADE POSSIBLE BY SWIFTLEE<br><a href="https://www.avanderlee.com">https://www.avanderlee.com</a></p><p>AND ROCKETSIM<br>The "Essential Developer Tool for App Developers" as recommended by Apple:<br><a href="https://www.rocketsim.app">https://www.rocketsim.app</a></p><p>GET IN TOUCH<br>Contact us on <a href="mailto:youtube@avanderlee.com">youtube@avanderlee.com</a></p><p>SPONSOR THE NEXT EPISODE<br>You can find all the details here: <a href="https://podcast.going-indie.com/sponsor">https://podcast.going-indie.com/sponsor</a></p><p>FOLLOW US ON SOCIAL<br>Get updates or reach out to Get updates on our Social Media Profiles!<br>Twitter: <a href="https://twitter.com/twannl">twitter.com/twannl</a><br>Spotify: <a href="https://open.spotify.com/show/41dH1bzaTZ2ZZsZ9g6UD2a">open.spotify.com/show/41dH1bzaTZ2ZZsZ9g6UD2a</a></p>]]>
+      </content:encoded>
+      <pubDate>Thu, 07 Nov 2024 09:45:48 +0100</pubDate>
+      <author>Antoine van der Lee</author>
+      <enclosure url="https://media.transistor.fm/bbe4cf3c/af8496dc.mp3" length="57424923" type="audio/mpeg"/>
+      <itunes:author>Antoine van der Lee</itunes:author>
+      <itunes:duration>3587</itunes:duration>
+      <itunes:summary>
+        <![CDATA[<p>Exploring the Indie Journey: From Designer to Successful App Developer</p><p>In this episode of Going Indie Podcast, we sit down with Hidde van der Ploeg, an indie developer and designer. Hidde shares his journey from being a designer to teaching himself to code and building successful apps like Gola, NowPlaying, and Helm. He talks about starting with Objective-C, transitioning to Swift, and the challenges and triumphs along the way. Hidde also discusses the importance of design consistency, dealing with client projects, the role of inspiration, and why collaboration can be beneficial for indie developers. This episode is a treasure trove of insights for aspiring indie developers, designers, and anyone interested in the intersection of design and development.</p><p>This episode is sponsored by <a href="https://go.adapty.io/adapty.main">Adapty: Revenue manage­ment platform for mobile apps</a>.</p><p>Ready to turn your passion into independence? Follow Antoine's course, "From Side Project to Going Indie", at <a href="https://www.going-indie.com">going-indie.com</a>.</p><p>TIMESTAMPS<br></p><ul><li>(00:00) - Introduction to the Golden Ratio</li>
+<li>(00:13) - Welcome to the Deep Podcast</li>
+<li>(00:21) - Interview with Hidde van der Ploeg</li>
+<li>(00:35) - Hidde's Journey from Designer to Developer</li>
+<li>(03:20) - Learning to Code: Hidde's Experience</li>
+<li>(05:20) - First App Development Challenges</li>
+<li>(06:03) - The Evolution of Hidde's Apps</li>
+<li>(06:54) - The Importance of WatchOS</li>
+<li>(10:51) - Transitioning to Full-Time Indie Development</li>
+<li>(19:29) - Adapty Sponsorship</li>
+<li>(20:19) - How you can go Indie</li>
+<li>(21:05) - Balancing Client Work and Indie Projects</li>
+<li>(23:03) - Design Inspiration and Style</li>
+<li>(29:53) - Understanding the Design Process</li>
+<li>(30:29) - Starting with a Problem</li>
+<li>(31:05) - Designing for Clarity and Personal Touch</li>
+<li>(33:09) - Balancing Functionality and Aesthetics</li>
+<li>(37:03) - Importance of Consistency in Design</li>
+<li>(38:39) - Hierarchy and Spacing in Design</li>
+<li>(42:29) - Learning Design Through Practice</li>
+<li>(52:49) - Collaborating and Sharing Ideas</li>
+<li>(54:37) - Challenges and Solutions in Indie Development</li>
+<li>(55:28) - Working with Partners and Revenue Sharing</li>
+<li>(58:57) - Concluding Thoughts and Inspirations</li>
+</ul><br>VIDEO<br><a href="https://www.youtube.com/watch?v=a-txaJNI6iM" title="Click here to watch a video of this episode.">Click here to watch a video of this episode.</a><br>
+<br>ABOUT OUR GUEST<br>Twitter: <a href="https://twitter.com/hiddevdploeg">twitter.com/hiddevdploeg</a><br>Helm for App Store Connect: <a href="https://www.helm-app.com">helm-app.com</a><p>ABOUT OUR PODCAST<br>Join Antoine van der Lee on Going Indie, the podcast that explores the journeys of independent creators and developers. Each month, Antoine chats with indie creators from around the world, uncovering the strategies, challenges, and habits that helped them turn side projects into thriving businesses. Whether you dream of going indie or want to refine your journey, this podcast delivers real-world insights and practical advice. Ready to take the leap? Follow Antoine’s course, From Side Project to Going Indie, at <a href="https://www.going-indie.com">going-indie.com</a>.</p><p>Check out the full podcast here:<br><a href="https://www.youtube.com/playlist?list=PLg4qABgFp_nR8uTWuI9EoUa2TFma4ifFv">https://www.youtube.com/playlist?list=PLg4qABgFp_nR8uTWuI9EoUa2TFma4ifFv</a><br>Don’t forget to subscribe!</p><p>Check out my course if you're ready to start your indie journey:<br><a href="https://www.going-indie.com">https://www.going-indie.com</a></p><p>THIS PODCAST IS MADE POSSIBLE BY SWIFTLEE<br><a href="https://www.avanderlee.com">https://www.avanderlee.com</a></p><p>AND ROCKETSIM<br>The "Essential Developer Tool for App Developers" as recommended by Apple:<br><a href="https://www.rocketsim.app">https://www.rocketsim.app</a></p><p>GET IN TOUCH<br>Contact us on <a href="mailto:youtube@avanderlee.com">youtube@avanderlee.com</a></p><p>SPONSOR THE NEXT EPISODE<br>You can find all the details here: <a href="https://podcast.going-indie.com/sponsor">https://podcast.going-indie.com/sponsor</a></p><p>FOLLOW US ON SOCIAL<br>Get updates or reach out to Get updates on our Social Media Profiles!<br>Twitter: <a href="https://twitter.com/twannl">twitter.com/twannl</a><br>Spotify: <a href="https://open.spotify.com/show/41dH1bzaTZ2ZZsZ9g6UD2a">open.spotify.com/show/41dH1bzaTZ2ZZsZ9g6UD2a</a></p>]]>
+      </itunes:summary>
+      <itunes:keywords>going indie, independent, freedom, revenue, growth, career</itunes:keywords>
+      <itunes:explicit>No</itunes:explicit>
+      <podcast:transcript url="https://share.transistor.fm/s/bbe4cf3c/transcript.txt" type="text/plain"/>
+      <podcast:chapters url="https://share.transistor.fm/s/bbe4cf3c/chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>Shipping side projects in 2-2-2 Easy Steps - Jordi Bruin</title>
+      <itunes:episode>1</itunes:episode>
+      <podcast:episode>1</podcast:episode>
+      <itunes:title>Shipping side projects in 2-2-2 Easy Steps - Jordi Bruin</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">e1373b0a-7f20-4b5d-9edb-82021713ba0c</guid>
+      <link>https://share.transistor.fm/s/93c0d877</link>
+      <description>
+        <![CDATA[<p>In the premiere episode of the Going Indie Podcast, host Antoine dives deep with seasoned indie developer <a href="https://twitter.com/jordibruin">Jordi Bruin</a>. </p><p>They explore the intricacies of managing and updating multiple apps, fast-paced development strategies, and transitioning from industry analyst to indie developer. The conversation highlights leveraging new APIs for inspiration and balancing personal and professional projects. Jordi also shares <a href="https://gumroad.com/a/771970163/bltks">his unique '2-2-2 methodology' for app creation</a>, tips on building a personal audience, staying motivated, and embracing the indie lifestyle. </p><p>This episode is sponsored by <a href="https://www.superwall.com?utm_source=going-indie&amp;utm_medium=sponsorship&amp;utm_campaign=superwall">superwall.com: Quickly build &amp; test paywalls without shipping updates.</a></p><p>Ready to turn your passion into independence? Follow Antoine's course, <em>"From Side Project to Going Indie"</em>, at <a href="https://www.going-indie.com">going-indie.com</a>.</p><p>TIMESTAMPS<br></p><ul><li>(00:00) - New APIs and Inspiration</li>
+<li>(00:17) - Introduction to the Going Indie Podcast</li>
+<li>(00:49) - Meet Jordi Bruin: Indie Developer</li>
+<li>(01:18) - Jordi's Journey to Development</li>
+<li>(02:24) - From Agency to Indie: The Transition</li>
+<li>(04:27) - Early Projects and Learning Curves</li>
+<li>(07:59) - Going Full-Time Indie</li>
+<li>(12:55) - Mac Utility Apps and Quick Success</li>
+<li>(13:41) - The Notch App and Press Attention</li>
+<li>(16:42) - SuperWall Sponsorship</li>
+<li>(17:40) - Leveraging New APIs for Innovation</li>
+<li>(30:20) - The 2-2-2 Methodology</li>
+<li>(33:28) - The Two-Week Release Strategy</li>
+<li>(34:33) - Prioritizing Core Features</li>
+<li>(35:27) - Leveraging Past Projects</li>
+<li>(36:14) - Iterative Development and Feedback</li>
+<li>(39:16) - The Bakery App Success Story</li>
+<li>(43:11) - Maintaining and Updating Apps</li>
+<li>(53:53) - Building an Audience and Marketing</li>
+<li>(01:04:55) - Tips for Aspiring Indie Developers</li>
+</ul><br>VIDEO<br><a href="https://www.youtube.com/watch?v=lDsIaAZF--U" title="Click here to watch a video of this episode.">Click here to watch a video of this episode.</a><br>
+<br>ABOUT OUR GUEST<br>Twitter: https://twitter.com/jordibruin<br>2-2-2 Methodology Course: https://gumroad.com/a/771970163/bltks<p>ABOUT OUR PODCAST<br>Join Antoine van der Lee on Going Indie, the podcast that explores the journeys of independent creators and developers. Each month, Antoine chats with indie creators from around the world, uncovering the strategies, challenges, and habits that helped them turn side projects into thriving businesses. Whether you dream of going indie or want to refine your journey, this podcast delivers real-world insights and practical advice. Ready to take the leap? Follow Antoine’s course, From Side Project to Going Indie, at https://www.going-indie.com.</p><p>Check out the full podcast here:<br>https://www.youtube.com/playlist?list=PLg4qABgFp_nR8uTWuI9EoUa2TFma4ifFv<br>Don’t forget to subscribe!</p><p>Check out my course if you're ready to start your indie journey:<br>https://www.going-indie.com</p><p>THIS PODCAST IS MADE POSSIBLE BY SWIFTLEE<br>https://www.avanderlee.com</p><p>AND ROCKETSIM<br>The "Essential Developer Tool for App Developers" as recommended by Apple:<br>https://www.rocketsim.app</p><p>GET IN TOUCH<br>Contact us on youtube@avanderlee.com</p><p>SPONSOR THE NEXT EPISODE<br>You can find all the details here: https://podcast.going-indie.com/sponsor</p><p>FOLLOW US ON SOCIAL<br>Get updates or reach out to Get updates on our Social Media Profiles!<br>Twitter: https://twitter.com/twannl<br>Spotify: https://open.spotify.com/show/41dH1bzaTZ2ZZsZ9g6UD2a</p>]]>
+      </description>
+      <content:encoded>
+        <![CDATA[<p>In the premiere episode of the Going Indie Podcast, host Antoine dives deep with seasoned indie developer <a href="https://twitter.com/jordibruin">Jordi Bruin</a>. </p><p>They explore the intricacies of managing and updating multiple apps, fast-paced development strategies, and transitioning from industry analyst to indie developer. The conversation highlights leveraging new APIs for inspiration and balancing personal and professional projects. Jordi also shares <a href="https://gumroad.com/a/771970163/bltks">his unique '2-2-2 methodology' for app creation</a>, tips on building a personal audience, staying motivated, and embracing the indie lifestyle. </p><p>This episode is sponsored by <a href="https://www.superwall.com?utm_source=going-indie&amp;utm_medium=sponsorship&amp;utm_campaign=superwall">superwall.com: Quickly build &amp; test paywalls without shipping updates.</a></p><p>Ready to turn your passion into independence? Follow Antoine's course, <em>"From Side Project to Going Indie"</em>, at <a href="https://www.going-indie.com">going-indie.com</a>.</p><p>TIMESTAMPS<br></p><ul><li>(00:00) - New APIs and Inspiration</li>
+<li>(00:17) - Introduction to the Going Indie Podcast</li>
+<li>(00:49) - Meet Jordi Bruin: Indie Developer</li>
+<li>(01:18) - Jordi's Journey to Development</li>
+<li>(02:24) - From Agency to Indie: The Transition</li>
+<li>(04:27) - Early Projects and Learning Curves</li>
+<li>(07:59) - Going Full-Time Indie</li>
+<li>(12:55) - Mac Utility Apps and Quick Success</li>
+<li>(13:41) - The Notch App and Press Attention</li>
+<li>(16:42) - SuperWall Sponsorship</li>
+<li>(17:40) - Leveraging New APIs for Innovation</li>
+<li>(30:20) - The 2-2-2 Methodology</li>
+<li>(33:28) - The Two-Week Release Strategy</li>
+<li>(34:33) - Prioritizing Core Features</li>
+<li>(35:27) - Leveraging Past Projects</li>
+<li>(36:14) - Iterative Development and Feedback</li>
+<li>(39:16) - The Bakery App Success Story</li>
+<li>(43:11) - Maintaining and Updating Apps</li>
+<li>(53:53) - Building an Audience and Marketing</li>
+<li>(01:04:55) - Tips for Aspiring Indie Developers</li>
+</ul><br>VIDEO<br><a href="https://www.youtube.com/watch?v=lDsIaAZF--U" title="Click here to watch a video of this episode.">Click here to watch a video of this episode.</a><br>
+<br>ABOUT OUR GUEST<br>Twitter: https://twitter.com/jordibruin<br>2-2-2 Methodology Course: https://gumroad.com/a/771970163/bltks<p>ABOUT OUR PODCAST<br>Join Antoine van der Lee on Going Indie, the podcast that explores the journeys of independent creators and developers. Each month, Antoine chats with indie creators from around the world, uncovering the strategies, challenges, and habits that helped them turn side projects into thriving businesses. Whether you dream of going indie or want to refine your journey, this podcast delivers real-world insights and practical advice. Ready to take the leap? Follow Antoine’s course, From Side Project to Going Indie, at https://www.going-indie.com.</p><p>Check out the full podcast here:<br>https://www.youtube.com/playlist?list=PLg4qABgFp_nR8uTWuI9EoUa2TFma4ifFv<br>Don’t forget to subscribe!</p><p>Check out my course if you're ready to start your indie journey:<br>https://www.going-indie.com</p><p>THIS PODCAST IS MADE POSSIBLE BY SWIFTLEE<br>https://www.avanderlee.com</p><p>AND ROCKETSIM<br>The "Essential Developer Tool for App Developers" as recommended by Apple:<br>https://www.rocketsim.app</p><p>GET IN TOUCH<br>Contact us on youtube@avanderlee.com</p><p>SPONSOR THE NEXT EPISODE<br>You can find all the details here: https://podcast.going-indie.com/sponsor</p><p>FOLLOW US ON SOCIAL<br>Get updates or reach out to Get updates on our Social Media Profiles!<br>Twitter: https://twitter.com/twannl<br>Spotify: https://open.spotify.com/show/41dH1bzaTZ2ZZsZ9g6UD2a</p>]]>
+      </content:encoded>
+      <pubDate>Wed, 02 Oct 2024 14:39:00 +0200</pubDate>
+      <author>Antoine van der Lee</author>
+      <enclosure url="https://media.transistor.fm/93c0d877/72c833b3.mp3" length="68719098" type="audio/mpeg"/>
+      <itunes:author>Antoine van der Lee</itunes:author>
+      <itunes:image href="https://img.transistor.fm/OPedQG2OnvIHAzhkJTxfLGRI49VZTbTPMP-ByQPMXKQ/rs:fill:3000:3000:1/q:60/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS81N2Vk/ZjA3YjUwZDQ1MTNl/ZDJlMDIxYTNhNmEz/ZmE3Mi5qcGc.jpg"/>
+      <itunes:duration>4292</itunes:duration>
+      <itunes:summary>
+        <![CDATA[<p>In the premiere episode of the Going Indie Podcast, host Antoine dives deep with seasoned indie developer <a href="https://twitter.com/jordibruin">Jordi Bruin</a>. </p><p>They explore the intricacies of managing and updating multiple apps, fast-paced development strategies, and transitioning from industry analyst to indie developer. The conversation highlights leveraging new APIs for inspiration and balancing personal and professional projects. Jordi also shares <a href="https://gumroad.com/a/771970163/bltks">his unique '2-2-2 methodology' for app creation</a>, tips on building a personal audience, staying motivated, and embracing the indie lifestyle. </p><p>This episode is sponsored by <a href="https://www.superwall.com?utm_source=going-indie&amp;utm_medium=sponsorship&amp;utm_campaign=superwall">superwall.com: Quickly build &amp; test paywalls without shipping updates.</a></p><p>Ready to turn your passion into independence? Follow Antoine's course, <em>"From Side Project to Going Indie"</em>, at <a href="https://www.going-indie.com">going-indie.com</a>.</p><p>TIMESTAMPS<br></p><ul><li>(00:00) - New APIs and Inspiration</li>
+<li>(00:17) - Introduction to the Going Indie Podcast</li>
+<li>(00:49) - Meet Jordi Bruin: Indie Developer</li>
+<li>(01:18) - Jordi's Journey to Development</li>
+<li>(02:24) - From Agency to Indie: The Transition</li>
+<li>(04:27) - Early Projects and Learning Curves</li>
+<li>(07:59) - Going Full-Time Indie</li>
+<li>(12:55) - Mac Utility Apps and Quick Success</li>
+<li>(13:41) - The Notch App and Press Attention</li>
+<li>(16:42) - SuperWall Sponsorship</li>
+<li>(17:40) - Leveraging New APIs for Innovation</li>
+<li>(30:20) - The 2-2-2 Methodology</li>
+<li>(33:28) - The Two-Week Release Strategy</li>
+<li>(34:33) - Prioritizing Core Features</li>
+<li>(35:27) - Leveraging Past Projects</li>
+<li>(36:14) - Iterative Development and Feedback</li>
+<li>(39:16) - The Bakery App Success Story</li>
+<li>(43:11) - Maintaining and Updating Apps</li>
+<li>(53:53) - Building an Audience and Marketing</li>
+<li>(01:04:55) - Tips for Aspiring Indie Developers</li>
+</ul><br>VIDEO<br><a href="https://www.youtube.com/watch?v=lDsIaAZF--U" title="Click here to watch a video of this episode.">Click here to watch a video of this episode.</a><br>
+<br>ABOUT OUR GUEST<br>Twitter: https://twitter.com/jordibruin<br>2-2-2 Methodology Course: https://gumroad.com/a/771970163/bltks<p>ABOUT OUR PODCAST<br>Join Antoine van der Lee on Going Indie, the podcast that explores the journeys of independent creators and developers. Each month, Antoine chats with indie creators from around the world, uncovering the strategies, challenges, and habits that helped them turn side projects into thriving businesses. Whether you dream of going indie or want to refine your journey, this podcast delivers real-world insights and practical advice. Ready to take the leap? Follow Antoine’s course, From Side Project to Going Indie, at https://www.going-indie.com.</p><p>Check out the full podcast here:<br>https://www.youtube.com/playlist?list=PLg4qABgFp_nR8uTWuI9EoUa2TFma4ifFv<br>Don’t forget to subscribe!</p><p>Check out my course if you're ready to start your indie journey:<br>https://www.going-indie.com</p><p>THIS PODCAST IS MADE POSSIBLE BY SWIFTLEE<br>https://www.avanderlee.com</p><p>AND ROCKETSIM<br>The "Essential Developer Tool for App Developers" as recommended by Apple:<br>https://www.rocketsim.app</p><p>GET IN TOUCH<br>Contact us on youtube@avanderlee.com</p><p>SPONSOR THE NEXT EPISODE<br>You can find all the details here: https://podcast.going-indie.com/sponsor</p><p>FOLLOW US ON SOCIAL<br>Get updates or reach out to Get updates on our Social Media Profiles!<br>Twitter: https://twitter.com/twannl<br>Spotify: https://open.spotify.com/show/41dH1bzaTZ2ZZsZ9g6UD2a</p>]]>
+      </itunes:summary>
+      <itunes:keywords>going indie, independent, freedom, revenue, growth, career</itunes:keywords>
+      <itunes:explicit>No</itunes:explicit>
+      <podcast:transcript url="https://share.transistor.fm/s/93c0d877/transcript.txt" type="text/plain"/>
+      <podcast:chapters url="https://share.transistor.fm/s/93c0d877/chapters.json" type="application/json+chapters"/>
+    </item>
+  </channel>
+</rss>

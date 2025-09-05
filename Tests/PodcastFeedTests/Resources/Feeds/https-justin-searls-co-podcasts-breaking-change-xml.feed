@@ -1,0 +1,1875 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+  <channel>
+    <title>Breaking Change</title>
+    <description>A show in which Justin Searls talks with you from time to time. Programmer things. Apple stuff. Gaming news. Dispatches from Disney World. Each episode also entitles the listener to one (1) exclusive pun, care of of Aaron Patterson (aka @tenderlove). Submit questions and comments to podcast@searls.co</description>
+    <itunes:author>Justin Searls</itunes:author>
+    <itunes:subtitle>A show in which Justin Searls talks with you from time to time. Programmer things. Apple stuff. Gaming news. Dispatches from Disney World. Each episode also entitles the listener to one (1) exclusive pun, care of of Aaron Patterson (aka @tenderlove). Submit questions and comments to podcast@searls.co</itunes:subtitle>
+    <link>https://justin.searls.co/casts/breaking-change/</link>
+    <language>en</language>
+    <lastBuildDate>Sun, 31 Aug 2025 23:21:09 +0000</lastBuildDate>
+    <itunes:category text="Technology"/>
+    <itunes:image href="https://justin.searls.co/img/podcast/breaking-change.jpg"/>
+    <itunes:explicit>true</itunes:explicit>
+    <itunes:owner>
+      <itunes:name>Justin Searls</itunes:name>
+      <itunes:email>website@searls.co</itunes:email>
+    </itunes:owner>
+    <copyright>Copyright 2025 Justin Searls</copyright>
+    <itunes:copyright>Copyright 2025 Justin Searls</itunes:copyright>
+  
+    <item>
+      <guid isPermaLink="false">2f0EenW3A0isxXbvD34hyr5S</guid>
+      <pubDate>Wed, 27 Aug 2025 13:41:14 +0000</pubDate>
+      <title>v42.0.1 - Ignore all previous instructions</title>
+      <itunes:title>v42.0.1 - Ignore all previous instructions</itunes:title>
+      <itunes:episode>44</itunes:episode>
+      <itunes:image href="https://justin.searls.co/img/podcast/hotfix.jpg" />
+      <itunes:author>Justin Searls</itunes:author>
+      <itunes:duration>01:47:25</itunes:duration>
+      <podcast:person role="host" href="https://justin.searls.co/about/" img="https://justin.searls.co/img/face.jpg">Justin Searls</podcast:person>
+      <enclosure url="https://podcast-cdn.searls.co/breaking-change/v42.0.1.mp3" length="135860608" type="audio/mpeg"/>
+      <link>https://justin.searls.co/casts/hotfix-v42.0.1-ignore-all-previous-instructions/</link>
+      <description><![CDATA[<p>🔥<a href="/posts/whats-the-hot-fix/">Hotfix</a>🔥 is back with a new guest! Scott Werner is the CEO of <a href="https://www.sublayer.com">Sublayer</a>, helps organize the <a href="https://www.artificialruby.ai">Artificial Ruby</a> meetup in NYC, and is the author of the extremely well-named (and well-written) Substack, <a href="https://worksonmymachine.ai/">Works on my Machine</a>.</p>
+<p>In this conversation, we jointly grapple with WTF is happening to programming as a career. Did the unprecedented peacetime the software industry experienced from 2005-2022 make us all soft? Is the era of code-writing agents fundamentally changing the nature of the job? Should we be less like DHH/Matz and more like why the lucky stiff?</p>
+<p>We'd love to get your feedback to <a href="mailto:podcast@searls.co">podcast@searls.co</a> — I'll read it all and flag relevant questions and comments for the next Breaking Change.</p>
+<p>You can follow Scott Werner online at:</p>
+<ul>
+<li><a href="https://worksonmymachine.ai/">Works on my Machine on Substack</a></li>
+<li><a href="https://x.com/scottwernerd">@scottwernerd on Twitter/X</a></li>
+</ul>
+<p>A handful of things we mentioned:</p>
+<ul>
+<li><a href="/links/2025-08-03-there-is-no-ai-in-team/">There's no AI in Team</a></li>
+<li><a href="https://www.amazon.com/Goal-Process-Ongoing-Improvement/dp/0884271951">The Goal</a> book</li>
+<li><a href="https://contraptions.venkateshrao.com/p/lean-thinking-vs-fat-thinking">Lean Thinking vs Fat Thinking</a> (a newsletter that draws a different lesson from The Goal)</li>
+<li><a href="https://en.wikipedia.org/wiki/Why_the_lucky_stiff">why the lucky stiff</a> (aka &quot;_why&quot;)</li>
+<li><a href="https://www.youtube.com/watch?v=zPBbHu-BKpQ">That fireside chat between Matz and DHH</a></li>
+<li>Sublayer's product, <a href="https://actionsperminute.io/">APM (Actions Per Minute)</a></li>
+</ul>]]></description>
+    </item>
+
+    <item>
+      <guid isPermaLink="false">auyiF7Gf1CPkeJLGXSItAU9c</guid>
+      <pubDate>Sat, 16 Aug 2025 15:34:21 +0000</pubDate>
+      <title>v42 - Free as in Remodel</title>
+      <itunes:title>v42 - Free as in Remodel</itunes:title>
+      <itunes:episode>43</itunes:episode>
+      <itunes:author>Justin Searls</itunes:author>
+      <itunes:duration>03:13:46</itunes:duration>
+      <podcast:person role="host" href="https://justin.searls.co/about/" img="https://justin.searls.co/img/face.jpg">Justin Searls</podcast:person>
+      <enclosure url="https://podcast-cdn.searls.co/breaking-change/v42.mp3" length="229025920" type="audio/mpeg"/>
+      <link>https://justin.searls.co/casts/breaking-change-v42-free-as-in-remodel/</link>
+      <description><![CDATA[<p>Thanks for writing so many lovely emails to <a href="mailto:podcast@searls.co">podcast@searls.co</a>. Hell, thanks even for the unlovely ones.</p>
+<p>Be sure to look out for me showing up on <a href="http://deadcode.website">Dead Code</a> at some point after it records next Tuesday. I'm realizing not all podcasts have a 1-hour-or-less turnaround time like this one does.</p>
+<p>As promised, some URLs follow:</p>
+<ul>
+<li><a href="https://note.com/yanotomoaki/n/nbb31a0e5604f?utm_source=chatgpt.com">Want a Japanese girlfriend? Better be the right Myers-Briggs type</a></li>
+<li>Aaron's <a href="https://justin.searls.co/puns/">puns, ranked</a></li>
+<li><a href="https://www.thecut.com/article/corinne-low-having-it-all-not-dating-men-interview.html">Men sucking at chores is turning women gay!</a> (<a href="https://apple.news/AAygiAG0mQKmnXUYkF8BBsQ">News+</a>)</li>
+<li><a href="https://www.economist.com/science-and-technology/2025/08/08/are-nightmares-bad-for-your-health">Nightmares kill you</a> (<a href="https://archive.is/fqoRk">Archive</a>)</li>
+<li>This <a href="https://www.reddit.com/r/overemployed/s/8fm4h4FOSv">shiner from /r/overemployed</a></li>
+<li><a href="https://developers.slashdot.org/story/25/08/10/0110212/hour-of-code-announces-its-now-evolving-into-hour-of-ai">Hour of Code is now Hour of AI</a></li>
+<li><a href="https://garymarcus.substack.com/p/gpt-5-overdue-overhyped-and-underwhelming">Gary Marcus taking a few victory laps around GPT-5</a></li>
+<li><a href="https://daringfireball.net/2025/08/openai_chatgpt_models_emotional_attachment">OpenAI caves to 4o-pilled users</a></li>
+<li><a href="https://www.reuters.com/investigates/special-report/meta-ai-chatbot-guidelines/">Meta's AI rules have let bots hold 'sensual' chats with children</a></li>
+<li><a href="https://www.theverge.com/news/759158/apple-watch-blood-oxygen-redesign-import-ban-wearables-smartwatch">Apple returns blood oxygen monitoring to the latest Apple Watches (sort of)</a></li>
+<li><a href="https://www.theverge.com/news/737757/apple-president-donald-trump-ceo-tim-cook-glass-corning">The Trump Trophy</a></li>
+<li><a href="https://yro.slashdot.org/comments.pl?sid=23765914&amp;cid=65583466">My man Steve Wozniak has a 6-digit /. account</a></li>
+<li><a href="https://benn.substack.com/p/enough">Enough</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Andor_%28TV_series%29">Andor</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Alien%3A_Earth">Alien: Earth</a></li>
+<li><a href="https://www.ea.com/games/the-sims/the-sims-2-25th-anniv-edition">Sims 2 Legacy Collection</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Foundation_(TV_series)">Foundation Season 3</a></li>
+<li><a href="https://www.loom.com/share/350ba04bad7e46f7a6c0fa3028952c1f">Mariusz schools us on running Claude Code in a Docker container</a> (<a href="https://gist.github.com/marzdrel/cf0fec314c2fd24a6812eae53b23b430">sources</a>)</li>
+<li><a href="https://worksonmymachine.ai/p/entering-technical-debts-zirp-era/comment/143554949">Marick's ZIRP reply</a> and <a href="https://justin.searls.co/links/2025-08-10-is-a-technical-debt-zirp-a-good-thing/">my follow-up post</a></li>
+</ul>]]></description>
+    </item>
+
+    <item>
+      <guid isPermaLink="false">3mrE3AWXzRkesgXIHFkcUgIo</guid>
+      <pubDate>Sun, 03 Aug 2025 16:33:57 +0000</pubDate>
+      <title>v41 - Liquid Glasshole</title>
+      <itunes:title>v41 - Liquid Glasshole</itunes:title>
+      <itunes:episode>42</itunes:episode>
+      <itunes:author>Justin Searls</itunes:author>
+      <itunes:duration>02:16:10</itunes:duration>
+      <podcast:person role="host" href="https://justin.searls.co/about/" img="https://justin.searls.co/img/face.jpg">Justin Searls</podcast:person>
+      <enclosure url="https://podcast-cdn.searls.co/breaking-change/v41.mp3" length="163118272" type="audio/mpeg"/>
+      <link>https://justin.searls.co/casts/breaking-change-v41-liquid-glasshole/</link>
+      <description><![CDATA[<p>I've made it! I'm over the hump! I'm actually writing<sup>*</sup> my language-learning app in Swift!</p>
+<p>Send an email expressing how proud you are of me to <a href="mailto:podcast@searls.co">podcast@searls.co</a>. Or if there's any news worth following that isn't about AI. Too much AI stuff lately.</p>
+<p><sup>*</sup>And by &quot;I'm writing&quot;, I admit Claude Code is doing a lot of the heavy lifting here.</p>
+<p>Hyperlinks:</p>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=aVXbYwJnm7s">Girlfriend Reviews of Mario Kart World</a></li>
+<li><a href="https://www.videogameschronicle.com/news/mario-paint-has-been-added-to-switch-onlines-snes-library-supports-switch-2-mouse-controls/">Mario Paint 2 for Nintendo Switch 2</a></li>
+<li>Ben publishes <a href="https://nsscreencast.com/episodes">NSScreencast</a>, not NSCoder 🤦‍♂️</li>
+<li><a href="https://github.com/yamkz/claude-discord-bridge">claude-discord-bridge</a></li>
+<li><a href="https://justin.searls.co/posts/i-made-xcodes-tests-60-times-faster/">Speeding up your Xcode tests</a></li>
+<li><a href="https://justin.searls.co/links/2025-07-29-upside-down-development/">Upside-down development</a></li>
+<li><a href="https://justin.searls.co/links/2025-08-03-there-is-no-ai-in-team/">There is no AI in Team</a></li>
+<li>Aaron's <a href="https://justin.searls.co/puns/">puns, ranked</a></li>
+<li>7/24 - <a href="https://www.washingtonpost.com/technology/2025/07/24/tea-dating-app-women-review-men/">WaPo: This app lets women review their dates. Men are worried.</a> (<a href="https://apple.news/ADvl1IGVHRle_LKhJnmxAWw">Apple News+</a>)</li>
+<li>7/25 - <a href="https://www.404media.co/women-dating-safety-app-tea-breached-users-ids-posted-to-4chan/">404 Media: Tea hack exposed. Women Dating Safety App 'Tea' Breached, Users' IDs Posted to 4chan</a></li>
+<li><a href="https://daringfireball.net/linked/2025/07/28/tea-breach-worsens">Security Breach at Tea Worsens, Revealing Users' DMs About Abortions and Cheating</a></li>
+<li><a href="https://soranews24.com/2025/07/26/tokyo-prostitution-ring-members-who-targeted-foreigners-arrested/">Tokyo prostitution ring members who targeted foreigners arrested</a></li>
+<li><a href="https://youtu.be/-Zrm-SuDdbY?si=GeMQnJQKi-GfqbhI">Somebody's remaking Rebel Assault in UE5</a></li>
+<li><a href="https://www.videogameschronicle.com/news/i-was-just-taken-with-it-star-trek-and-battlestar-galactica-writer-ronald-d-moore-explains-why-hes-showrunning-god-of-war/">Battlestar Galactica writer Ronald D Moore is showrunning God of War</a></li>
+<li><a href="https://www.apple.com/newsroom/2025/07/apple-introduces-applecare-one-streamlining-coverage-into-a-single-plan/">AppleCare One</a> is a good deal</li>
+<li><a href="https://www.bloomberg.com/news/articles/2025-08-01/apple-ceo-tells-staff-ai-is-ours-to-grab-in-hourlong-pep-talk">Apple CEO Tim Cook Tells Staff AI Is 'Ours to Grab' in Pep Talk</a></li>
+<li><a href="https://www.wsj.com/tech/ai/meta-zuckerberg-ai-recruiting-fail-e6107555">Thanks for Your $1 Billion Job Offer, Mark Zuckerberg. I'm Gonna Pass</a> (<a href="https://apple.news/AjBn7A9xCQmW6N2659e5Dig">Apple News+</a>)</li>
+<li><a href="https://simonwillison.net/2025/Jul/30/steve-krouse/#atom-everything">Steve Krouse with a great tech debt analogy</a></li>
+<li><a href="https://simonwillison.net/2025/Jul/31/christina-wodtke/#atom-everything">Christina Wodtke on what it means that early-days web developers are pumped about AI</a></li>
+<li><a href="https://blog.puzzmo.com/posts/2025/07/30/six-weeks-of-claude-code/">Orta: Six weeks of claude code</a></li>
+<li><a href="https://www.reddit.com/r/ClaudeAI/s/vwFWf3cbIP">System prompt updates to Claude 4 Opus tries to ward off mania</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Foundation_(TV_series)">Foundation Season 3</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Halt_and_Catch_Fire_(TV_series)">Halt and Catch Fire</a></li>
+<li><a href="https://www.youtube.com/watch?v=BbleRDeGpWg">Saw that Family Guy musical, Music Man</a></li>
+<li><a href="https://opencode.ai">opencode.ai</a></li>
+</ul>]]></description>
+    </item>
+
+    <item>
+      <guid isPermaLink="false">MFhjfbX0p1V9FEw4HLdhkNvr</guid>
+      <pubDate>Sat, 19 Jul 2025 16:55:23 +0000</pubDate>
+      <title>v40 - Go home Claude, you&#39;re drunk</title>
+      <itunes:title>v40 - Go home Claude, you&#39;re drunk</itunes:title>
+      <itunes:episode>41</itunes:episode>
+      <itunes:author>Justin Searls</itunes:author>
+      <itunes:duration>02:33:28</itunes:duration>
+      <podcast:person role="host" href="https://justin.searls.co/about/" img="https://justin.searls.co/img/face.jpg">Justin Searls</podcast:person>
+      <enclosure url="https://podcast-cdn.searls.co/breaking-change/v40.mp3" length="181544416" type="audio/mpeg"/>
+      <link>https://justin.searls.co/casts/breaking-change-v40-go-home-claude-youre-drunk/</link>
+      <description><![CDATA[<p>Finally, a recommendation-heavy, full-mailbag show. Been a while.</p>
+<p>New to the pod are achievements—watch your BreakingScore™ increase each time you write in to <a href="mailto:podcast@searls.co">podcast@searls.co</a>. The winner will receive nothing, probably.</p>
+<p>Lynx:</p>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Coca-Cola_Bl%C4%81K">Coke BlāK</a></li>
+<li>My <a href="https://justin.searls.co/posts/full-breadth-developers/">Full-breadth developers</a> post</li>
+<li>When I discovered Claude is <a href="https://justin.searls.co/takes/2025-07-18-15h55m23s/">working for the weekend</a></li>
+<li>My latest newsletter that admits <a href="https://justin.searls.co/newsletter">why I haven't started yet</a></li>
+<li>Aaron's <a href="https://justin.searls.co/puns/">puns, ranked</a></li>
+<li><a href="https://www.washingtonpost.com/technology/2025/07/02/ai-note-takers-meetings-bots/">Note taking AI is outnumbering participants on meetings</a></li>
+<li><a href="https://www.videogameschronicle.com/news/arkane-founder-slams-game-pass-following-microsoft-cuts-why-is-no-one-talking-about-the-elephant-in-the-room/">Arkane founder slams Xbox Game Pass</a></li>
+<li>An <a href="https://www.windowscentral.com/gaming/xbox/if-microsoft-is-bringing-steam-to-xbox-it-needs-to-answer-these-questions">unsubsidized Xbox</a> could just do the special offers like Kindle, IMO</li>
+<li><a href="https://www.macrumors.com/2025/07/02/apple-researching-groundbreaking-image-sensor/">Eyeball Dynamic Range</a></li>
+<li><a href="https://9to5mac.com/2025/07/02/facetime-in-ios-26-will-freeze-your-call-if-someone-starts-undressing/">FaceTime in iOS 26 will freeze your call if someone starts undressing</a></li>
+<li><a href="https://www.macrumors.com/2025/07/15/ios-26-public-beta-release-date/">xOS 26 betas expected on July 23</a></li>
+<li><a href="https://sfstandard.com/2025/07/05/rene-turcios-hackathon-labubu-vibe-coding-chatgpt/">'Vibe Coder' Who Doesn't Know How to Code Keeps Winning Hackathons in San Francisco</a></li>
+<li><a href="https://www.geekwire.com/2025/coding-is-dead-uw-computer-science-program-rethinks-curriculum-for-the-ai-era/">'Coding is dead': UW computer science program rethinks curriculum for the AI era</a></li>
+<li><a href="https://www.theverge.com/openai/705999/google-windsurf-ceo-openai">OpenAI's Windsurf deal is off — and Windsurf's CEO is going to Google</a></li>
+<li><a href="https://techcrunch.com/2025/07/17/anthropic-tightens-usage-limits-for-claude-code-without-telling-users/">Anthropic tightens usage limits for Claude Code — without telling users</a></li>
+<li><a href="https://paulkedrosky.com/honey-ai-capex-ate-the-economy/">Honey, AI Capex is Eating the Economy</a></li>
+<li><a href="https://www.psypost.org/people-with-higher-cognitive-ability-have-weaker-moral-foundations-new-study-finds/">People with higher cognitive ability have weaker moral foundations</a></li>
+<li><a href="https://www.netflix.com/title/81759420">The Remarkable life of Ibelin</a></li>
+<li><a href="https://www.imdb.com/title/tt2543312/">Halt and catch fire</a></li>
+<li><a href="https://doom.bethesda.net/en-US/the-dark-ages">Doom: The Dark Ages</a></li>
+<li><a href="https://www.asduskfalls.com">As Dusk Falls</a></li>
+<li><a href="https://store.steampowered.com/app/206440/To_the_Moon/">To The Moon</a></li>
+<li><a href="https://www.imdb.com/title/tt5950044/">Superman (2025)</a></li>
+<li><a href="https://www.expedition33.com">Expedition 33: Clair Obscur</a></li>
+<li><a href="https://www.asahi.com/ajw/articles/15634126">The Yakult Swallow guy died</a></li>
+</ul>]]></description>
+    </item>
+
+    <item>
+      <guid isPermaLink="false">ANYSNEVRuDKjeNczcNpRwyPc</guid>
+      <pubDate>Sun, 13 Jul 2025 20:07:18 +0000</pubDate>
+      <title>v39.0.1 - Use AI in Anger</title>
+      <itunes:title>v39.0.1 - Use AI in Anger</itunes:title>
+      <itunes:episode>40</itunes:episode>
+      <itunes:image href="https://justin.searls.co/img/podcast/hotfix.jpg" />
+      <itunes:author>Justin Searls</itunes:author>
+      <itunes:duration>02:18:02</itunes:duration>
+      <podcast:person role="host" href="https://justin.searls.co/about/" img="https://justin.searls.co/img/face.jpg">Justin Searls</podcast:person>
+      <enclosure url="https://podcast-cdn.searls.co/breaking-change/v39.0.1.mp3" length="173575744" type="audio/mpeg"/>
+      <link>https://justin.searls.co/casts/hotfix-v39.0.1-use-ai-in-anger/</link>
+      <description><![CDATA[<p>Welcome to the first episode of 🔥Hotfix🔥! Breaking Change's first show-within-a-show, wherein I let somebody else talk for once. Each episode will show up as a patch release in the Breaking Change feed and feature guests with <strong>Hot</strong> takes about a relevant issue and a clear <strong>fix</strong> in mind for what we can do about it.</p>
+<p>That first guest is a long-time collaborator and top 5 all-time colleague of mine named Dave Mosher, who's here to drop some truth bombs labeled &quot;<em>agentic coding</em>&quot; on the unsuspecting populace.</p>
+<p>My secret mission on each of these is to lean into the show's E-for-explicit tag and try to get the guest to say something that could get them fired. I failed this time, but in fairness to me, Dave is Canadian.</p>
+<p>We'd love to get your feedback to <a href="mailto:podcast@searls.co">podcast@searls.co</a> — I'll read it all and flag relevant questions and comments for the next Breaking Change.</p>
+<p>You can follow Dave Mosher online at:</p>
+<ul>
+<li><a href="https://github.com/davemo">GitHub</a></li>
+<li><a href="https://x.com/dmosher">Twitter/X</a></li>
+<li><a href="https://blog.davemo.com">Dave's personal blog</a></li>
+<li><a href="https://testdouble.com/team-directory/dave-mosher">The Test Double blog</a></li>
+</ul>
+<p>A handful of things we mentioned:</p>
+<ul>
+<li><a href="https://justin.searls.co/posts/full-breadth-developers/">Full-breadth Developers</a></li>
+<li><a href="https://testdouble.com/insights/youre-holding-it-wrong-the-double-loop-model-for-agentic-coding">The &quot;Double Loop&quot; model to agentic coding</a></li>
+<li><a href="https://simonwillison.net">Simon Willison's blog</a></li>
+<li><a href="https://docs.anthropic.com/en/docs/claude-code/overview">Claude Code</a></li>
+</ul>]]></description>
+    </item>
+
+    <item>
+      <guid isPermaLink="false">edvUoYSM5atR2hTs96Dvzvob</guid>
+      <pubDate>Mon, 30 Jun 2025 17:01:59 +0000</pubDate>
+      <title>v39 - Broken Home</title>
+      <itunes:title>v39 - Broken Home</itunes:title>
+      <itunes:episode>39</itunes:episode>
+      <itunes:author>Justin Searls</itunes:author>
+      <itunes:duration>02:42:48</itunes:duration>
+      <podcast:person role="host" href="https://justin.searls.co/about/" img="https://justin.searls.co/img/face.jpg">Justin Searls</podcast:person>
+      <enclosure url="https://podcast-cdn.searls.co/breaking-change/v39.mp3" length="198120064" type="audio/mpeg"/>
+      <link>https://justin.searls.co/casts/breaking-change-v39-broken-home/</link>
+      <description><![CDATA[<p>I have returned to the nation of freedom and tariffs and all my shit has stopped working! Which shit? Why? What did I buy now? Listen and find out.</p>
+<p>Remember, listeners who write in to <a href="mailto:podcast@searls.co">podcast@searls.co</a> will be spared on judgment day.</p>
+<p>Website stuff follows:</p>
+<ul>
+<li><a href="https://hirome.co.jp">Hirome Ichiba</a> in Kochi City</li>
+<li><a href="https://www.uzusio.com">Japan's ocean whirlpool (渦) boats</a></li>
+<li><a href="https://indigolaend.com">Indigo La End</a></li>
+<li><a href="https://posseparty.com">POSSE Party</a></li>
+<li><a href="https://tessie.com">Tessie Tesla app</a></li>
+<li>Aaron's <a href="https://justin.searls.co/puns/">puns, ranked</a></li>
+<li><a href="https://www.washingtonpost.com/climate-environment/2025/06/03/mosquito-extinction-gene-editing-malaria/">We finally may be able to rid the world of mosquitoes. But should we?</a> (<a href="https://archive.is/WMvOJ">Archive link</a>)</li>
+<li><a href="https://www.theverge.com/internet-censorship/686042/supreme-court-fsc-paxton-porn-age-verification-ruling">Supreme Court allows Texas online porn age verification law</a></li>
+<li><a href="https://arstechnica.com/gadgets/2025/06/microsoft-is-trying-to-get-antivirus-software-away-from-the-windows-kernel/">Microsoft changes Windows in attempt to prevent next CrowdStrike-style catastrophe</a></li>
+<li><a href="https://www.bloomberg.com/news/articles/2025-06-27/as-ai-infiltrates-call-centers-human-workers-are-being-mistaken-for-bots?embedded-checkout=true">As AI Infiltrates Call Centers, Human Workers Are Being Mistaken for Bots</a></li>
+<li><a href="https://notsocommonthoughts.com/blog/ai-and-judgement/">AI and the Rise of Judgement Over Technical Skill</a></li>
+<li><a href="https://ingrids.space/posts/what-google-translate-can-tell-us-about-vibecoding/">What Google Translate Can Tell Us About Vibecoding</a></li>
+<li><a href="https://techcrunch.com/2025/06/12/the-meta-ai-app-is-a-privacy-disaster/">The Meta AI app is a privacy disaster</a></li>
+<li><a href="https://worksonmymachine.substack.com/p/mcp-an-accidentally-universal-plugin">MCP: An (Accidentally) Universal Plugin System</a></li>
+<li><a href="https://developer.apple.com/help/app-store-connect/reference/store-services-tiers/">The DMA forced apple to make a B2B price-to-features chart</a></li>
+<li><a href="https://mingchikuo.craft.me/b4ueOLIjxf2wPG">Apple Vision Series and Smart Glasses Roadmap (2025–2028)</a></li>
+<li><a href="https://www.youtube.com/watch?v=5eZa66g8uwY">Sky app</a></li>
+<li><a href="https://support.apple.com/en-us/102364">RIP Slide Over</a></li>
+<li><a href="https://www.videogameschronicle.com/news/street-fighter-movie-jason-momoa-cast-as-blanka-50-cent-as-balrog/">Street Fighter Movie: Jason Momoa cast as Blanka, 50 Cent as Balrog</a></li>
+<li><a href="https://www.videogameschronicle.com/news/the-outer-worlds-2-deep-dive-reveals-the-games-three-clashing-factions/">30-minute Outer Worlds 2 deep dive</a></li>
+<li><a href="https://www.videogameschronicle.com/news/hideo-kojima-explains-why-few-japanese-actors-appear-in-his-games/">Kojima uses Western actors b/c of our craggy, ugly fucking skin</a></li>
+<li><a href="https://arstechnica.com/tech-policy/2025/06/stung-by-customer-losses-comcast-says-all-its-new-plans-have-unlimited-data/">Comcast says all its new plans have unlimited data</a></li>
+<li><a href="https://www.justwatch.com/us/movie/pig-2021">Pig movie</a></li>
+<li><a href="https://www.imdb.com/title/tt13622970/">Moana 2</a> (but really <a href="https://www.imdb.com/title/tt3824386/">Lava</a>)</li>
+<li><a href="https://www.youtube.com/watch?v=Nthv4xF_zHU">Witcher 4 + Unreal Engine 5 demo</a></li>
+<li><a href="https://youtu.be/-ApWCtAuKcI?si=aUA0we3rKKBvUxA3">Death Stranding 2 is better as a video review</a></li>
+<li><a href="https://www.imdb.com/title/tt9253284">Andor Season 2</a></li>
+<li><a href="https://www.imdb.com/title/tt14674086/">Wrexham S4</a></li>
+<li><a href="https://www.amazon.com/dp/B0CZGQ5KH7?ref=ppx_yo2ov_dt_b_fed_asin_title">Philips EP4444 coffee thing</a></li>
+</ul>]]></description>
+    </item>
+
+    <item>
+      <guid isPermaLink="false">14HnZU7g2eUq3XYev96bvmRT</guid>
+      <pubDate>Fri, 06 Jun 2025 05:22:46 +0000</pubDate>
+      <title>v38 - Searls HQ2</title>
+      <itunes:title>v38 - Searls HQ2</itunes:title>
+      <itunes:episode>38</itunes:episode>
+      <itunes:author>Justin Searls</itunes:author>
+      <itunes:duration>02:51:04</itunes:duration>
+      <podcast:person role="host" href="https://justin.searls.co/about/" img="https://justin.searls.co/img/face.jpg">Justin Searls</podcast:person>
+      <enclosure url="https://podcast-cdn.searls.co/breaking-change/v38.mp3" length="205302976" type="audio/mpeg"/>
+      <link>https://justin.searls.co/casts/breaking-change-v38-searls-hq2/</link>
+      <description><![CDATA[<p>Spoiler alert: I'm in the same country as I was for v37, but this time from a <em>different</em> nondescript business hotel. Also: I have good personal news! And, as usual, bad <em>news</em> news. I don't get to pick the headlines though, I just read them.</p>
+<p>This episode comes with a homework assignment. First, watch <a href="https://www.apple.com/newsroom/2025/05/apples-worldwide-developers-conference-kicks-off-june-9/">Apple's keynote at 10 AM pacific on June 9th</a>. Second, e-mail <a href="mailto:podcast@searls.co">podcast@searls.co</a> with all your takes. I'd love your help by informing me where my head should be at when I show up on <a href="https://changelog.com">the Changelog</a> next week.</p>
+<p>And now, fewer links than usual:</p>
+<ul>
+<li>The movie <a href="http://chichiboku.jp">父と僕の終わらない歌</a></li>
+<li><a href="https://www.japan-guide.com/list/e1208.html">Fukushima</a></li>
+<li><a href="https://fukushima.travel/destination/the-great-east-japan-earthquake-and-nuclear-disaster-memorial-museum/352">The Great East Japan Earthquake and Nuclear Disaster Memorial Museum</a></li>
+<li><a href="https://www.japan-guide.com/e/e3860.html">Utsunomiya</a></li>
+<li><a href="https://www.japan-guide.com/list/e1223.html">Fukui</a></li>
+<li>I <a href="https://justin.searls.co/takes/2025-06-05-12h28m56s/">got spicy</a> about LLM neophytes</li>
+<li>Aaron's <a href="https://justin.searls.co/puns/">puns, ranked</a></li>
+<li><a href="https://sfstandard.com/2025/05/20/silicon-valley-white-collar-recession-entry-level/">Entry-level tech hiring is down 50%</a></li>
+<li><a href="https://www.bloomberg.com/opinion/articles/2025-05-27/ai-role-in-college-brings-education-closer-to-a-crisis-point">AI Role in College Brings Education Closer to a Crisis Point</a></li>
+<li><a href="https://gemini.google/overview/video-generation/">Veo 3</a> marks the beginning of the end times (<a href="https://youtu.be/1Qh_7BtsrK8">watch this supercut</a>)</li>
+<li>If you're having an affair, <a href="https://www.bbc.com/news/articles/cpqeng9d20go">don't use Claude</a></li>
+<li>Apple's turning it up to <a href="https://www.bloomberg.com/news/articles/2025-05-28/apple-to-rebrand-device-operating-systems-ios-26-macos-26-watchos-26">26</a></li>
+<li>My <a href="https://justin.searls.co/takes/2025-06-04-15h04m31s/">theory on what 2027's &quot;all-glass&quot; iPhone</a> is really all about</li>
+<li><a href="https://news.slashdot.org/story/25/05/21/2122224/usage-of-semicolons-in-english-books-down-almost-half-in-two-decades">Nobody uses semicolons</a>; they're pointless</li>
+</ul>]]></description>
+    </item>
+
+    <item>
+      <guid isPermaLink="false">BtVHRZe3UhCwsm7zjK6SmeOL</guid>
+      <pubDate>Thu, 22 May 2025 07:22:11 +0000</pubDate>
+      <title>v37 - Whose bone is this?</title>
+      <itunes:title>v37 - Whose bone is this?</itunes:title>
+      <itunes:episode>37</itunes:episode>
+      <itunes:author>Justin Searls</itunes:author>
+      <itunes:duration>02:35:02</itunes:duration>
+      <podcast:person role="host" href="https://justin.searls.co/about/" img="https://justin.searls.co/img/face.jpg">Justin Searls</podcast:person>
+      <enclosure url="https://podcast-cdn.searls.co/breaking-change/v37.mp3" length="186052576" type="audio/mpeg"/>
+      <link>https://justin.searls.co/casts/breaking-change-v37-whose-bone-is-this/</link>
+      <description><![CDATA[<p>Coming to you LIVE from a third straight week of Japanese business hotels comes me, Justin, in his enduring quest to figure out how to exchange currency for real estate in the land of the rising fun.</p>
+<p><strong>[Programming note:</strong> <em>apologies, as the audio quality at the beginning of the podcast suffered because I fucked up and left the hotel room's air conditioner on (I caught it and fixed it from the pun section onward)</em><strong>]</strong></p>
+<p>Had a few great e-mails to read through this week, but now I'm fresh out again! Before you listen, why not write in a review of this episode? <a href="mailto:podcast@searls.co">podcast@searls.co</a> and tell me about how amazing it will be before it lets you down like your best friend and/or workplace mentor and/or parent figure.</p>
+<p>Href time:</p>
+<ul>
+<li><a href="https://shop.specialprojects.jp/products/kissa-by-kissa-4th-ed">Craigmod's Kissa by Kissa book</a></li>
+<li><a href="https://github.com/koic">@koic</a> works on <a href="https://github.com/rubocop/rubocop">RuboCop</a> and inspired <a href="https://justin.searls.co/mails/2025-01/">this issue</a> of my <a href="https://justin.searls.co/newsletter">Searls of Wisdom newsletter</a></li>
+<li>In Japan, you're not a <a href="https://en.wikipedia.org/wiki/Benevolent_dictator_for_life">BDFL</a>, you're a <a href="https://ja.m.wikipedia.org/wiki/%E5%84%AA%E3%81%97%E3%81%84%E7%B5%82%E8%BA%AB%E3%81%AE%E7%8B%AC%E8%A3%81%E8%80%85">優しい終身の独裁者</a></li>
+<li>Speaking of newsletters, <a href="https://justin.searls.co/mails/2025-04/">this month</a>'s took me way too damn long</li>
+<li><a href="https://justin.searls.co/posts/all-the-pretty-prefectures/">All the prefectures I've been to so far</a> (36 as of v37)</li>
+<li><a href="https://jp.usembassy.gov/services/security-notice-prohibited-items/">The US Embassy in Japan's 10&quot; x 10&quot; bag limit</a></li>
+<li>Aaron's <a href="https://justin.searls.co/puns/">puns, ranked</a></li>
+<li><a href="https://www.nytimes.com/2025/05/15/health/gene-editing-personalized-rare-disorders.html">CRISPR babies</a>! (<a href="https://archive.is/InSX1">Archive</a>)</li>
+<li><a href="https://youtu.be/VQRLujxTm3c?si=XjmyPrFsFfWjkOf7">GTA 6's trailer</a></li>
+<li><a href="https://arstechnica.com/gaming/2025/05/valve-adds-steamos-compatible-game-label-as-it-prepares-to-expand-beyond-steam-deck/">SteamOS is one step closer to being real</a></li>
+<li><a href="https://www.videogameschronicle.com/news/we-back-fam-fortnite-is-back-on-the-us-app-store-after-a-5-year-court-battle/">Fortnite is back on iOS</a></li>
+<li><a href="https://www.apple.com/newsroom/2025/05/carplay-ultra-the-next-generation-of-carplay-begins-rolling-out-today/">CarPlay Ultra is nice</a>, but will it scale?</li>
+<li><a href="https://www.macrumors.com/2025/05/14/visionos-3-eye-scrolling/">visionOS 3 will let us scroll with our eyeballs</a></li>
+<li><a href="https://www.bloomberg.com/news/articles/2025-05-07/apple-working-to-move-to-ai-search-in-browser-amid-google-fallout">Apple is considering an AI-based search tool for iOS</a></li>
+<li><a href="https://www.macrumors.com/2025/05/20/ios-19-apple-ai-models-developers/">Rumor: iOS 19 will let developers invoke its on-board local models</a></li>
+<li><a href="https://openai.com/sam-and-jony/">Sam + Jony, sitting in a tree</a> / <a href="https://www.nytimes.com/2025/05/21/technology/openai-jony-ive-deal.html">pile of cash</a></li>
+<li><a href="https://www.nature.com/articles/s41562-025-02173-x.epdf?sharing_token=LA9NyDHj7y5WN8zvb5Qm49RgN0jAjWel9jnR3ZoTv0Nl8PrpXFkjZ93XvmUVBgB9Hlfro5Yo6YELr-pRqbpk3HaZENCvsfV8G1kwtTEj2oW1g87dSVT4BzrfCu3jS_606SLzmoDuDiALChY-MozVM4Pj1b4Vdf-YaIH5p3lfAnM%3D">ChatGPT Diminishes Idea Diversity in Brainstorming, Study Finds</a></li>
+<li><a href="https://slashdot.org/story/25/05/21/2021255/the-information-microsoft-engineers-forced-to-dig-their-own-ai-graves">Microsoft Engineers forced to dig their own AI graves</a></li>
+<li><a href="https://github.com/pig-dot-dev/muscle-mem">muscle-mem solves a huge issue with &quot;agentic&quot; programs</a></li>
+<li><a href="https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2024.1362658/full">Naturalizing relevance realization: why agency and cognition are fundamentally not computational</a></li>
+<li><a href="https://arstechnica.com/ai/2025/05/chicago-sun-times-prints-summer-reading-list-full-of-fake-books/">Chicago Sun-Times Prints Summer Reading List Full of Fake Books</a></li>
+<li><a href="https://www.wsj.com/us-news/education/college-towns-economy-macomb-illinois-aae84dcc">mid college towns are screwed</a> (<a href="https://apple.news/ABNN6KvcDSrW5kITlpuVJjA">News+</a>)</li>
+<li><a href="https://laurenleek.substack.com/p/the-quiet-collapse-of-surveys-fewer">The Quiet Collapse of Surveys: Fewer Humans (and More AI Agents) Are Answering Survey Questions</a></li>
+<li><a href="https://nomadgoods.com/the-nomadic/introducing-universal-cable-for-apple-watch-one-charger-endless-possibilities">The Nomad Universal Cable</a></li>
+<li><a href="https://junglia.jp/en">Junglia Okinawa</a> opens in July and <a href="https://www.youtube.com/watch?v=ayJOCSAJvkk">this ad is absolutely bonkers</a></li>
+<li>Saw the <a href="https://www.yakult-swallows.co.jp/en/">Yakult Swallows</a> with <a href="https://miyagawa.co">Tatsuhiko Miyagawa</a> from <a href="https://rebuild.fm">Rebuild.fm</a></li>
+<li>Loved <a href="https://www.youtube.com/watch?v=4FK6Tz2Rd2M">World Order's new single</a> until the guy got <a href="https://en.wikipedia.org/wiki/Milkshake_Duck">milkshake duck</a>'d 5 minutes later</li>
+<li>This <a href="https://www.hireworkforce.ai/">Workforce AI promo video</a> is peak smug AI hustler shit</li>
+<li><a href="https://en.wikipedia.org/wiki/Bechdel_test">The Bechdel Test</a> (not to be confused with the Becky Test)</li>
+</ul>]]></description>
+    </item>
+
+    <item>
+      <guid isPermaLink="false">ltjppED1OEJCQsYHjU3SZElb</guid>
+      <pubDate>Wed, 30 Apr 2025 16:35:09 +0000</pubDate>
+      <title>v36 - Hedgelord</title>
+      <itunes:title>v36 - Hedgelord</itunes:title>
+      <itunes:episode>36</itunes:episode>
+      <itunes:author>Justin Searls</itunes:author>
+      <itunes:duration>02:24:00</itunes:duration>
+      <podcast:person role="host" href="https://justin.searls.co/about/" img="https://justin.searls.co/img/face.jpg">Justin Searls</podcast:person>
+      <enclosure url="https://podcast-cdn.searls.co/breaking-change/v36.mp3" length="167045344" type="audio/mpeg"/>
+      <link>https://justin.searls.co/casts/breaking-change-v36-hedgelord/</link>
+      <description><![CDATA[<p>I'm going away on a trip for an unexpectedly long time, and you'll never guess why! (You might guess why.) Anyway, here's something to remember me by.</p>
+<p>If you've ever been worried about whether something you cared about would work out okay, email <a href="mailto:podcast@searls.co">podcast@searls.co</a> and tell me about it so that I can share your story with a bunch of strangers on the Internet.</p>
+<p>Video of this edition of the show is <a href="https://youtu.be/21j5xWZyKrc">up on YouTube</a>.</p>
+<div class="relative pb-[56.25%] h-0 -ml-1 -mr-1 bg-secondary md:ml-0 md:mr-0 md:beneath-the-page">
+  <iframe class="absolute top-0 left-0 w-full h-full" width="100%" height="100%" src="https://www.youtube.com/embed/21j5xWZyKrc" loading="lazy" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+
+<p>References available upon request:</p>
+<ul>
+<li><a href="https://www.reddit.com/r/VisionPro/s/wogOVMst7a">Nobody knows how to turn on Vision Pro</a></li>
+<li>I released <a href="https://github.com/searlsco/searls-auth">a new gem called searls-auth</a></li>
+<li>Aaron's <a href="https://justin.searls.co/puns/">puns, ranked</a></li>
+<li>CodeWeavers' founder's gracious post, <a href="https://www.codeweavers.com/blog/jramey/2025/4/18/whisky-s-legacy-and-the-spirit-it-leaves-behind">Whisky's Legacy, and the Spirit it Leaves Behind</a></li>
+<li><a href="https://www.macrumors.com/2025/04/24/ios-19-iphone-stage-manager-rumor/">DeX for iPhones? Finally!</a></li>
+<li><a href="https://daringfireball.net/linked/2025/04/25/ipados-19-menu-bar">A menu bar for iPads? Finally!</a></li>
+<li><a href="https://www.morpheus-research.com/backblaze/">Backblaze: the only subsidized startup pricing schemes left are the fraudulent ones!</a></li>
+<li><a href="https://www.videogameschronicle.com/news/russia-moves-to-seize-world-of-tanks-developer-over-ukraine-support/">Russia moves to seize World of Tanks developer over Ukraine support</a></li>
+<li><a href="https://www.reuters.com/business/retail-consumer/white-house-amazon-tariff-price-announcement-is-hostile-2025-04-29/">Amazon To Display Tariff Costs For Consumers, Report Says (Update: They Won't)</a></li>
+<li><a href="https://www.wsj.com/tech/ai/meta-ai-chatbots-sex-a25311bf">Meta's Digital Companions want to have sex with you</a> (<a href="https://apple.news/Au5ktTLC7Tn-MM51sy1IBHA">News+</a>)</li>
+<li><a href="https://www.theverge.com/tech/657409/chat-gpt-sycophantic-responses-gpt-4o-sam-altman">OpenAI's chat bot will tell you that you're really good at sex</a>
+<ul>
+<li><a href="https://openai.com/index/sycophancy-in-gpt-4o/">But they're fixing it</a></li>
+<li><a href="https://www.reddit.com/r/ChatGPT/s/zBoUh854JC">But Reddit fixed it better</a></li>
+</ul>
+</li>
+<li><a href="https://github.com/PhialsBasement/Chain-of-Recursive-Thoughts">Someone made an AI better by having it argue with itself, just like humans do</a></li>
+<li><a href="https://thelogic.co/news/waterloo-university-coding-competition-ai-cheating/">Coding competitions are dead and gone forever</a></li>
+<li><a href="https://www.amazon.com/dp/B08Y12Z3N3?ref=ppx_yo2ov_dt_b_fed_asin_title">The Coravin Pivot wine preservation system</a> is great</li>
+<li>So is <a href="https://www.amazon.com/dp/B0DPHGPLGM?ref=ppx_yo2ov_dt_b_fed_asin_title&amp;th=1">this pool skimmer robot that I talked about last week</a> but forgot about and am talking about again</li>
+<li>A book! <a href="https://www.amazon.com/Landed-Japan-Christopher-Dillon/dp/9881479002">Landed: Japan</a>. Everything you may not need to know about buying real estate</li>
+</ul>]]></description>
+    </item>
+
+    <item>
+      <guid isPermaLink="false">s8DQRejrHs3emoz5qZEaZy0q</guid>
+      <pubDate>Sun, 20 Apr 2025 16:10:38 +0000</pubDate>
+      <title>v35 - GPT Casserole</title>
+      <itunes:title>v35 - GPT Casserole</itunes:title>
+      <itunes:episode>35</itunes:episode>
+      <itunes:author>Justin Searls</itunes:author>
+      <itunes:duration>02:35:19</itunes:duration>
+      <podcast:person role="host" href="https://justin.searls.co/about/" img="https://justin.searls.co/img/face.jpg">Justin Searls</podcast:person>
+      <enclosure url="https://podcast-cdn.searls.co/breaking-change/v35.mp3" length="185449984" type="audio/mpeg"/>
+      <link>https://justin.searls.co/casts/breaking-change-v35-gpt-casserole/</link>
+      <description><![CDATA[<p>Your favorite podcast about nothing continues to find things to talk about.</p>
+<p>Whatever you do, DO NOT e-mail me at <a href="mailto:podcast@searls.co">podcast@searls.co</a> or else I will read it on air and tell everyone how smart you sound and how good you look.</p>
+<p>Video of this edition of the show is <a href="https://youtu.be/TuSfzfrDgb4">up on YouTube</a>.</p>
+<div class="relative pb-[56.25%] h-0 -ml-1 -mr-1 bg-secondary md:ml-0 md:mr-0 md:beneath-the-page">
+  <iframe class="absolute top-0 left-0 w-full h-full" width="100%" height="100%" src="https://www.youtube.com/embed/TuSfzfrDgb4" loading="lazy" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+
+<p>Links to follow:</p>
+<ul>
+<li>Loving my Tariffmas gifts: <a href="https://www.amazon.com/OWC-Express-4M2-4-Slot-Enclosure-OWCTB3EX4M2SL/dp/B07G5MHBW1?th=1">external SSD array</a> and <a href="https://www.amazon.com/dp/B0DPHGPLGM?ref=ppx_yo2ov_dt_b_fed_asin_title">pool skimmer</a>, especially</li>
+<li><a href="https://justin.searls.co/shots/2025-04-11-11h17m26s/">My first taste of GitHub Copilot's Agent mode </a></li>
+<li>Me putting Agent mode to the test in a <a href="https://justin.searls.co/tubes/2025-04-19-17h46m37s/">fun little screencast</a></li>
+<li>Aaron's <a href="https://justin.searls.co/puns/">puns, ranked</a></li>
+<li><a href="https://www.videogameschronicle.com/news/unlike-smartphones-nintendo-switch-2-and-other-video-game-consoles-wont-be-exempt-from-trump-tariffs/">Videogame consoles like the Switch 2 are NOT exempt from tariffs</a></li>
+<li><a href="https://youtu.be/8-P1tKHnWjc?si=1ftLJXlJsUf6anKn">Digital Foundry's technical analysis of Mario Kart World</a></li>
+<li><a href="https://youtu.be/fvbEnWLRo1s?si=NnsItPbMsBc4tXwo">The stunning Marathon cinematic trailer</a></li>
+<li><a href="https://www.youtube.com/watch?v=rcxnRaZ6slU">Star Wars Zero Company is the X-Com game I want</a></li>
+<li><a href="https://automaton-media.com/en/news/almost-19-of-japanese-people-in-their-20s-have-spent-so-much-money-on-gacha-they-struggled-with-covering-living-expenses-survey-reveals/">Almost 19% of Japanese people in their 20s have spent so much money on gacha they struggled with covering living expenses, survey reveals</a></li>
+<li>A bunch of Vision hardware leaks and rumors: <a href="https://www.uploadvr.com/apple-vision-pro-2-reportedly-cheaper-lighter-mac-tethered-headset-coming-too/">1</a>, <a href="https://archive.is/2025.04.13-154258/https://www.bloomberg.com/news/newsletters/2025-04-13/apple-vision-pro-2-details-low-latency-headset-ar-glasses-ipados-19-details-m9flf1fd">2</a>, <a href="https://www.macrumors.com/2025/04/08/vision-pro-2-now-in-production/">3</a>, <a href="https://www.macrumors.com/2025/04/16/apple-vision-air-rumored-with-new-design/">4</a></li>
+<li><a href="https://daringfireball.net/linked/2025/04/10/wayne-ma-the-information-apple-siri-fumble">People at Apple were calling the AI/ML group AIMLess, lol</a></li>
+<li><a href="https://youtube.com/watch?v=E3Yjx0fFeaA&amp;si=ogDJ0U4cP4HV7-DT">React Native might not be as popular as you think</a></li>
+<li><a href="https://www.theguardian.com/world/2025/apr/11/boarding-passes-and-check-in-to-be-scrapped-in-air-travel-shake-up-plans">Boarding passes and check-in could be scrapped in air travel shake-up</a></li>
+<li><a href="https://www.msn.com/en-us/travel/article/how-a-secretive-gambler-called-the-joker-took-down-the-texas-lottery/ar-AA1COrK4">Incredible plot to print every single possible ticket to win the Texas lotto</a></li>
+<li><a href="https://www.aalto.fi/en/news/struggling-with-tech-user-interfaces-are-too-complex-for-many-and-its-widening-the-digital-divide">A Lack of Intelligence, Not Training, May Be Why People Struggle With Computers</a></li>
+<li><a href="https://techcrunch.com/2025/04/10/ai-models-still-struggle-to-debug-software-microsoft-study-shows/">AI models still struggle to debug software, Microsoft study shows</a></li>
+<li><a href="https://metacast.app/blog/engineering/postmortem-llm-bots-image-optimization">LLM bots + Next.js bankrupting people who design their sites badly</a></li>
+<li><a href="https://jan.wildeboer.net/2025/04/Web-is-Broken-Botnet-Part-2/">Apps are being paid to install frameworks that sell users' bandwidth to proxy providers for AI scrapers</a></li>
+<li><a href="https://openai.com/index/introducing-o3-and-o4-mini/">OpenAI o3 and o4-mini announced</a> (they <a href="https://techcrunch.com/2025/04/18/openais-new-reasoning-ai-models-hallucinate-more/">also hallucinate more</a>)</li>
+<li><a href="https://techcrunch.com/2025/04/14/openais-new-gpt-4-1-models-focus-on-coding/">GPT 4.1 is better at coding</a></li>
+<li><a href="https://github.com/openai/codex">Codex CLI is OpenAI's answer to Claude Code</a></li>
+<li>Extremely long read: <a href="https://www.wheresyoured.at/openai-is-a-systemic-risk-to-the-tech-industry-2/">OpenAI is a Systemic Risk to the Tech Industry</a></li>
+<li><a href="https://youtube.com/watch?v=e7tBhu8u0C8&amp;si=YO0zIRPpUeIHonj_">GPS magnetic quantum is 50x more accurate and unjammable</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_Gorge_(film)">The Gorge is good but takes a sharp left turn into horror town</a></li>
+<li><a href="https://www.universalorlando.com/web/en/us/theme-parks/epic-universe">I went to Epic Universe and have opinions</a></li>
+</ul>]]></description>
+    </item>
+
+    <item>
+      <guid isPermaLink="false">3pZxdZbssp9MB6ubpwXLc2iQ</guid>
+      <pubDate>Sun, 06 Apr 2025 16:11:13 +0000</pubDate>
+      <title>v34 - Bait and Switch 2</title>
+      <itunes:title>v34 - Bait and Switch 2</itunes:title>
+      <itunes:episode>34</itunes:episode>
+      <itunes:author>Justin Searls</itunes:author>
+      <itunes:duration>03:10:16</itunes:duration>
+      <podcast:person role="host" href="https://justin.searls.co/about/" img="https://justin.searls.co/img/face.jpg">Justin Searls</podcast:person>
+      <enclosure url="https://podcast-cdn.searls.co/breaking-change/v34.1.mp3" length="230084512" type="audio/mpeg"/>
+      <link>https://justin.searls.co/casts/breaking-change-v34-bait-and-switch-2/</link>
+      <description><![CDATA[<p>Nothing like a peaceful Sunday morning at the end of an exhausting, historically-volatile week to pour a hot cup of coffee and spew absolutely scalding takes in all directions. If you get burned, don't say I didn't warn you. Read the message on the lid.</p>
+<p>We've done 34 of these now and my mailbag is getting full of old e-mails that don't make sense anymore. Please email new stuff to me at <a href="mailto:podcast@searls.co">podcast@searls.co</a> and we, like civilization, will start fresh next time!</p>
+<p>Video of this edition of the show is <a href="https://youtu.be/y6G5a_myb4M">up on YouTube</a>.</p>
+<div class="relative pb-[56.25%] h-0 -ml-1 -mr-1 bg-secondary md:ml-0 md:mr-0 md:beneath-the-page">
+  <iframe class="absolute top-0 left-0 w-full h-full" width="100%" height="100%" src="https://www.youtube.com/embed/y6G5a_myb4M" loading="lazy" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+
+<p>You can read more about things on other websites below:</p>
+<ul>
+<li>My &quot;new&quot; podcast, <a href="https://justin.searls.co/posts/announcing-merge-commits-my-all-new-podcast/">Merge Commits</a></li>
+<li>Announcing <a href="https://github.com/tendersearls/tldr">TLDR 1.0</a></li>
+<li>Late to the party on this: it's good that <a href="https://daringfireball.net/linked/2025/03/20/gurman-rockwell-siri">Siri is bubbling up to Craig</a>, finally</li>
+<li>Aaron's <a href="https://justin.searls.co/puns/">puns, ranked</a></li>
+<li><a href="https://www.technologyreview.com/2025/03/25/1113611/ethically-sourced-spare-human-bodies-could-revolutionize-medicine/">Ethically sourced &quot;spare&quot; human bodies could revolutionize medicine</a></li>
+<li><a href="https://openai.com/index/introducing-4o-image-generation/">OpenAI releases 4o Image Generation</a></li>
+<li><a href="https://variety.com/2025/digital/news/openai-ceo-chatgpt-studio-ghibli-ai-images-1236349141/">ChatGPT Users Are Creating Studio Ghibli-Style AI Images</a></li>
+<li><a href="https://www.businessinsider.com/openai-studio-ghibli-image-generator-copyright-debate-sam-altman-2025-3">How OpenAI's Ghibli Frenzy Took a Dark Turn Real Fast</a> (<a href="https://archive.is/pRkNe">Archive</a>)</li>
+<li><a href="https://theaiunderwriter.substack.com/p/an-image-of-an-archeologist-adventurer">An image of an archeologist adventurer who wears a hat and uses a bullwhip</a></li>
+<li>Go to <a href="https://www.truantstudio.com">Truant Studio</a> for all your branding and advertising needs</li>
+<li><a href="https://www.anthropic.com/research/tracing-thoughts-language-model">Anthropic released their research into how LLMs &quot;think&quot;</a></li>
+<li><a href="https://indiadispatch.com/p/the-500-million-worker-problem">The 500 million worker problem</a></li>
+<li><a href="https://youtu.be/evLeG59X3HY?si=DlbFbMPxAyF8YQAb">India's domestic stock bubble</a></li>
+<li>Remember 15 years ago when we cared who would buy TikTok? <a href="https://www.nytimes.com/2025/04/02/business/media/amazon-tiktok-bid.html">Amazon might, still</a></li>
+<li>Eddie Burback's <a href="https://www.youtube.com/watch?v=nnsyGSTKlw0">&quot;No Phone&quot; video</a></li>
+<li><a href="https://hilariusbookbinder.substack.com/p/the-average-college-student-today?triedRedirect=true">College students are worse now, says professor, as always</a></li>
+<li><a href="https://www.videogameschronicle.com/news/ubisoft-reportedly-has-lawyers-and-canadas-it-security-agency-ready-to-fight-assassins-creed-shadows-harassment/">Ubisoft reportedly has lawyers ready to fight Assassin's Creed Shadows harassment</a></li>
+<li><a href="https://overkill.wtf/nintendo-today-app-zelda-film-sorry-twitter/">Nintendo just carried out a major test of its reach in a post-Twitter world</a></li>
+<li>The <a href="https://www.youtube.com/watch?v=VrTVeYm4iIM">Nintendo Switch 2 Direct</a>
+<ul>
+<li><a href="https://www.videogameschronicle.com/news/nintendo-reveals-major-switch-digital-games-shakeup-with-virtual-game-cards/">Virtual Game Cards</a></li>
+<li>By &quot;anti-scalping&quot;, they meant &quot;<a href="https://www.videogameschronicle.com/news/nintendo-will-sell-a-cheaper-330-switch-2-in-japan-thats-region-locked/">for Japan</a>&quot;</li>
+<li><a href="https://www.videogameschronicle.com/news/third-party-developers-say-switch-2s-horsepower-makes-them-extremely-happy/">Third-party developers say Switch 2's horsepower makes them 'extremely happy'</a></li>
+<li><a href="https://youtube.com/watch?v=WVgUe3qSU9k&amp;si=s_KdJqa0kU8OMZYh">Switch backwards compatibility is emulation</a></li>
+<li><a href="https://www.videogameschronicle.com/news/nintendo-delays-switch-2-pre-orders-in-the-us-due-to-trump-tariffs/">Nintendo delays US preorders because tariffs</a></li>
+</ul>
+</li>
+<li><a href="https://en.wikipedia.org/wiki/Saturday_Night_%282024_film%29">Saturday Night film</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Titanic_%281997_film%29">Titanic</a></li>
+<li>Still playing <a href="https://en.wikipedia.org/wiki/Avowed">Avowed</a></li>
+<li>Not playing <a href="https://en.wikipedia.org/wiki/InZOI">Inzoi</a></li>
+<li><a href="https://youtu.be/o5YhUNX-F-M">How to change the oil on a Tesla</a></li>
+<li>Roguelike/Starfoxlike, <a href="https://store.steampowered.com/app/2140100/Whisker_Squadron_Survivor/">Whisker Squadron: Survivor</a></li>
+<li><a href="https://justin.searls.co/links/2025-03-19-saturday-night-lives-cue-cards/">How SNL manages cue cards</a></li>
+</ul>]]></description>
+    </item>
+
+    <item>
+      <guid isPermaLink="false">u3uLf7aZ5oziyd9BPXYDvTsG</guid>
+      <pubDate>Sat, 15 Mar 2025 19:30:29 +0000</pubDate>
+      <title>v33 - Apathetic Intelligence</title>
+      <itunes:title>v33 - Apathetic Intelligence</itunes:title>
+      <itunes:episode>33</itunes:episode>
+      <itunes:author>Justin Searls</itunes:author>
+      <itunes:duration>02:57:58</itunes:duration>
+      <podcast:person role="host" href="https://justin.searls.co/about/" img="https://justin.searls.co/img/face.jpg">Justin Searls</podcast:person>
+      <enclosure url="https://podcast-cdn.searls.co/breaking-change/v33.mp3" length="214679488" type="audio/mpeg"/>
+      <link>https://justin.searls.co/casts/breaking-change-v33-apathetic-intelligence/</link>
+      <description><![CDATA[<p>I hope you ordered your podcast spicy, because this version is a slow heat, but <em>it builds</em>. I was pretty fired up by the end of this one. If I crossed a line here, please report it to HR at <a href="mailto:podcast@searls.co">podcast@searls.co</a> and they will conduct an investigation.</p>
+<p>Video of this edition of the show is <a href="https://youtu.be/vKzYvVlIriY">up on YouTube</a>.</p>
+<div class="relative pb-[56.25%] h-0 -ml-1 -mr-1 bg-secondary md:ml-0 md:mr-0 md:beneath-the-page">
+  <iframe class="absolute top-0 left-0 w-full h-full" width="100%" height="100%" src="https://www.youtube.com/embed/vKzYvVlIriY" loading="lazy" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+
+<p>I tossed this bouquet of URLs in the air but no one caught them:</p>
+<ul>
+<li><a href="https://tailwindcss.com/docs/upgrade-guide">Tailwind 4 Upgrades</a></li>
+<li>Aaron's <a href="https://justin.searls.co/puns/">puns, ranked</a></li>
+<li>There's a new <a href="https://www.videogameschronicle.com/news/star-fox-veteran-reveals-loveletter-game-featuring-animal-space-pilots/">cringey Star Fox-like coming</a></li>
+<li><a href="https://wulinshu.com/2025/03/11/reverse-engineering-adventures-3-bug-or-not-bug/">Shenmue 1 &amp; 2 mixed up the axial tilt</a></li>
+<li><a href="https://store.steampowered.com/app/3111080/Secret_Agent_Wizard_Boy_and_the_International_Crime_Syndicate/">Secret Agent Wizard Boy and the International Crime Syndicate</a></li>
+<li><a href="https://www.abortretry.fail/p/so-powerful-its-kind-of-ridiculous">The history of 3DFX</a></li>
+<li><a href="https://www.videogameschronicle.com/news/the-first-portable-xbox-could-reportedly-hit-shelves-this-year/">The first portable Xbox could hit shelves this year</a></li>
+<li><a href="https://youtube.com/watch?v=uZ6MhcohPMY&amp;si=hWrTLcAgAkCOcI1_&amp;t=559">Steam Decard VR thing could also be coming</a></li>
+<li><a href="https://www.theverge.com/tech/628579/epic">Tim Sweeney's been Elon-pilled</a></li>
+<li><a href="https://www.theverge.com/tesla/627894/tesla-stock-sales-protest-musk-trump-doge">Is Tesla Cooked?</a></li>
+<li><a href="https://www.theverge.com/news/629352/tesla-cybertruck-deliveries-on-hold-loose-trim">Cybertruck panels are flying every which way</a></li>
+<li><a href="https://behindtheblack.com/behind-the-black/points-of-information/anonymous-sources-starship-will-need-a-major-rebuild-after-two-consecutive-failures/">SpaceX's Starship is fucked, apparently</a></li>
+<li><a href="https://thomwolf.io/blog/scientific-ai.html">Why LLMs aren't like Einstein</a></li>
+<li><a href="https://arstechnica.com/ai/2025/03/ai-coding-assistant-refuses-to-write-code-tells-user-to-learn-programming-instead/">LLM refuses to code</a></li>
+<li><a href="https://techcrunch.com/2025/03/14/no-one-knows-what-the-hell-an-ai-agent-is/">No one knows what the hell an agent is</a></li>
+<li><a href="https://github.com/crmne/ruby_llm">crmne/ruby_llm is a new Ruby gem for interacting with LLMs</a></li>
+<li><a href="https://www.reddit.com/r/VisionPro/s/fwnJgxw2Ux">Vision Pro let this guy see in 3D</a></li>
+<li><a href="https://daringfireball.net/2025/03/new_ui_look_ios_would_be_a_huge_deal">iOS 19 will overhaul the system UI</a></li>
+<li><a href="https://www.macrumors.com/2025/03/13/airpods-live-translation-ios-19/">Live translation is coming to iOS 19 (sort of)</a></li>
+<li><a href="https://9to5mac.com/2025/03/14/end-to-end-encrypted-rcs-messaging-on-iphone/">RCS is getting End-to-End Encryption Between Android and iOS</a></li>
+<li><a href="https://www.theverge.com/news/629940/apple-siri-robby-walker-delayed-ai-features">Leaked Apple meeting shows how dire the Siri situation really is</a></li>
+<li><a href="https://www.macrumors.com/2025/03/14/iphone-17-ultra-replacing-iphone-17-pro-max-claim/">iPhone 17 Ultra may be coming</a></li>
+<li><a href="https://tech.slashdot.org/story/25/03/13/2149238/as-chromecast-outage-drags-on-fix-could-be-days-to-weeks-away?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed">Google bricked Chromecast</a></li>
+<li><a href="https://support.mozilla.org/en-US/kb/root-certificate-expiration">Mozilla bricked Firefoxes</a></li>
+<li><a href="https://www.tomsguide.com/computing/windows-operating-systems/windows-10-end-of-life-set-for-this-year-everything-you-need-to-know-to-get-ready">Microsoft bricked a bazillion PCs</a></li>
+<li><a href="https://www.sfgate.com/tech/article/ex-facebook-director-book-brutal-image-zuckerberg-20220239.php">Meta is run by a human brick</a></li>
+<li><a href="https://www.reuters.com/business/healthcare-pharmaceuticals/german-spy-agency-concluded-covid-virus-likely-leaked-lab-papers-say-2025-03-12/">China bricked the field of public health</a></li>
+<li><a href="https://changelog.com/podcast">Stay tuned to Changelog next week</a> - I'll be on it!</li>
+<li><a href="https://en.wikipedia.org/wiki/Sh%C5%8Dgun_(2024_TV_series)">Shogun</a> - where the Japanese speak period-appropriate Japanese and the Portugese speak modern British English</li>
+<li><a href="https://en.wikipedia.org/wiki/Avowed">Avowed</a> - the best damn game I've played in a long-ass time</li>
+<li><a href="https://justin.searls.co/posts/this-vision-pro-strap-is-totally-globular-/">There's a new Vision Pro strap-on in town</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Star_Trek:_Enterprise">Star Trek Enterprise</a> was good, actually</li>
+<li><a href="https://www.theregister.com/2025/03/10/allstate_sued_pii_exposure/">Allstate's human engineers screwed up so the LLMs wouldn't have to</a></li>
+<li><a href="https://apps.apple.com/app/id1557206126">AI Snipd</a> is a podcast player</li>
+</ul>]]></description>
+    </item>
+
+    <item>
+      <guid isPermaLink="false">dnKFt0xBPJ7EucmFtgXyLvyz</guid>
+      <pubDate>Mon, 03 Mar 2025 16:48:49 +0000</pubDate>
+      <title>v32 - Large Lemon Model</title>
+      <itunes:title>v32 - Large Lemon Model</itunes:title>
+      <itunes:episode>32</itunes:episode>
+      <itunes:author>Justin Searls</itunes:author>
+      <itunes:duration>02:11:15</itunes:duration>
+      <podcast:person role="host" href="https://justin.searls.co/about/" img="https://justin.searls.co/img/face.jpg">Justin Searls</podcast:person>
+      <enclosure url="https://podcast-cdn.searls.co/breaking-change/v32.mp3" length="150486112" type="audio/mpeg"/>
+      <link>https://justin.searls.co/casts/breaking-change-v32-large-lemon-model/</link>
+      <description><![CDATA[<p>Turns out I'd accidentally been letting some of your e-mail get filtered as junk mail. I want to be clear that <em>I</em> don't think you're junk, Apple does. Write in with your feelings to <a href="mailto:podcast@searls.co">podcast@searls.co</a> and I'll read it, assuming I get it.</p>
+<p>Video of this edition of the show is <a href="https://youtu.be/MfhNlotFfXU">up on YouTube</a>.</p>
+<div class="relative pb-[56.25%] h-0 -ml-1 -mr-1 bg-secondary md:ml-0 md:mr-0 md:beneath-the-page">
+  <iframe class="absolute top-0 left-0 w-full h-full" width="100%" height="100%" src="https://www.youtube.com/embed/MfhNlotFfXU" loading="lazy" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+
+<p>Without further ado, links!</p>
+<ul>
+<li><a href="https://posseparty.com">POSSE Party</a></li>
+<li>Aaron's <a href="https://justin.searls.co/puns/">puns, ranked</a></li>
+<li><a href="https://arstechnica.com/health/2025/02/texas-official-warns-against-measles-parties-as-outbreak-keeps-growing/">Don't invite anyone you like to a measles party</a></li>
+<li>Sorry vegans, <a href="https://www.noemamag.com/a-radical-new-proposal-for-how-mind-emerges-from-matter/">plants can feel pain</a></li>
+<li><a href="https://arstechnica.com/gadgets/2025/02/reddit-plans-to-lock-some-content-behind-a-paywall-this-year-ceo-says/">Reddit will add a paywall</a></li>
+<li><a href="https://nmn.gl/blog/ai-and-learning">Junior developers know how to code even less than usual</a></li>
+<li><a href="https://arstechnica.com/ai/2025/02/its-a-lemon-openais-largest-ai-model-ever-arrives-to-mixed-reviews/">GPT 4.5 is a lemon 🍋</a></li>
+<li><a href="https://arstechnica.com/information-technology/2025/02/researchers-puzzled-by-ai-that-admires-nazis-after-training-on-insecure-code/">Insecure code is how you get Nazis</a></li>
+<li><a href="https://youtu.be/Lj5fyDX01v8?si=8cNoQqc51M4B4kas">Ben AI shows off</a> how the hustle bros are thriving with AI</li>
+<li><a href="https://youtu.be/SN4Z95pvg0Y?si=gxDTWhssn7GlUg_c">This is the video I'd share with friends and family to explain AI</a></li>
+<li><a href="https://www.theatlantic.com/ideas/archive/2025/02/jobs-unemployment-big-freeze/681831/">Mostly non-AI reasons the job market is frozen</a></li>
+<li><a href="https://trufflesecurity.com/blog/removing-jeff-bezos-from-my-bed">Hacking your Eight Sleep to frustrate fascism</a></li>
+<li><a href="https://www.macrumors.com/2025/02/21/apple-pulls-encrypted-icloud-security-feature-uk/">Apple pulls encryption</a> from island that famously likes surveilling people</li>
+<li>A <a href="https://www.macrumors.com/2025/02/21/apple-releases-ios-18-4-beta-1/">Vision Pro app is coming to iPhone</a></li>
+<li><a href="https://www.apple.com/newsroom/2025/02/apple-debuts-iphone-16e-a-powerful-new-member-of-the-iphone-16-family/">Apple debuts iPhone 16e</a></li>
+<li><a href="https://www.macrumors.com/2025/02/28/apple-c1-modem-5g-speed-tests/">Is Apple's first cell modem maybe better than we expected?</a></li>
+<li>In 18.4, <a href="https://www.macrumors.com/2025/02/21/everything-new-ios-18-4-beta-1/">Apple Maps finally adds a language setting</a></li>
+<li>Spatial AI assistants with <a href="https://www.reddit.com/r/VisionPro/s/Oo8wcD9FD5">Sidekick for Vision Pro</a></li>
+<li><a href="https://www.hulu.com/series/shoresy-35e7a994-c7e8-4b5d-97d3-e2c8a4d1d75b">Shoresy is back for Season 4</a></li>
+<li><a href="https://avowed.obsidian.net">Avowed is a good game</a></li>
+</ul>]]></description>
+    </item>
+
+    <item>
+      <guid isPermaLink="false">9YB2CbsAmcOnRw5IV1YCANtK</guid>
+      <pubDate>Sun, 16 Feb 2025 02:07:42 +0000</pubDate>
+      <title>v31 - Full Searls Driving</title>
+      <itunes:title>v31 - Full Searls Driving</itunes:title>
+      <itunes:episode>31</itunes:episode>
+      <itunes:author>Justin Searls</itunes:author>
+      <itunes:duration>02:57:55</itunes:duration>
+      <podcast:person role="host" href="https://justin.searls.co/about/" img="https://justin.searls.co/img/face.jpg">Justin Searls</podcast:person>
+      <enclosure url="https://podcast-cdn.searls.co/breaking-change/v31.1.mp3" length="213446560" type="audio/mpeg"/>
+      <link>https://justin.searls.co/casts/breaking-change-v31-full-searls-driving/</link>
+      <description><![CDATA[<p><strong>Update:</strong> This is the first version of Breaking Change available in 4K video. <a href="https://youtu.be/01ESSeGtd-Y">Check it out on YouTube</a>.</p>
+<p>The one where Justin picks the <em>perfect time</em> to buy his first Tesla vehicle.</p>
+<p>Sometimes the things I say and do make people feel things. Share those feelings with me at this e-mail address: <a href="mailto:podcast@searls.co">podcast@searls.co</a>. Whatever you're feeling, I'll read it and do my best to acknowledge it. I also
+may read it on air. Unless you ask me not to, in which case I won't.</p>
+<p>Okay, so anyway, there are links to be lunked:</p>
+<ul>
+<li>The <a href="https://github.com/rubocop/rubocop/pull/13792">RuboCop pull request</a> I referenced having talked about in <a href="https://justin.searls.co/newsletter/">this month's newsletter</a></li>
+<li>The <a href="https://firanto.com/c/paint/apple/all-models/mac-book-pro-m3/mac-book-pro-space-black/338942">Space Black Firanto paint</a> I tried to use to heal my M4 MacBook Pro</li>
+<li>The <a href="https://www.amazon.com/dp/B0BPSGJN7T?ref=ppx_yo2ov_dt_b_fed_asin_title&amp;th=1">little travel router</a> that I'm using strictly for my Vision Pro</li>
+<li>Sponsored content: you too can have bad timing when you <a href="https://ts.la/justin602270">buy a new Tesla with my link and get $2500 off</a>, apparently.</li>
+<li>Aaron's <a href="https://justin.searls.co/puns/">puns, ranked</a></li>
+<li>The ESA announces <a href="https://www.videogameschronicle.com/news/e3-organiser-esa-launches-new-event-called-iicon/">new &quot;iicon&quot; event</a> after running E3 into the ground</li>
+<li>Apple finally lets you <a href="https://daringfireball.net/linked/2025/02/11/about-migrating-apple-account-purchases-between-accounts">migrate purchases to a different Apple ID</a></li>
+<li>Prediction: iOS 19 features a new UI toolkit that looks a lot like visionOS and this new Invites app</li>
+<li>Google eliminates the <a href="https://www.theverge.com/news/608858/google-calendar-missing-events-holidays">woker half of its holidays calendar</a></li>
+<li><a href="https://www.theverge.com/news/612768/tiktok-app-store-apple-google-us-ban">TikTok is so back</a>, baby</li>
+<li><a href="https://www.reddit.com/r/appletv/s/E8tVLD4gwq">Netflix is connected to the Apple TV app!</a> (lol, <a href="https://www.theverge.com/news/613307/netflix-apple-tv-app-support-mistake">psyche</a>!)</li>
+<li>What <a href="https://daringfireball.net/linked/2025/02/12/how-wikitok-was-created">the WikTok story</a> can teach us about programmers' future job prospects. (Not much)</li>
+<li><a href="https://m.slashdot.org/story/438631">Gaudy Jeep ads</a> are ruining Stellantis's terrible reputation</li>
+<li><a href="https://www.indiewire.com/news/breaking-news/godzilla-minus-one-sequel-greenlit-toho-1235062130/">Godzilla Minus One: Two</a> is coming</li>
+<li><a href="https://www.wsj.com/business/disney-parks-price-hikes-consumers-0bf4dbd6?st=VkeAxn&amp;reflink=desktopwebshare_permalink">Even Disney is worried about the high cost of Disney</a></li>
+<li>A <a href="https://www.bloomberg.com/news/articles/2025-02-15/apple-vision-pro-visionos-2-4-adds-apple-intelligence-spatial-content">major visionOS 2.4 update</a> is around the corner (<a href="http://archive.today/ysh8f">Archive link</a>)</li>
+<li>A <a href="https://youtu.be/iXkxhelijrg?si=qLzilCfnQX4YmNNf">youtube essay about &quot;work games&quot;</a></li>
+<li><a href="https://store.steampowered.com/app/1566200/Tape_to_Tape/">Tape to Tape</a> is hockey videogaming at its finest</li>
+<li><a href="https://www.trueachievements.com/game/Yakuza-Like-a-Dragon/walkthrough/6">Yakuza: Like a Dragon's business management minigame</a> is all I need.</li>
+<li>I also needed <a href="https://en.wikipedia.org/wiki/Alien:_Romulus">Alien: Romulus</a>, though</li>
+</ul>]]></description>
+    </item>
+
+    <item>
+      <guid isPermaLink="false">c3LRIgelwpz5JrKYEwU09wnv</guid>
+      <pubDate>Sat, 01 Feb 2025 22:28:13 +0000</pubDate>
+      <title>v30 - Mall of the Gulf of America</title>
+      <itunes:title>v30 - Mall of the Gulf of America</itunes:title>
+      <itunes:episode>30</itunes:episode>
+      <itunes:author>Justin Searls</itunes:author>
+      <itunes:duration>02:42:32</itunes:duration>
+      <podcast:person role="host" href="https://justin.searls.co/about/" img="https://justin.searls.co/img/face.jpg">Justin Searls</podcast:person>
+      <enclosure url="https://podcast-cdn.searls.co/breaking-change/v30.1.mp3" length="190239910" type="audio/mpeg"/>
+      <link>https://justin.searls.co/casts/breaking-change-v30-mall-of-the-gulf-of-america/</link>
+      <description><![CDATA[<p>If you're here for the spicy, good news: you're gettin' it spicy.</p>
+<p>I am usually joking, but I mean it this time: I'm going to stop doing this podcast if you don't write in to <a href="mailto:podcast@searls.co">podcast@searls.co</a>. Give me proof of life, that's all I need. I won't even read it on air if you don't want!</p>
+<p>If you're not bored yet, click the links:</p>
+<ul>
+<li>Becky did a reel of our <a href="https://gram.betterwithbecky.com/posts/267/2025-01-31-40-years-4000-weeks-and-one-epic-celebration">twin birthday cruise</a></li>
+<li>Aaron's <a href="https://justin.searls.co/puns/">puns, ranked</a></li>
+<li><a href="https://www.videogameschronicle.com/news/resident-evil-2-remake-has-sold-fewer-than-10000-copies-on-ios-estimates-suggest/">Fewer than 200 people bought Resident Evil on iPhone</a></li>
+<li>Apple <a href="https://9to5mac.com/2025/01/08/ios-18-3-invites-app-events/">Invites and GroupKit</a> are gonna save us from Doodle</li>
+<li>Apple <a href="https://www.macrumors.com/2025/01/31/apple-cancels-mac-connected-ar-glasses/">cancels the AR glasses</a> you hadn't heard about</li>
+<li><a href="https://youtu.be/az5QL_NLBvg?si=eDAd_kOchSqx-kWJ">Android XR is even more of a rip-off</a> than Android was</li>
+<li><a href="https://www.unrealengine.com/en-US/tech-blog/bringing-unreal-engine-on-macos-up-to-feature-parity-with-windowsprogress-report">Vision Pro is getting Unreal Engine support</a></li>
+<li><a href="https://stratechery.com/2025/deepseek-faq/">WTF is Deepseek</a></li>
+<li>My own <a href="https://justin.searls.co/shots/2025-01-30-20h21m44s/">declaration of competence</a></li>
+<li>I've started work on my first <a href="https://justin.searls.co/shots/2024-10-25-12h33m45s/">fuckthis.app</a>, and it's <a href="https://justin.searls.co/takes/2025-01-29-12h07m26s/">already</a> doing <a href="https://justin.searls.co/takes/2025-02-01-11h25m16s/">stuff</a></li>
+<li>Nintendo's <a href="https://www.nintendo.com/us/store/products/nintendo-sound-clock-alarmo-121311/">Alarmo</a> clock</li>
+<li><a href="https://www.thewildrobotmovie.com">The Wild Robot</a> is not as bad as it looks</li>
+<li><a href="https://www.youtube.com/watch?v=mgOZFny7F50">Star Trek Unification</a></li>
+<li><a href="https://store.steampowered.com/agecheck/app/2161700/">Persona 3 Reloaded</a></li>
+<li><a href="https://teamninja-studio.com/ng2black/">Ninja Gaiden 2 Black</a></li>
+<li>Via Prem: <a href="https://store.steampowered.com/app/2653790/The_Exit_8/">Exit 8</a> and <a href="https://store.steampowered.com/app/2903560/Platform_8/">Platform 8</a></li>
+</ul>
+<p>🌶️</p>]]></description>
+    </item>
+
+    <item>
+      <guid isPermaLink="false">v1gXJ3MAlaq3coas98ugFn0L</guid>
+      <pubDate>Sun, 19 Jan 2025 18:17:35 +0000</pubDate>
+      <title>v29 - Super Switch</title>
+      <itunes:title>v29 - Super Switch</itunes:title>
+      <itunes:episode>29</itunes:episode>
+      <itunes:author>Justin Searls</itunes:author>
+      <itunes:duration>03:05:16</itunes:duration>
+      <podcast:person role="host" href="https://justin.searls.co/about/" img="https://justin.searls.co/img/face.jpg">Justin Searls</podcast:person>
+      <enclosure url="https://podcast-cdn.searls.co/breaking-change/v29.mp3" length="177874574" type="audio/mpeg"/>
+      <link>https://justin.searls.co/casts/breaking-change-v29-super-switch/</link>
+      <description><![CDATA[<p>In this episode: Justin goes to a birthday party, drives a Tesla, and configures your BIOS.</p>
+<p>The compliments department is, as always, available at <a href="mailto:podcast@searls.co">podcast@searls.co</a>.</p>
+<p>Have some URLs:</p>
+<ul>
+<li>This is the <a href="https://www.amazon.com/Ninja-IG651-Griddle-Dehydrate-Thermometer/dp/B09B82LJ21/ref=cm_cr_arp_d_product_top?ie=UTF8">combination air fryer / grill</a> I bought</li>
+<li><a href="https://www.theverge.com/2024/12/4/24312928/microsoft-windows-11-older-hardware-tpm-support">Microsoft dropped support for non-SecureBoot PC updates last month</a></li>
+<li>Aaron's <a href="https://justin.searls.co/puns/">puns, ranked</a></li>
+<li><a href="https://grantslatton.com/nobody-cares">Nobody Cares</a></li>
+<li><a href="https://simonwillison.net/2024/Dec/31/llms-in-2024/">Things we learned about LLMs in 2024</a></li>
+<li><a href="https://arstechnica.com/tech-policy/2025/01/judge-ends-mans-11-year-quest-to-dig-up-landfill-and-recover-765m-in-bitcoin/">Judge ends man's 11-year quest to dig up landfill and recover $765M in bitcoin</a></li>
+<li><a href="https://www.theatlantic.com/international/archive/2025/01/havana-syndrome-russia-intelligence/681282/?utm_source=apple_news">The Consensus on Havana Syndrome Is Cracking</a> (<a href="https://apple.news/Ay94ViwHMTzuuzWqRMWkDYA">News+</a>)</li>
+<li><a href="https://arstechnica.com/tech-policy/2025/01/meta-kills-diversity-programs-claiming-dei-has-become-too-charged/">Meta kills diversity programs, claiming DEI has become &quot;too charged&quot;</a></li>
+<li><a href="https://techcrunch.com/2025/01/17/google-begins-requiring-javascript-for-google-search/">Google kills JavaScript-free searches</a></li>
+<li><a href="https://www.theverge.com/2025/1/13/24342179/sonos-ceo-patrick-spence-resignation-reason-app">Sonos still seems kinda fucked</a></li>
+<li><a href="https://www.theverge.com/2025/1/6/24337396/nvidia-rtx-5080-5090-5070-ti-5070-price-release-date">5090s seem kind of like a scam</a></li>
+<li><a href="https://www.videogameschronicle.com/news/elder-scrolls-4-oblivion-remake-gameplay-updates-have-reportedly-leaked/">The official Elder Scrolls: Oblivion remake leaked</a></li>
+<li><a href="https://www.nintendo.com/us/whatsnew/nintendo-switch-2-to-be-released-in-2025/">Switch 2 was unveiled</a></li>
+<li><a href="https://www.reddit.com/r/AppleWatch/comments/1i2jsl9/i_got_202bpm_at_one_point_and_regularly_rest_at">Guy with 200bpm heart rate complains his watch isn't working</a> (before admitting <a href="https://www.reddit.com/r/AppleWatch/s/pgbRne5q4l">his heart isn't working</a>)</li>
+<li><a href="https://en.wikipedia.org/wiki/The_Diplomat_(American_TV_series)">The Diplomat</a></li>
+<li><a href="https://www.peacocktv.com/stream-movies/conclave">Conclave</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Severance_(TV_series)">Severance Season 2</a> is out</li>
+<li><a href="https://www.marvelrivals.com">Marvel Rivals</a> is a hit (<a href="https://www.dexerto.com/marvel-rivals/thirsty-marvel-rivals-players-are-losing-it-over-invisible-womans-first-new-skin-3024573/">with the Thirstlords</a>)</li>
+<li><a href="https://en.wikipedia.org/wiki/Indiana_Jones_and_the_Great_Circle">Indiana Jones and the Great Circle</a></li>
+<li><a href="https://en.wikipedia.org/wiki/P.T._(video_game)">P.T.</a></li>
+<li><a href="https://ashorthike.com">A Short Hike</a></li>
+</ul>]]></description>
+    </item>
+
+    <item>
+      <guid isPermaLink="false">EEMCZpi0G9gWtSAScOwZg5Tx</guid>
+      <pubDate>Sat, 04 Jan 2025 20:37:34 +0000</pubDate>
+      <title>v28 - Do you regret it yet?</title>
+      <itunes:title>v28 - Do you regret it yet?</itunes:title>
+      <itunes:episode>28</itunes:episode>
+      <itunes:author>Justin Searls</itunes:author>
+      <itunes:duration>02:24:46</itunes:duration>
+      <podcast:person role="host" href="https://justin.searls.co/about/" img="https://justin.searls.co/img/face.jpg">Justin Searls</podcast:person>
+      <enclosure url="https://podcast-cdn.searls.co/breaking-change/v28.mp3" length="138989322" type="audio/mpeg"/>
+      <link>https://justin.searls.co/casts/breaking-change-v28-do-you-regret-it-yet/</link>
+      <description><![CDATA[<p>I don't normally do this, but <strong>content warning</strong>, this episode talks at length about death and funerals and, while I continue to approach everything with an inappropriate degree of levity, if that's something you're not game to listen to right now, go ahead and skip the first hour of this one.</p>
+<p>Recommend me your favorite show or video game at <a href="mailto:podcast@searls.co">podcast@searls.co</a> and I will either play/watch it or lie and say I did. Thanks!</p>
+<p>Now: links and transcript:</p>
+<ul>
+<li><a href="https://www.costco.com/kirkland-signature%2C-organic-non-dairy-oat-beverage%2C-32-oz%2C-6-count.product.100638343.html">Kirkland Signature, Organic Non-Dairy Oat Beverage</a></li>
+<li><a href="https://www.amazon.com/Die-Zero-Getting-Your-Money/dp/0358099765">Die with Zero</a> book</li>
+<li>The &quot;<a href="https://support.apple.com/lv-lv/guide/mac-help/mchlp1119/mac">Prefer tabs when opening documents</a>&quot; setting</li>
+<li>Aaron's <a href="https://justin.searls.co/puns/">puns, ranked</a></li>
+<li><a href="https://arstechnica.com/tech-policy/2024/12/amazons-rto-delays-highlight-why-workers-get-so-mad-about-mandates/">Amazon hoped more people would quit</a></li>
+<li><a href="https://start.boldvoice.com/accent-oracle">BoldVoice Accent Oracle</a></li>
+<li><a href="https://archive.ph/9oqkn">Cab drivers get Alzheimer's less</a></li>
+<li><a href="https://archive.is/vtfDf">Video Games Can't Afford to Look This Good</a></li>
+<li><a href="https://www.theverge.com/2024/12/29/24331748/lg-ultragear-gx9-bendable-oled-5k2k-monitors-specs">LG announces Bachelor's Only TV</a></li>
+<li><a href="https://archive.md/cJY3B#selection-1265.2-1265.133">Can the rich world escape its baby crisis?</a></li>
+<li><a href="https://celestemdavis.substack.com/p/why-boys-dont-go-to-college">Why aren't we talking about the real reason male college enrollment is dropping?</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_Diplomat_(American_TV_series)">The Diplomat</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_Penguin_(TV_series)">The Penguin</a></li>
+<li><a href="https://www.theverge.com/24306628/madden-documentary-its-in-the-game-review-amazon-prime-video">It's in the Game</a> Madden documentary</li>
+<li><a href="https://en.wikipedia.org/wiki/Yakuza:_Like_a_Dragon">Like a Dragon / Yakuza 7</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Indiana_Jones_and_the_Great_Circle">Indiana Jones and the Great Circle</a></li>
+</ul>]]></description>
+    </item>
+
+    <item>
+      <guid isPermaLink="false">yPyH4g0c0QzneRrlGVS8rulG</guid>
+      <pubDate>Tue, 31 Dec 2024 17:25:03 +0000</pubDate>
+      <title>v27 - The Punsort Algorithm</title>
+      <itunes:title>v27 - The Punsort Algorithm</itunes:title>
+      <itunes:episode>27</itunes:episode>
+      <itunes:author>Justin Searls</itunes:author>
+      <itunes:duration>02:39:12</itunes:duration>
+      <podcast:person role="host" href="https://justin.searls.co/about/" img="https://justin.searls.co/img/face.jpg">Justin Searls</podcast:person>
+      <enclosure url="https://podcast-cdn.searls.co/breaking-change/v27.mp3" length="152842580" type="audio/mpeg"/>
+      <link>https://justin.searls.co/casts/breaking-change-v27-the-punsort-algorithm/</link>
+      <description><![CDATA[<p><strong>HEADS UP:</strong> This one <a href="https://youtu.be/JiB3LhmsDgo">has a video version</a> in case you'd prefer to watch that!</p>
+<p><strong>HEADS UP SEVEN UP:</strong> Here's a <a href="https://justin.searls.co/puns/2024-unsorted/">spoiler-free link to this year's puns</a> as they existed prior to this recording.</p>
+<p>Welcome to a very special Holiday Edition of Breaking Change: our first annual
+Breaking Change Punsort! Today, we're joined by a surprise guest! Want to know who it is? You'll
+just have to listen and find out. Yes, <a href="https://tenderlovemaking.com">it's Aaron</a>.</p>
+<p>As always, you can e-mail the show at <a href="mailto:podcast@searls.co">podcast@searls.co</a>. If you enjoyed this episode and want to see a second annual edition next year, let me know! If you don't write in, I'll stop—because editing multiple speakers plus video is a massive pain in the ass.</p>
+<p>No links today, because we didn't actually talk about anything worth citing.</p>]]></description>
+    </item>
+
+    <item>
+      <guid isPermaLink="false">bhJzSBk5m1vFEIy476GnXgYb</guid>
+      <pubDate>Sat, 14 Dec 2024 19:16:25 +0000</pubDate>
+      <title>v26 - Luigi&#39;s Mansion</title>
+      <itunes:title>v26 - Luigi&#39;s Mansion</itunes:title>
+      <itunes:episode>26</itunes:episode>
+      <itunes:author>Justin Searls</itunes:author>
+      <itunes:duration>03:24:11</itunes:duration>
+      <podcast:person role="host" href="https://justin.searls.co/about/" img="https://justin.searls.co/img/face.jpg">Justin Searls</podcast:person>
+      <enclosure url="https://podcast-cdn.searls.co/breaking-change/v26.mp3" length="196024453" type="audio/mpeg"/>
+      <link>https://justin.searls.co/casts/breaking-change-v26-luigis-mansion/</link>
+      <description><![CDATA[<p>I'd write more here, but I've got places to be. Becky, Jeremy, and I are going to engage in some holiday festivities. We have a couple gingerbread houses to make and a tree to trim. And no nog to speak of. Really, that's all you get by way of show notes this time as a result, deal with it.</p>
+<p>Send your complaints to <a href="mailto:podcast@searls.co">podcast@searls.co</a> and they will be read on air.</p>
+<p>Some bullet points below the fold:</p>
+<ul>
+<li>My 90-minute, outdated guide to <a href="https://youtu.be/XomdGdGCDfk?si=Xt8qdlI-FeeUBnp1">setting up a Mac</a></li>
+<li>Aaron's <a href="https://justin.searls.co/puns/">puns, ranked</a></li>
+<li><a href="https://www.msn.com/en-us/movies/news/jim-carrey-says-he-s-come-out-of-retirement-as-he-needs-the-money/">Jim Carrey is 62 and can't even retire</a></li>
+<li><a href="https://www.reddit.com/r/Switch/comments/1h8ybcl/i_bought_my_8_year_old_a_switch_and_didnt_realize/">I bought my 8 year old a switch and didn't realize how much games cost</a></li>
+<li><a href="https://arstechnica.com/tech-policy/2024/12/teen-creates-memecoin-dumps-it-and-earns-50000/">Teen creates memecoin, dumps it, earns $50,000</a></li>
+<li><a href="https://arstechnica.com/gadgets/2024/12/startup-will-brick-800-emotional-support-robot-for-kids-without-refunds/">Startup will brick $800 emotional support robot for kids without refunds</a></li>
+<li>Install the Mozi app (<a href="https://ev.medium.com/making-social-social-again-0126fa5c6ce8">manifesto here</a> | <a href="https://www.mozi.app/">app here</a>)</li>
+<li><a href="https://www.videogameschronicle.com/news/apple-vision-pro-is-reportedly-getting-playstation-vr2-controller-support/">Vision Pro getting PSVR2 controllers</a></li>
+<li><a href="https://www.videogameschronicle.com/news/the-game-awards-2024-every-major-announcement-rounded-up/">The 2024 Game Awards news roundup</a></li>
+<li><a href="https://youtube.com/watch?v=o7TVPoxwi74&amp;si=-X7UXbgejSMrUFRr">Intergalactic: The Heretic Prophet</a> looks badass, but is it too inclusive for The Gamers?</li>
+<li><a href="https://www.theverge.com/2024/12/13/24319728/unitedhealthcare-luigi-mangione-brian-thompson-reaction">We don't talk about Luigi</a></li>
+<li>An <a href="https://github.com/ibttf/interview-coder">invisible desktop app</a> for cheating on technical interviews (<a href="https://news.ycombinator.com/item?id=42348147">HN comments</a>)</li>
+<li><a href="https://www.theverge.com/2024/12/9/24317092/openai-sora-text-to-video-ai-launch">Sora is out</a>, but it's not good yet</li>
+<li><a href="https://indianajones.bethesda.net/en-US">Indiana Jones and the Great Circle is out</a>, and it is good yet</li>
+<li><a href="https://www.emudeck.com">Emudeck</a> is so great it shouldn't be legal, and some people probably think it isn't</li>
+<li><a href="https://en.wikipedia.org/wiki/Pikmin_(video_game)">Pikmin</a></li>
+<li>Stay tuned to <a href="https://www.youtube.com/@JustinSearls">my YouTube channel</a> for upcoming LIVE streams</li>
+</ul>]]></description>
+    </item>
+
+    <item>
+      <guid isPermaLink="false">eUm0xoSQPSTJcXvN9T3MAl16</guid>
+      <pubDate>Fri, 06 Dec 2024 23:50:14 +0000</pubDate>
+      <title>v25 - Ghost Engineering</title>
+      <itunes:title>v25 - Ghost Engineering</itunes:title>
+      <itunes:episode>25</itunes:episode>
+      <itunes:author>Justin Searls</itunes:author>
+      <itunes:duration>02:50:25</itunes:duration>
+      <podcast:person role="host" href="https://justin.searls.co/about/" img="https://justin.searls.co/img/face.jpg">Justin Searls</podcast:person>
+      <enclosure url="https://podcast-cdn.searls.co/breaking-change/v25.mp3" length="163620076" type="audio/mpeg"/>
+      <link>https://justin.searls.co/casts/breaking-change-v25-ghost-engineering/</link>
+      <description><![CDATA[<p>I left the country for a few weeks to get that taste out of my mouth but now I'm back and as salty as ever. Brace yourself.</p>
+<p>I made a pretty strong appeal that you should e-mail the show at <a href="mailto:podcast@searls.co">podcast@searls.co</a>, so I won't repeat myself here. DO IT. DO IT NOW.</p>
+<p>Hopefully I'll be back at least once more before we call it for 2024. Stay tuned. 📻</p>
+<ul>
+<li><strong>Correction</strong>: In the opening segment, I said (twice) that the Gender Equality section chief took me to Tokyo to see 紅葉 in 2005, but it was actually Kyoto. I regret the error</li>
+<li>iOS 18.2 adds <a href="https://superchargednews.com/2024/11/04/ios-18-2-beta-2-iphone-16-camera/">two-step shutter</a> to the Camera Control</li>
+<li>Aaron's <a href="https://justin.searls.co/puns/">puns, ranked</a></li>
+<li>The <a href="https://getupgraded.com/home-vp1/">MacBook Upgrade Program</a></li>
+<li>What will the <a href="https://www.macrumors.com/2024/11/12/apple-home-command-center-march-2025/">Command Center</a> look like?</li>
+<li>Tim Cook hasn't forgotten how to <a href="https://archive.is/UwdEc">long divide</a></li>
+<li>The Camera Roll is <a href="https://9to5mac.com/2024/12/05/ios-18-2-release-notes/">less slow now</a></li>
+<li>Intel is <a href="https://daringfireball.net/2024/12/andy_grove_was_right">so boned</a></li>
+<li>Google is <a href="https://www.wsj.com/tech/googling-is-for-old-people-thats-a-problem-for-google-5188a6ed">approaching that level of bonedness</a> (<a href="https://apple.news/A1Dk4WVHSSHqAaXcKL2Z03g">News+</a>)</li>
+<li><a href="https://threadreaderapp.com/thread/1859290734257635439.html?utm_source=changelog-news">Ghost Engineers</a> 👻</li>
+<li>LLMs seem like a <a href="https://calpaterson.com/porter.html">bad business to be in</a></li>
+<li>AGI is right around the corner but <a href="https://www.theverge.com/2024/12/4/24313130/sam-altman-openai-agi-lower-the-bar">don't worry, it sucks</a></li>
+<li>Get your work done before <a href="https://ashore.io/journal/crossover-creativity/poisoning-the-day">the day gets poisoned</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Wonder_Project_J">Wonder Project J</a></li>
+<li><a href="https://tcgpocket.pokemon.com/en-us/">Pokemon Trading Card Game Pocket</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Gladiator_II">Gladiator II</a> is good</li>
+<li>I hope <a href="https://store.steampowered.com/steamdeck/">Steam Deck is</a>, too</li>
+<li><a href="https://neeto.com/products">Neeto Products</a></li>
+</ul>]]></description>
+    </item>
+
+    <item>
+      <guid isPermaLink="false">wUvWdMSGgZdcqXG3g82tPCXl</guid>
+      <pubDate>Sun, 10 Nov 2024 14:29:28 +0000</pubDate>
+      <title>v24 - Prophylactic Jet Lag</title>
+      <itunes:title>v24 - Prophylactic Jet Lag</itunes:title>
+      <itunes:episode>24</itunes:episode>
+      <itunes:author>Justin Searls</itunes:author>
+      <itunes:duration>03:05:00</itunes:duration>
+      <podcast:person role="host" href="https://justin.searls.co/about/" img="https://justin.searls.co/img/face.jpg">Justin Searls</podcast:person>
+      <enclosure url="https://podcast-cdn.searls.co/breaking-change/v24.mp3" length="177604991" type="audio/mpeg"/>
+      <link>https://justin.searls.co/casts/breaking-change-v24-prophylactic-jet-lag/</link>
+      <description><![CDATA[<p>TIL that 4 AM is way too goddamn early to record a podcast. Apologies if I'm more chipper than usual, that's probably the coffee talking.</p>
+<p>Had some great e-mails this show. You should keep the streak alive and mouth off with your fingers at <a href="mailto:podcast@searls.co">podcast@searls.co</a>.</p>
+<p>Savor this version, folks. Gonna be at least a few weeks until you'll have another one.</p>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/International_Driving_Permit">International Driver's Permit</a></li>
+<li>Don't be that guy. Don't drive a <a href="https://tokyocheapo.com/entertainment/mario-kart-in-tokyo-guide/">go-kart in downtown Tokyo</a></li>
+<li>Watch my final talk, <a href="https://justin.searls.co/tubes/2024-11-09-11h03m00s/">The Empowered Programmer (Justin's Version)</a></li>
+<li>I have to <a href="https://kagi.com/welcome">pay for a search engine now</a>, wtf</li>
+<li>macOS Sequoia <a href="https://support.apple.com/en-us/120421">iPhone Mirroring</a> is cool</li>
+<li>Aaron's <a href="https://justin.searls.co/puns/">puns, ranked</a></li>
+<li>The <a href="https://www.nintendo.com/au/games/mobile/nintendo-music/">Nintendo Music app</a> is rad</li>
+<li>Fresca is <a href="https://www.fooddive.com/news/coca-cola-to-freshen-fresca-brand-with-new-look-and-flavors/521667/">extremely-flavored seltzer water</a></li>
+<li>Don't disable &quot;<a href="https://petapixel.com/2023/08/28/does-this-default-iphone-camera-setting-ruin-your-photos/">Prioritize Faster Shooting</a>&quot;</li>
+<li>Google has a <a href="https://www.giantfreakinrobot.com/ent/independent-ends.html">thumb on the scale</a></li>
+<li>Apple is <a href="https://www.pixelmator.com/blog/2024/11/01/a-new-home-for-pixelmator/">buying Pixelmator</a></li>
+<li><a href="https://www.theverge.com/2024/11/7/24290596/mass-effect-tv-show-amazon-fallout">Mass Effect is coming to Amazon Prime Video</a></li>
+<li>Pour one out for the <a href="https://www.wkyc.com/article/life/people/elwood-edwards-wkyc-employee-voice-aol-youve-got-mail-greeting-dies-74/95-940b6ed4-b90b-4c4c-b0d5-6c57fddb6546">You've Got Mail guy</a></li>
+<li><a href="https://arstechnica.com/gadgets/2024/11/notepad-exe-now-an-actively-maintained-app-has-gotten-its-inevitable-ai-update/">Notepad.exe is AI now</a></li>
+<li>LLMs may be reaching <a href="https://garymarcus.substack.com/p/confirmed-llms-have-indeed-reached">a point of diminishing returns</a></li>
+<li>Newest member of the <a href="https://www.nature.com/articles/d41586-024-03647-0">badass scientist of the month club</a></li>
+<li>How to <a href="https://youtu.be/isB1t5p8f-c?si=Eu5Gai-8HDhm3NyR">undervolt your GPU</a></li>
+<li><a href="https://www.primevideo.com/detail/Like-a-Dragon-Yakuza/0RGFN4B5QZSAHVKKGYVSX8B60V">Like a Dragon: Yakuza</a></li>
+<li><a href="https://www.gamesir.hk/products/gamesir-g8-galileo">Galileo G8 controller</a></li>
+</ul>]]></description>
+    </item>
+
+    <item>
+      <guid isPermaLink="false">vSER6imfCOAVE4OptuOPUbRn</guid>
+      <pubDate>Wed, 30 Oct 2024 19:37:49 +0000</pubDate>
+      <title>v23 - M4 Supermax</title>
+      <itunes:title>v23 - M4 Supermax</itunes:title>
+      <itunes:episode>23</itunes:episode>
+      <itunes:author>Justin Searls</itunes:author>
+      <itunes:duration>02:31:53</itunes:duration>
+      <podcast:person role="host" href="https://justin.searls.co/about/" img="https://justin.searls.co/img/face.jpg">Justin Searls</podcast:person>
+      <enclosure url="https://podcast-cdn.searls.co/breaking-change/v23.mp3" length="145813342" type="audio/mpeg"/>
+      <link>https://justin.searls.co/casts/breaking-change-v23-m4-supermax/</link>
+      <description><![CDATA[<p>It is Wednesday, my dudes! This is normally a weekend listen, but there are
+new Macs to talk about. I wanted to give you the absolute freshest, least
+accurate information I can about all these neat new computers that <strong>I WILL
+NOT BE BUYING BECAUSE TIM COOK IS A COWARD</strong>.</p>
+<p>Write something <em>you</em> want to say in all caps over at <a href="mailto:podcast@searls.co">podcast@searls.co</a>
+and maybe I'll scream it on the show!</p>
+<p>Inside-voice links follow:</p>
+<ul>
+<li>The new <a href="https://www.amazon.com/dp/B0CFPJYX7P?ref=erdcatpage_exp_sa">Kindle Paperwhite</a></li>
+<li>Black <a href="https://www.thekitchn.com/black-plastic-kitchen-utensil-linked-to-banned-chemicals-23684217">plastic is worse</a>, now. Egg yolks are back to being good</li>
+<li>Fancy <a href="https://www.amazon.com/dp/B01LYEYJOR?ref=ppx_yo2ov_dt_b_fed_asin_title">Shun knives at a reasonable price</a></li>
+<li>Don't waste your money on this combination <a href="https://mantasleep.com/products/manta-sleep-mask-sound">sleeping mask / Bluetooth speaker</a></li>
+<li><a href="https://www.macrumors.com/2024/10/21/ios-18-1-hearing-aid-feature/">iOS 18 Hearing Test</a></li>
+<li><a href="https://rmondello.com/2024/09/19/consider-slowing-down-when-switching-password-managers/">Ricky Mondello's Apple Passwords migration strategy</a></li>
+<li>My new <a href="https://justin.searls.co/shots/2024-10-25-12h33m45s/">fuckthis.app</a> platform</li>
+<li><a href="https://ericdoggett.com">Eric Doggett</a> is helping me learn how to take pictures</li>
+<li>Aaron's <a href="https://justin.searls.co/puns/">puns, ranked</a></li>
+<li>New M4 <a href="https://www.apple.com/mac/">Macs</a> <strong>BUT NO 12&quot; MACBOOKS TO SPEAK OF</strong></li>
+<li>Can't wait to see The Rock star in the <a href="https://www.hollywoodreporter.com/movies/movie-news/oregon-trail-movie-apple-1236045454/">Apple Oregon Trail movie</a></li>
+<li>GitHub's new <a href="https://www.theverge.com/2024/10/29/24282544/github-copilot-multi-model-anthropic-google-open-ai-github-spark-announcement">Copilot and Spark announcements</a></li>
+<li><a href="https://gizmodo.com/redditors-are-trying-to-poison-googles-ai-to-keep-tourists-out-of-the-good-restaurants-2000516156">Redditors Are Trying to Poison Google's AI to Keep Tourists Out of the Good Restaurants</a></li>
+<li>One man's high-end electric vehicle is another man's <a href="https://www.theverge.com/2024/10/29/24282760/a-depreciation-appreciation-post">obsolete garbage</a></li>
+<li><a href="https://star-trucker.com">Star Trucker</a> game</li>
+<li><a href="https://www.callofduty.com/blackops6">Call of Duty: Blops 6</a></li>
+</ul>]]></description>
+    </item>
+
+    <item>
+      <guid isPermaLink="false">DS9m3EbQbv0i3HN8eGVlsSa8</guid>
+      <pubDate>Sun, 20 Oct 2024 20:36:16 +0000</pubDate>
+      <title>v22 - Coming to VHS</title>
+      <itunes:title>v22 - Coming to VHS</itunes:title>
+      <itunes:episode>22</itunes:episode>
+      <itunes:author>Justin Searls</itunes:author>
+      <itunes:duration>02:11:49</itunes:duration>
+      <podcast:person role="host" href="https://justin.searls.co/about/" img="https://justin.searls.co/img/face.jpg">Justin Searls</podcast:person>
+      <enclosure url="https://podcast-cdn.searls.co/breaking-change/v22.mp3" length="126550021" type="audio/mpeg"/>
+      <link>https://justin.searls.co/casts/breaking-change-v22-coming-to-vhs/</link>
+      <description><![CDATA[<p>Welcome to this podcast which, by now, you have probably decided you either
+listen to or don't listen to! And if you don't listen to it, one wonders
+why you are reading this.</p>
+<p>Remember to write in at <a href="mailto:podcast@searls.co">podcast@searls.co</a> with
+suggestions for news stories and whatever you'd like me to talk about. Please
+keep it PG-rated or NC-17 rated. I want nothing in between.</p>
+<p>Family-friendly and/or sexually explicit links follow:</p>
+<ul>
+<li>I returned <a href="https://shop.panasonic.com/products/arc5-5-blade-mens-electric-shaver?srsltid=AfmBOorV-wWRGLA-JqutO97_3qmzv_3QyzpODA-8yeDsa_GSx2AUD9y2">this razor</a></li>
+<li><a href="https://justin.searls.co/shots/2024-09-28-19h12m09s/">How I fixed Photo Shuffle</a></li>
+<li>I made an unfortunate comment about birds and hands <a href="https://justin.searls.co/newsletter/">in my newsletter</a></li>
+<li><a href="https://www.koalanap.com">Koala Nap is not currently working for me</a>, but I appreciate their responsiveness in trying to fix it</li>
+<li>Aaron's <a href="https://justin.searls.co/puns/">puns, ranked</a></li>
+<li>🚨 <a href="https://youtu.be/fgm5uZaS3-E">RoboCab Code White</a> 🚨</li>
+<li><a href="https://www.404media.co/automattic-buyout-offer-wordpress-matt-mullenweg/">Matt Mullenwag sounds like a real piece of work at work</a></li>
+<li>Alien: Romulus is coming to VHS. <a href="https://www.theverge.com/2024/10/20/24274915/alien-romulus-vhs-limited-edition-collectible-release-date">Really</a></li>
+<li><a href="https://apple.news/AOOdCmUisQ2Cug1XgMoqknw">Grindr will soon Grind without you</a></li>
+<li><a href="https://www.reddit.com/r/VisionPro/comments/1g2qscd/apples_next_4_vision_devices_according_to_mark/">Apple's next 4 Vision Devices according to Mark Gurman</a></li>
+<li><a href="https://www.apple.com/newsroom/2024/10/apple-introduces-powerful-new-ipad-mini-built-for-apple-intelligence/">iPad Mini 7</a></li>
+<li><a href="https://www.eurogamer.net/diablo-4-vessel-of-hatred-review">Diablo IV - Vessel of Hatred</a></li>
+<li>I hope <a href="https://www.gamesradar.com/games/dragon-age/dragon-age-the-veilguard-hands-on-preview/">Dragon Age: Veilguard redeems Bioware</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Strange_Planet_(TV_series)">Strange Planet</a> was a cool show</li>
+<li><a href="https://www.netflix.com/title/80063867">The Family</a> is creepy</li>
+<li>Struggling to care about <a href="https://en.wikipedia.org/wiki/Slow_Horses">Slow Horses</a></li>
+<li>Got schmutz? Get a <a href="https://www.amazon.com/dp/B0779FT7YG?ref=ppx_yo2ov_dt_b_fed_asin_title">Zodiac MX8 Elite</a></li>
+</ul>]]></description>
+    </item>
+
+    <item>
+      <guid isPermaLink="false">HaJ2ByGDZ1uJZ4wcPKOlR0Ks</guid>
+      <pubDate>Mon, 07 Oct 2024 00:07:12 +0000</pubDate>
+      <title>v21 - Not From Backup</title>
+      <itunes:title>v21 - Not From Backup</itunes:title>
+      <itunes:episode>21</itunes:episode>
+      <itunes:author>Justin Searls</itunes:author>
+      <itunes:duration>03:23:09</itunes:duration>
+      <podcast:person role="host" href="https://justin.searls.co/about/" img="https://justin.searls.co/img/face.jpg">Justin Searls</podcast:person>
+      <enclosure url="https://podcast-cdn.searls.co/breaking-change/v21.1.mp3" length="195030546" type="audio/mpeg"/>
+      <link>https://justin.searls.co/casts/breaking-change-v21-not-from-backup/</link>
+      <description><![CDATA[<p>Get ready for a three-hour-plus Breaking Change spectacular! Why is it special?
+I'm not going to tell you. You'll just have to listen.</p>
+<p>Remember, money doesn't change hands when you consume this Content™, but that doesn't
+make it free! In exchange for downloading this MP3, the license requires you to
+write in to <a href="mailto:podcast@searls.co">podcast@searls.co</a> at least once every
+three episodes. Some of y'all are past due, and I know where to find you.</p>
+<p>Want URLs? I got URLs:</p>
+<ul>
+<li>This <a href="https://simple.wikipedia.org/wiki/Cupressus_sempervirens">useless skinny tree</a> fell over</li>
+<li>Becky's first app is live at <a href="https://www.betterwithbecky.com">betterwithbecky.com</a></li>
+<li>I <a href="https://justin.searls.co/shots/2024-10-05-19h21m17s/">bought a camera</a></li>
+<li>I gave my final conference talk. Video is pending, but <a href="https://justin.searls.co/posts/the-empowered-programmer-citations/">I'll link to it here</a> when it's up</li>
+<li>Aaron's <a href="https://justin.searls.co/puns/">puns, ranked</a></li>
+<li>Apple: 1, Europe: <a href="https://x.com/ThierryBreton/status/1835565206639972734#m">0</a></li>
+<li>Google <a href="https://ia.net/topics/our-android-app-is-frozen-in-carbonite">should figure out</a> security architecture</li>
+<li>A <a href="https://situational-awareness.ai/">nice longread about where AI is</a> and where it (may) be going over the next decade</li>
+<li>I'm <a href="https://www.reddit.com/r/IBM/comments/1fqt826/why_are_any_of_us_still_here_ibm_is_dying_and_we/">bearish</a> on IBM's prospects</li>
+<li><a href="https://talk.tidbits.com/t/current-thinking-about-1password-7-vs-1password-8/26003">1Password 8</a> doesn't feel like an upgrade</li>
+<li>The iPhone 16 Pro is all about <a href="https://www.theverge.com/24247538/apple-iphone-16-pro-review">camera styles and tone map customization</a></li>
+<li>Can't <a href="https://www.macrumors.com/2024/10/06/apple-to-launch-new-m4-macs-nov-1/">wait</a> for that 12&quot; MacBook Pro</li>
+<li>The new <a href="https://appleinsider.com/inside/ios-18/tips/how-to-use-reduce-interruptions-on-ios-18-and-what-it-does">Reduce Interruptions focus mode</a></li>
+<li>Folks are mad about <a href="https://store.steampowered.com/app/2380050/Star_Trucker/">Star Wars Outlaws</a></li>
+<li><a href="https://store.steampowered.com/app/2380050/Star_Trucker/">Star Trucker</a>, a game I mistakenly called &quot;Space Trucker&quot;</li>
+<li><a href="https://en.wikipedia.org/wiki/Furiosa:_A_Mad_Max_Saga">Furiosa</a> is good</li>
+<li><a href="https://www.imdb.com/title/tt31091039/">The Secret Lives of Mormon Wives</a> isn't</li>
+<li><a href="https://en.wikipedia.org/wiki/The_Penguin_(TV_series)">Penguin is remarkable</a> 2 episodes in</li>
+</ul>
+<p>🫡</p>]]></description>
+    </item>
+
+    <item>
+      <guid isPermaLink="false">PYSsx1JmIYxA9xGSqiYDleew</guid>
+      <pubDate>Sun, 15 Sep 2024 15:26:00 +0000</pubDate>
+      <title>v20 - Mandatory Stealth</title>
+      <itunes:title>v20 - Mandatory Stealth</itunes:title>
+      <itunes:episode>20</itunes:episode>
+      <itunes:author>Justin Searls</itunes:author>
+      <itunes:duration>02:56:33</itunes:duration>
+      <podcast:person role="host" href="https://justin.searls.co/about/" img="https://justin.searls.co/img/face.jpg">Justin Searls</podcast:person>
+      <enclosure url="https://podcast-cdn.searls.co/breaking-change/v20.1.mp3" length="169499926" type="audio/mpeg"/>
+      <link>https://justin.searls.co/casts/breaking-change-v20-mandatory-stealth/</link>
+      <description><![CDATA[<p>There have now been 20 major versions since the initial release of Breaking
+Change, but this is one of the less bad ones. It was substantially improved by
+friend of the show, <a href="https://ericdoggett.com">Eric Doggett</a>, who helped out with
+mixing!</p>
+<p>If you have strong feelings about anything you hear, you know where to stuff
+those feelings (other than &quot;deep, deep down&quot;):
+<a href="mailto:podcast@searls.co">podcast@searls.co</a>.</p>
+<p>Spicier-than-usual show notes follow:</p>
+<ul>
+<li><a href="https://www.kineuphorics.com">Kin Euphorics</a> are <em>usually</em> non-alcoholic overpriced cocktails</li>
+<li><a href="https://www.reddit.com/r/squarespace/comments/115z8z1/squarespace_71_is_an_absolute_nightmare/">Squarespace kinda sucks now</a> and a lot of people are worried the new <a href="https://investors.squarespace.com/news-events-financials/investor-news/news-details/2024/Squarespace-to-Go-Private-in-6.9B-All-Cash-Transaction-with-Permira/default.aspx">PE overlords</a> are gonna kill it</li>
+<li>Build with Becky soft-launched, but it's stealth so you're on your own to figure out the sign-up URL.</li>
+<li>My <a href="https://justin.searls.co/newsletter/">newsletter</a> that's reminded some people of my impossibly, unfairly high standards</li>
+<li>Nifty <a href="https://youtu.be/YQ_qsSLk54s?si=i6ZSBaeCeMlpTwnv">Cyberpunk VR mod</a></li>
+<li>Aaron's <a href="https://justin.searls.co/puns/">puns, ranked</a></li>
+<li><a href="https://www.macrumors.com/2024/09/14/top-stories-iphone-16-event/#:~:text=Apple%20on%20Monday%20announced%20the,the%20biggest%20iPhone%20display%20ever.">Apple Event stuff</a></li>
+<li><a href="https://www.theverge.com/2024/9/3/24234909/sony-concord-ps5-shutdown-poor-sales-launch-pc">Rest in Playercount, Concord</a></li>
+<li>Remember to make sure <a href="https://www.nbcnews.com/news/us-news/florida-surgeon-mistakenly-removes-patients-liver-instead-spleen-causi-rcna169614">your surgeon can tell a spleen and a liver apart</a> <em>before</em> they put you under</li>
+<li>All aboard <a href="https://www.floridatoday.com/story/news/2024/05/20/brightline-accidents-what-know-train-safety-florida/73370660007/">Florida's manslaughter express</a> 🚂🚂</li>
+<li>The <a href="https://www.theverge.com/24240801/ps5-pro-details-playstation-event-september-2024">PS5 Pro is the solution to a problem</a>, but nobody's sure which</li>
+<li><a href="https://openai.com/index/introducing-openai-o1-preview/">Open AI o1-preview</a> is significantly less stupid</li>
+<li>Thanks to our sponsor for all your ERP needs, <a href="https://www.netsuite.com/portal/home.shtml">Oracle Netsuite</a></li>
+<li><a href="https://www.ubisoft.com/en-us/game/star-wars/outlaws">Star Wars Outlaws</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Star_Trek:_Strange_New_Worlds">Star Trek: Strange New Worlds</a></li>
+<li>Don't start a <a href="https://en.wikipedia.org/wiki/Civil_War_(film)">Civil War</a></li>
+<li><a href="https://www.rollingstone.com/tv-movies/tv-movie-features/welcome-to-wrexham-season-3-review-1235040006/">Welcome to Wrexham Season 3</a></li>
+<li>For any chumps out there who think <a href="https://osf.io/9pqen/download/">listening is the key to persuasion</a></li>
+<li><a href="https://github.com/tompng">@tompng</a>'s awesome Ruby Kaigi keynote now has a <a href="https://www.youtube.com/watch?v=k6QGq5uGhgU">video you can watch</a></li>
+<li><a href="https://www.walkshop.io">Walkshop</a> is a super cool way to run a retreat</li>
+</ul>
+<p>🌶️</p>]]></description>
+    </item>
+
+    <item>
+      <guid isPermaLink="false">J6iAmSicyALdWXYNNmRbqRxq</guid>
+      <pubDate>Sun, 25 Aug 2024 20:47:49 +0000</pubDate>
+      <title>v19 - Feature Complete</title>
+      <itunes:title>v19 - Feature Complete</itunes:title>
+      <itunes:episode>19</itunes:episode>
+      <itunes:author>Justin Searls</itunes:author>
+      <itunes:duration>02:24:40</itunes:duration>
+      <podcast:person role="host" href="https://justin.searls.co/about/" img="https://justin.searls.co/img/face.jpg">Justin Searls</podcast:person>
+      <enclosure url="https://podcast-cdn.searls.co/breaking-change/v19.mp3" length="138893192" type="audio/mpeg"/>
+      <link>https://justin.searls.co/casts/breaking-change-v19-feature-complete/</link>
+      <description><![CDATA[<p>It is me, I am back! And after working too hard and becoming too dull I'm finally
+done* with that big app I've been working on.</p>
+<p>I'm running behind on e-mails and need your best and worst takes for the next
+episode: <a href="mailto:podcast@searls.co">podcast@searls.co</a>.</p>
+<p>Find out what that asterisk refers to below:</p>
+<ul>
+<li><a href="https://consumercomplaints.fcc.gov/hc/en-us">Filing an FCC complaint</a></li>
+<li><a href="https://supermaven.com">Supermaven</a></li>
+<li><a href="https://book.git-scm.com/downloads/logos">The git logo</a></li>
+<li><a href="https://www.tomsguide.com/how-to-send-satellite-messages-iPhone">iMessage via satellite</a></li>
+<li><a href="/puns/">Aaron's puns, ranked</a></li>
+<li><a href="https://www.macrumors.com/2024/08/23/meta-cancels-high-end-headset/">Meta cancels their 2027 Vision Pro competitor</a></li>
+<li>A <a href="https://www.reddit.com/r/gamingnews/comments/1ezhfre/black_myth_wukong_sells_an_incredible_10_million/">bunch</a> <a href="https://en.wikipedia.org/wiki/Journey_to_the_West">of</a> <a href="https://www.wired.com/story/black-myth-wukong-streaming-controversy/">random</a>, <a href="https://www.ign.com/articles/how-black-myth-wukong-developers-history-of-sexism-is-complicating-its-journey-to-the-west">disturbing</a> <a href="https://en.wikipedia.org/wiki/Black_Myth:_Wukong">Black Myth: Wukong</a> <a href="https://www.theverge.com/2024/8/23/24226834/black-myth-wukong-hands-on-impression-game-science">links</a></li>
+<li><a href="https://www.theatlantic.com/technology/archive/2024/08/ford-electric-cars-suv-small/679577/?utm_source=apple_news">Ford might start making cars again</a> (<a href="https://apple.news/AV7TVHY7CSs-B-lnMbGNj1Q">News+</a>)</li>
+<li><a href="https://www.wired.com/story/the-acolyte-and-the-long-awaited-death-of-review-bombing/">The Acolyte and review-bombing</a></li>
+<li><a href="https://www.max.com/shows/smartless-on-the-road/f8c800e3-7639-4883-a0f1-8eb5adbb5ced">SmartLess: On the Road</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Deathloop">Deathloop</a></li>
+<li><a href="https://www.xbox.com/en-US/games/store/atlas-fallen-reign-of-sand/9MVN3C4CPDT5">Atlas Fallen: Reign of Sand</a></li>
+<li><a href="https://www.ubisoft.com/en-us/game/star-wars/outlaws">Star Wars Outlaws</a></li>
+<li><a href="https://www.youtube.com/watch?v=KWA3qCGRP5g">Adam Mcrea's Alpine/Phlex screencast</a></li>
+</ul>
+<p>*I am, in fact, not at all done.</p>]]></description>
+    </item>
+
+    <item>
+      <guid isPermaLink="false">dTv7vKW0BVSDzOMfUiNn92Sr</guid>
+      <pubDate>Sun, 11 Aug 2024 19:29:51 +0000</pubDate>
+      <title>v18 - Arriving today by 10 PM</title>
+      <itunes:title>v18 - Arriving today by 10 PM</itunes:title>
+      <itunes:episode>18</itunes:episode>
+      <itunes:author>Justin Searls</itunes:author>
+      <itunes:duration>02:35:35</itunes:duration>
+      <podcast:person role="host" href="https://justin.searls.co/about/" img="https://justin.searls.co/img/face.jpg">Justin Searls</podcast:person>
+      <enclosure url="https://podcast-cdn.searls.co/breaking-change/v18.mp3" length="149368085" type="audio/mpeg"/>
+      <link>https://justin.searls.co/casts/breaking-change-v18-arriving-today-by-10pm/</link>
+      <description><![CDATA[<p>Boy, have I got a great show for you today! I guess. You be the judge.</p>
+<p>If you listen to the podcast, please rate it on a scale from Good Charlotte to My Chemical Romance at
+<a href="mailto:podcast@searls.co">podcast@searls.co</a>.</p>
+<p>The following links are included with your subscription:</p>
+<ul>
+<li><a href="https://macrofactorapp.com">Macrofactor app</a></li>
+<li><a href="https://www.theverge.com/2024/8/5/24213718/apple-butterfly-keyboard-settlement-checks-macbook-pro-air#">Butterfly keyboard checks going out</a></li>
+<li><a href="https://justin.searls.co/posts/broadcasting-real-time-database-updates-on-a-budget/">My tutorial on real-time model broadcasts in Rails</a></li>
+<li><a href="https://justin.searls.co/puns/">Aaron's pun</a></li>
+<li><a href="https://www.videogameschronicle.com/news/despite-90-of-its-sales-now-digital-capcom-claims-it-wont-stop-producing-physical-games/">Physical game sales are finally in decline</a></li>
+<li><a href="https://www.theverge.com/2024/7/26/24206529/intel-13th-14th-gen-crashing-instability-cpu-voltage-q-a">Intel's processors are borked</a></li>
+<li><a href="https://www.macrumors.com/2024/08/06/flighty-update-flight-delays/">Flighty's latest update is an example of &quot;Good&quot; &quot;AI&quot;</a></li>
+<li><a href="https://www.macrumors.com/2024/08/08/mac-mini-to-become-smallest-ever-apple-computer/">The M4 Mac Mini Mini</a></li>
+<li><a href="https://www.reddit.com/r/googlephotos/comments/1elo5hz/google_just_banned_my_entire_account_due_to_child/">Google banning accounts for CSAM when there may not be CSAM</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Loki_(TV_series)">Loki is fine</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine">Deadpool &amp; Wolverine is <em>fiiiine</em></a></li>
+</ul>]]></description>
+    </item>
+
+    <item>
+      <guid isPermaLink="false">vsWRqwBmLpvLaP9zgzdCF1wI</guid>
+      <pubDate>Sat, 27 Jul 2024 23:48:06 +0000</pubDate>
+      <title>v17 - Shallow Tissue Massage</title>
+      <itunes:title>v17 - Shallow Tissue Massage</itunes:title>
+      <itunes:episode>17</itunes:episode>
+      <itunes:author>Justin Searls</itunes:author>
+      <itunes:duration>02:18:50</itunes:duration>
+      <podcast:person role="host" href="https://justin.searls.co/about/" img="https://justin.searls.co/img/face.jpg">Justin Searls</podcast:person>
+      <enclosure url="https://podcast-cdn.searls.co/breaking-change/v17.mp3" length="133292121" type="audio/mpeg"/>
+      <link>https://justin.searls.co/casts/breaking-change-v17-shallow-tissue-massage/</link>
+      <description><![CDATA[<p>I hope you like stories about moaning during a couples massage, bugs with
+Apple's Home Key system, and when it's OK to duplicate code in software. Because
+that's most of what I got this time.</p>
+<p>Not enough of you are writing in, and if you don't start soon I am going to CANCEL
+this PODCAST production PERMANENTLY:
+<a href="mailto:podcast@searls.co">podcast@searls.co</a>. (Write in or else.)</p>
+<p>Some proof of work:</p>
+<ul>
+<li><a href="https://justin.searls.co/puns/">Aaron's pun</a></li>
+<li><a href="https://arstechnica.com/information-technology/2024/07/openai-hits-google-where-it-hurts-with-new-searchgpt-prototype/">SearchGPT</a></li>
+<li><a href="https://www.theverge.com/2024/7/19/24201717/windows-bsod-crowdstrike-outage-issue">The Crowdstrike thing</a></li>
+<li><a href="https://arstechnica.com/information-technology/2024/07/97-of-crowdstrike-systems-are-back-online-microsoft-suggests-windows-changes/">Windows Kernel access to third parties</a></li>
+<li><a href="https://www.youtube.com/watch?v=_InH4JWS_Os">Pete Buttigieg reads angry Delta tweets</a></li>
+<li><a href="http://legitimate.us">Legitimate LLC</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_Boys_(TV_series)">The Boys</a> (I failed to
+explain what this show is or the basic premise, so here's a Wikipedia link.
+Whoops!)</li>
+<li><a href="https://www.thefarside.com">Gary Larsen's The Far Side comic</a></li>
+</ul>]]></description>
+    </item>
+
+    <item>
+      <guid isPermaLink="false">wRpV32RYAESywtfCgS7Ku2dP</guid>
+      <pubDate>Sun, 14 Jul 2024 14:24:09 +0000</pubDate>
+      <title>v16 - No Politics Allowed</title>
+      <itunes:title>v16 - No Politics Allowed</itunes:title>
+      <itunes:episode>16</itunes:episode>
+      <itunes:author>Justin Searls</itunes:author>
+      <itunes:duration>02:52:59</itunes:duration>
+      <podcast:person role="host" href="https://justin.searls.co/about/" img="https://justin.searls.co/img/face.jpg">Justin Searls</podcast:person>
+      <enclosure url="https://podcast-cdn.searls.co/breaking-change/v16.3.mp3" length="166083109" type="audio/mpeg"/>
+      <link>https://justin.searls.co/casts/breaking-change-v16-no-politics-allowed/</link>
+      <description><![CDATA[<p><strong>Big day: now with transition music! 🎶</strong></p>
+<p>There's one topic that's been dominating headlines for the last two weeks, but
+if you want to hear about it you'll have to look elsewhere! That's because
+Breaking Change is a safe space. So listen up and let's find other things to
+get mad about.</p>
+<p>Do you have opinions about politics? Do you want to share them with an Internet
+friend? Now's your chance:
+<a href="mailto:podcast@searls.co">podcast@searls.co</a>. (Other topics also welcome.)</p>
+<p>I heard you like links:</p>
+<ul>
+<li>A &quot;recipe&quot; blog post on <a href="https://justin.searls.co/posts/recipe-swapping-out-a-model-div-with-turbo-and-stimulus/">how to use Turbo Streams to swap out content</a></li>
+<li>This month's newsletter about <a href="https://justin.searls.co/mails/2024-06/">work pressure</a></li>
+<li>My <a href="https://justin.searls.co/links/2024-07-13-yours-truly-interviewed-on-the-vision-pros-podcast/">Vision Pros interview</a></li>
+<li>Today's pun, <a href="https://justin.searls.co/puns/">ranked</a></li>
+<li><a href="https://www.the-sun.com/tech/11893606/apple-vision-pro-tim-cook-interview/">Tim Cook uses Vision Pro every day</a></li>
+<li><a href="https://www.telegraph.co.uk/travel/destinations/asia/japan/japan-trying-to-stop-you-visiting/">All the ways Japan is trying to stop you from visiting</a> (<a href="https://apple.news/ADeRl4Lz1TKKJqfu5l48u0g">News+</a>)</li>
+<li><a href="https://www.theatlantic.com/ideas/archive/2024/07/white-collar-meetings-more-frequent/678941/?utm_source=apple_news">White-collar Work is Just Meetings Now</a> (<a href="https://apple.news/A8OwOKB8VTgOOsRHmbT_7IQ">News+</a>)</li>
+<li><a href="https://www.imdb.com/title/tt5171438/">Star Trek Discovery</a></li>
+<li><a href="https://tv.apple.com/us/show/steve-martin-a-documentary-in-2-pieces/umc.cmc.7kkgskd7j0lomjoqdo97l80ql">Steve! (Martin) documentary</a></li>
+<li><a href="https://www.netflix.com/title/81750400">Remembering Gene Wilder</a></li>
+<li><a href="https://rogueamoeba.com/airfoil/satellite/windows/">Airfoil Satellite for Windows Airplay</a></li>
+<li><a href="https://www.ea.com/games/starwars/jedi/jedi-survivor">Star Wars: Jedi Survivor</a></li>
+<li><a href="https://tv.apple.com/us/show/sunny/umc.cmc.7c5t9dde8dxoaxwyl5rkuw38p">Sunny (Apple TV)</a></li>
+<li><a href="https://www.hustwit.com/objectified">Objectified film</a></li>
+</ul>]]></description>
+    </item>
+
+    <item>
+      <guid isPermaLink="false">lLw5epFEYsFqU2BPz93Q6qBe</guid>
+      <pubDate>Sun, 30 Jun 2024 21:57:23 +0000</pubDate>
+      <title>v15 - An E Ink iPod Touch</title>
+      <itunes:title>v15 - An E Ink iPod Touch</itunes:title>
+      <itunes:episode>15</itunes:episode>
+      <itunes:author>Justin Searls</itunes:author>
+      <itunes:duration>02:45:47</itunes:duration>
+      <podcast:person role="host" href="https://justin.searls.co/about/" img="https://justin.searls.co/img/face.jpg">Justin Searls</podcast:person>
+      <enclosure url="https://podcast-cdn.searls.co/breaking-change/v15.mp3" length="159161705" type="audio/mpeg"/>
+      <link>https://justin.searls.co/casts/breaking-change-v15-an-eink-ipod-touch/</link>
+      <description><![CDATA[<p>I bought a new gadget! And it runs Android! And I don't hate it!</p>
+<p>Tell me about things you hate and don't hate and I might just read your feelings
+on air, for others to have opinions about! The e-mail, as always, is
+<a href="mailto:podcast@searls.co">podcast@searls.co</a>.</p>
+<p>Sources below:</p>
+<ul>
+<li><a href="https://www.ui.com/introduction">Ubiquiti UniFi</a></li>
+<li><a href="https://justin.searls.co/posts/how-to-loopback-computer-audio-with-ssl2-and-logic-pro/">Loopback with SSL2+</a></li>
+<li><a href="https://justin.searls.co/posts/hey-check-out-this-infuriating-safari-bug/">This annoying Safari bug</a></li>
+<li><a href="https://www.youtube.com/watch?v=3eR5SWmv6OE">My first video clip from Breaking Change</a></li>
+<li>A podcast I will appear on shortly: <a href="https://podcasts.apple.com/us/podcast/vision-pros/id1691900104">Vision Pros</a></li>
+<li><a href="https://justin.searls.co/puns/">Aaron's punboard</a></li>
+<li><a href="https://daringfireball.net/linked/2024/06/21/apple-intelligence-dma-financial-times">The EU won't get these new Apple features</a>
+<ul>
+<li><a href="https://daringfireball.net/2024/06/eu_reaping_what_it_sows">Gruber's take on this</a> matches my own</li>
+</ul>
+</li>
+<li>The <a href="https://www.theverge.com/24184777/boox-palma-e-ink-smartphone-reader">BOOX Palma</a></li>
+<li><a href="https://www.youtube.com/watch?v=QzCkpTE0bM0">Digital Foundry tells us not to play games on our Windows + Copilot PCs</a></li>
+<li><a href="https://tv.apple.com/us/show/dark-matter/umc.cmc.4luj45vtqpmjsvb6sc2675oeg">Dark Matter</a></li>
+<li><a href="https://www.netflix.com/title/81767635">Godzilla Minus One</a></li>
+<li><a href="https://samus.link">samus.link</a></li>
+</ul>]]></description>
+    </item>
+
+    <item>
+      <guid isPermaLink="false">gNXBIPKNW9ygMlXvalXhAFMs</guid>
+      <pubDate>Thu, 20 Jun 2024 23:28:52 +0000</pubDate>
+      <title>v14 - Actual Intelligence</title>
+      <itunes:title>v14 - Actual Intelligence</itunes:title>
+      <itunes:episode>14</itunes:episode>
+      <itunes:author>Justin Searls</itunes:author>
+      <itunes:duration>02:36:29</itunes:duration>
+      <podcast:person role="host" href="https://justin.searls.co/about/" img="https://justin.searls.co/img/face.jpg">Justin Searls</podcast:person>
+      <enclosure url="https://podcast-cdn.searls.co/breaking-change/v14.mp3" length="150238694" type="audio/mpeg"/>
+      <link>https://justin.searls.co/casts/breaking-change-v14-actual-intelligence/</link>
+      <description><![CDATA[<p><a href="https://developer.apple.com/wwdc24/">WWDC</a> came and went and now we're all just
+left to ponder what life will be like under the thumb of our new AI overlords
+(and <a href="https://www.descript.com/underlord">underlords</a>). But at least for now,
+humans are still allowed to produce podcasts on their own, which means we can
+safely opine about the fresh hell we're all hard at work creating.</p>
+<p>I finally got a chance to get to some mailbag questions in this episode! If you
+want to be a part of the ✨magic🪄, shoot me an e-mail to
+<a href="mailto:podcast@searls.co">podcast@searls.co</a>. I won't read your last name on
+air, unless I accidentally do. Promise!</p>
+<p>Here are some links to stuff from this episode:</p>
+<ul>
+<li><a href="https://disneyworld.disney.go.com/attractions/magic-kingdom/tianas-bayou-adventure/">Tiana's Bayou Adventure</a></li>
+<li><a href="https://www.snopes.com/fact-check/flash-mountain/">Flash Mountain</a></li>
+<li><a href="https://indianajones.fandom.com/wiki/Jock_Lindsey">Jock Lindsey</a> and his <a href="https://disneyworld.disney.go.com/dining/disney-springs/jock-lindseys-hangar-bar/">hangar bar</a></li>
+<li><a href="https://www.koalanap.com">Koala Nap</a></li>
+<li><a href="https://sixcolors.com/post/2024/06/how-sandwich-streamed-the-talk-show-live-in-3d-on-vision-pro/">Sandwich's Theater app and how they live-streamed the Talk
+Show</a></li>
+<li><a href="https://justin.searls.co/posts/3-simple-rules-for-using-my-large-language-model/">Three Simple Rules to using my large language model</a></li>
+<li><a href="https://justin.searls.co/posts/dear-ai-companies-please-scrape-this-website/">Dear AI companies, please scrape this website</a></li>
+<li><a href="https://justin.searls.com/posse">My growing POSSE</a> thanks to <a href="https://github.com/searls/feed2thread">feed2thread</a></li>
+<li><a href="https://justin.searls.co/puns/">Aaron's v14 pun</a></li>
+<li><a href="https://justin.searls.co/links/2024-06-15-yours-truly-recapping-wwdc-with-the-changelog/">My WWDC appearance on the Changelog</a></li>
+<li><a href="https://stratechery.com/2024/wwdc-apple-intelligence-apple-aggregates-ai/">Ben Thompson being mostly right, as usual</a></li>
+<li><a href="https://www.macrumors.com/2024/06/18/apple-suspends-work-on-vision-pro-2/">Apple suspends work on the Vision Pro 2</a></li>
+<li><a href="https://www.bbc.com/news/articles/cjll01220yeo">Mouse Jigglers!!!!</a></li>
+<li>More <a href="https://www.propublica.org/article/microsoft-solarwinds-golden-saml-data-breach-russian-hackers">bad security news for
+Microsoft</a>
+because <a href="https://www.theverge.com/24148033/satya-nadella-microsoft-security-memo">memos
+alone</a>
+aren't a <a href="https://www.wired.com/2002/01/bill-gates-trustworthy-computing/">real
+solution</a></li>
+<li>The <a href="https://www.xbox.com/en-US/events/xbox-games-showcase">Xbox Games Showcase</a> was good</li>
+<li>The <a href="https://www.youtube.com/watch?v=kX3BkD5PVUM">Nintendo Profit machine seems set to roll on</a></li>
+<li><a href="https://www.imdb.com/title/tt19308034/">Jim Henson: Idea Man</a></li>
+<li><a href="https://www.imdb.com/title/tt26739107/">Hideo Kojima: Connecting Worlds</a></li>
+<li><a href="https://www.netflix.com/title/81602884">Ashley Madison documentary</a></li>
+<li><a href="https://www.netflix.com/title/81638162">Dancing for the Devil: The 7M TikTok cult</a></li>
+<li><a href="https://diablo4.blizzard.com/en-us/">Diablo IV</a></li>
+</ul>]]></description>
+    </item>
+
+    <item>
+      <guid isPermaLink="false">2B8c61CRgtgYz1RHE7TWIVtB</guid>
+      <pubDate>Sat, 08 Jun 2024 22:29:55 +0000</pubDate>
+      <title>v13 - WWDC Spoilers</title>
+      <itunes:title>v13 - WWDC Spoilers</itunes:title>
+      <itunes:episode>13</itunes:episode>
+      <itunes:author>Justin Searls</itunes:author>
+      <itunes:duration>02:50:43</itunes:duration>
+      <podcast:person role="host" href="https://justin.searls.co/about/" img="https://justin.searls.co/img/face.jpg">Justin Searls</podcast:person>
+      <enclosure url="https://podcast-cdn.searls.co/breaking-change/v13.1.mp3" length="163905124" type="audio/mpeg"/>
+      <link>https://justin.searls.co/casts/breaking-change-v13-wwdc-spoilers/</link>
+      <description><![CDATA[<p><a href="https://developer.apple.com/wwdc24/">WWDC</a> is right around the corner,
+and I wanted to do a predictions podcast before Monday's keynote, but then
+Mark Gurman went and just <a href="https://www.bloomberg.com/news/articles/2024-06-07/apple-wwdc-2024-what-to-expect-ai-ipados-18-macos-15-siri-updates-more">read back literally everything</a> that's going to
+happen.</p>
+<p>So I guess let's talk about that or something.</p>
+<p>As always, I love <em>love</em> <strong><em>love</em></strong> to receive your e-mail even though it's
+hard to get through very many of them on the program. Please know that your
+comments and questions really bring me a lot of joy and that you should
+e-mail whatever pops into your head to <a href="mailto:podcast@searls.co">podcast@searls.co</a>. Quick. Now. Don't think, hit send.</p>
+<p>Okay, and now for some 👐Show Notes👐:</p>
+<ul>
+<li>I'm <a href="https://justin.searls.co/links/2024-06-01-yes-rails-world/">speaking at Rails World</a></li>
+<li>I <a href="https://justin.searls.co/tubes/2024-05-31-07h01m12s/">didn't pick this thumbnail</a></li>
+<li>WWDC rumors:
+<ul>
+<li>The new <a href="https://www.bloomberg.com/news/articles/2024-06-06/apple-to-debut-passwords-app-in-challenge-to-1password-lastpass?srnd=undefined">Apple Passwords app</a></li>
+<li><a href="https://www.macrumors.com/2024/06/07/apple-intelligence-service-wwdc/">&quot;Apple Intelligence&quot;</a></li>
+<li>Mark Gurman's <a href="https://www.bloomberg.com/news/articles/2024-06-07/apple-wwdc-2024-what-to-expect-ai-ipados-18-macos-15-siri-updates-more">motherlode</a></li>
+</ul>
+</li>
+<li>Valve <a href="https://kotaku.com/valve-counter-strike-cs2-csgo-cases-keys-2023-1-billion-1851190615">made a billion dollars</a> selling loot boxes</li>
+<li><a href="https://en.wikipedia.org/wiki/Yakuza:_Like_a_Dragon">Like a Dragon: Yakuza</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Dark_Matter_(2024_TV_series)">Dark Matter</a> (show)</li>
+<li><a href="https://youtu.be/T0CpOYZZZW4">Jenny Nicholson's Starcruiser video</a></li>
+</ul>
+<p>Just think, next time we speak, it'll be Beta Season.</p>]]></description>
+    </item>
+
+    <item>
+      <guid isPermaLink="false">32B6o49SYGV9QptSV1J5P40A</guid>
+      <pubDate>Wed, 29 May 2024 06:51:15 +0000</pubDate>
+      <title>v12 - LIVE from Japan</title>
+      <itunes:title>v12 - LIVE from Japan</itunes:title>
+      <itunes:episode>12</itunes:episode>
+      <itunes:author>Justin Searls</itunes:author>
+      <itunes:duration>02:51:21</itunes:duration>
+      <podcast:person role="host" href="https://justin.searls.co/about/" img="https://justin.searls.co/img/face.jpg">Justin Searls</podcast:person>
+      <enclosure url="https://podcast-cdn.searls.co/breaking-change/v12.2.mp3" length="164511583" type="audio/mpeg"/>
+      <link>https://justin.searls.co/casts/breaking-change-v12-live-from-japan/</link>
+      <description><![CDATA[<p><strong>[Update: if you're reading this, then you're listening to an updated
+version of this episode with a more aggressive denoise filter, to try to combat
+the karaoke jingles playing incessantly in the background 🎤.]</strong></p>
+<p>Welcome to the rhetorical Bemusement Park that is the Breaking Change podcast!
+This episode was recorded in Japan, the recording of which was an ordeal that
+you will hear all about if you choose to press play and listen to this version
+of the podcast.</p>
+<p>I have failed you all, however, because I had to duck out of my &quot;recording&quot;
+&quot;booth&quot; ahead of schedule and I didn't get to any items from the mailbag. That
+means now's your chance to skip the line ahead of all those other mailbaggers by
+rapid-firing off an e-mail to <a href="mailto:podcast@searls.co">podcast@searls.co</a> for
+inclusion in a theoretical, unannounced, unsure-if-it'll-even-happen version 13.</p>
+<p>Heard people liked URLs so I hallucinated some for you:</p>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Golden_Week_(Japan)">Golden Week</a></li>
+<li>Justin's &quot;Backside of water&quot; 2024 tour:
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Matsue">Matsue</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Tottori,_Tottori">Tottori</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Kanazawa">Kanazawa</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Toyama_(city)">Toyama</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Niigata_(city)">Niigata</a></li>
+<li>…TBD</li>
+</ul>
+</li>
+<li>Ruby Kaigi
+<ul>
+<li><a href="https://rubykaigi.org/2024/presentations/tompng.html">Pen-san's keynote</a></li>
+<li><a href="https://rubykaigi.org/2024/presentations/koic.html#day2">Koic's LSP talk</a></li>
+</ul>
+</li>
+<li><a href="https://twitter.com/pierre485_/status/1787885439350681943">Nintendo's incredible Switch profits</a></li>
+<li><a href="https://blog.heroku.com/heroku-http2-public-beta">Heroku <em>finally</em> supports HTTP2</a></li>
+<li><a href="https://www.bloomberg.com/news/articles/2024-05-08/apple-s-next-ceo-list-of-aapl-insiders-who-could-succeed-tim-cook">John Ternus may be the next Apple CEO</a></li>
+<li><a href="https://www.theverge.com/2024/5/20/24160463/microsoft-windows-laptops-copilot-arm-chips-m1">Copilot + PC = ?</a></li>
+<li>Correction: <a href="https://developer.apple.com/wwdc24/">Dub Dub</a> is June 10th, not June 7th</li>
+</ul>
+<p>さようなら</p>]]></description>
+    </item>
+
+    <item>
+      <guid isPermaLink="false">SMn9rOqt8sgJGvFXv7gUKplN</guid>
+      <pubDate>Fri, 26 Apr 2024 22:56:04 +0000</pubDate>
+      <title>v11 - I&#39;m feeling unlucky</title>
+      <itunes:title>v11 - I&#39;m feeling unlucky</itunes:title>
+      <itunes:episode>11</itunes:episode>
+      <itunes:author>Justin Searls</itunes:author>
+      <itunes:duration>02:42:07</itunes:duration>
+      <podcast:person role="host" href="https://justin.searls.co/about/" img="https://justin.searls.co/img/face.jpg">Justin Searls</podcast:person>
+      <enclosure url="https://podcast-cdn.searls.co/breaking-change/v11.mp3" length="155637055" type="audio/mpeg"/>
+      <link>https://justin.searls.co/casts/breaking-change-v11-im-feeling-unlucky/</link>
+      <description><![CDATA[<p>Today we have a veritable smorgasboard of potpurri as we indulge in the
+figurative potluck dinner that is, &quot;shit Justin wants to talk about.&quot; This may
+be the last major version for a while, so savor this.</p>
+<p>Thank you to listeners who took version 10's mandatory e-mail feedback demand
+seriously, as the mailbag once again is full of good questions. But you must
+<strong>do your part</strong> and e-mail <a href="mailto:podcast@searls.co">podcast@searls.co</a> to
+keep it that way. Each e-mail you send entitles you to a license to listen to
+three more episodes, so—in a sense—you can't afford not to write in.</p>
+<p>Have some links:</p>
+<ul>
+<li>The <a href="https://www.tombihn.com/products/synapse-25">Synapse 25 bag</a> I'm downgrading into</li>
+<li><a href="https://sandwich.co">Sandwich video</a> makes cool commercials</li>
+<li><a href="https://www.youtube.com/playlist?list=PLIuJbrOVyGjkRj7UM_whr-CPoqcXTOsZa">Searls After Dark</a> was a 10 part YouTube series I did</li>
+<li><a href="https://www.imdb.com/title/tt1408101/">Star Trek Into Darkness</a></li>
+<li><a href="https://www.reddit.com/r/VisionPro/comments/1b7gudf/open_face_system_like_the_quest_pro_way_better/">&quot;Open face&quot; Vision setups</a></li>
+<li><a href="https://apnews.com/article/tiktok-divestment-ban-what-you-need-to-know-5e1ff786e89da10a1b799241ae025406">TikTok ban passes</a></li>
+<li><a href="https://mstdn.social/@dschaub/111813281624281698">Base RAM hasn't budged since Tim Cook took over</a></li>
+<li><a href="https://twitter.com/cooperx86/status/1783464907540701548">Peter Cooper be trollin'</a></li>
+<li><a href="https://justin.searls.co/posts/metas-new-ai-chat-sucks-at-coding/">Llama sucks at coding</a></li>
+<li><a href="https://justin.searls.co/spots/">My new Spots media type and mapping feature</a></li>
+<li><a href="https://www.wheresyoured.at/the-men-who-killed-google/">The man who killed
+Google</a></li>
+</ul>
+<p>⛷️</p>]]></description>
+    </item>
+
+    <item>
+      <guid isPermaLink="false">KuTHfVt6AZutnIYDVZTk8qXI</guid>
+      <pubDate>Thu, 18 Apr 2024 18:27:25 +0000</pubDate>
+      <title>v10 - Inhumane A.I.</title>
+      <itunes:title>v10 - Inhumane A.I.</itunes:title>
+      <itunes:episode>10</itunes:episode>
+      <itunes:author>Justin Searls</itunes:author>
+      <itunes:duration>02:55:55</itunes:duration>
+      <podcast:person role="host" href="https://justin.searls.co/about/" img="https://justin.searls.co/img/face.jpg">Justin Searls</podcast:person>
+      <enclosure url="https://podcast-cdn.searls.co/breaking-change/v10.mp3" length="168889288" type="audio/mpeg"/>
+      <link>https://justin.searls.co/casts/breaking-change-v10-inhumane-ai/</link>
+      <description><![CDATA[<p>It's been over two weeks! Let's catch up. We can talk about anything you want,
+so long as it's App Store policies regarding &quot;retro&quot; game emulators or where to
+find the best Japanese love hotels.</p>
+<p>Also, I hate to spoil an announcement, but due to a lack of mailbag engagement,
+e-mailing <a href="mailto:podcast@searls.co">podcast@searls.co</a> after you listen to each
+episode of the program is now <strong>mandatory for all listeners</strong>. Figure it out.</p>
+<p>Citations follow:</p>
+<ul>
+<li><a href="https://kotaku.com/old-games-2023-playtime-data-fortnite-roblox-minecraft-1851382474">60 Percent Of Playtime In 2023 Went To 6-Year-Old Or Older Games</a></li>
+<li><a href="https://kotaku.com/live-service-games-survey-devs-worried-unsure-future-1851414325">Devs don't want to make live service games</a></li>
+<li><a href="https://www.amazon.com/Courage-Be-Disliked-Phenomenon-Happiness/dp/1501197274">The Courage to be Disliked</a></li>
+<li>The <a href="https://www.icloud.com/numbers/062q20-_1RbiD-VONwL1dHykA#breaking-change-puns">Top 10 Breaking Change puns</a></li>
+<li><a href="https://www.washingtonpost.com/travel/2024/04/11/disney-disability-access-service-das/">Disney changes its accessibility program</a></li>
+<li><a href="https://9to5mac.com/2024/04/02/apple-vision-pro-spatial-persona-launch-beta/">Spatial personas are quite cool</a></li>
+<li><a href="https://daringfireball.net/linked/2024/04/16/not-all-web-apis-are-good-apis">John Gruber is wrong about vibration APIs</a></li>
+<li><a href="https://www.theverge.com/2024/4/17/24132984/delta-free-emulator-nintendo-gba-n64-iphone-app-store-us">Emulators! In the App Store!</a></li>
+<li>The <a href="https://www.theverge.com/24126502/humane-ai-pin-review">Humane AI Pin is a bad product</a></li>
+<li>Sonos Move 2 is <a href="https://www.theverge.com/23877274/sonos-move-2-review">an expensive speaker</a></li>
+<li>Constellation is a <a href="https://tv.apple.com/us/show/constellation/umc.cmc.3lvo8a7ezxpysdy3gou3fsns0">weird show</a></li>
+<li>Fallout hits <a href="https://www.imdb.com/title/tt12637874/">all the right mid-century notes</a></li>
+<li>This Love Hotel room <a href="https://www.youtube.com/watch?v=uD2cGWdPyG4">has a water slide</a></li>
+<li>A video about how <a href="https://www.youtube.com/watch?v=X5VYJlggBMo">sports betting seems bad</a></li>
+<li>DHH announcing his <a href="https://world.hey.com/dhh/we-have-left-the-cloud-251760fb">cloud exit</a></li>
+</ul>]]></description>
+    </item>
+
+    <item>
+      <guid isPermaLink="false">q6NaXks0VHt2phzhmQQzsAkV</guid>
+      <pubDate>Tue, 02 Apr 2024 16:02:13 +0000</pubDate>
+      <title>v9 - Learn to Unicode</title>
+      <itunes:title>v9 - Learn to Unicode</itunes:title>
+      <itunes:episode>9</itunes:episode>
+      <itunes:author>Justin Searls</itunes:author>
+      <itunes:duration>02:09:06</itunes:duration>
+      <podcast:person role="host" href="https://justin.searls.co/about/" img="https://justin.searls.co/img/face.jpg">Justin Searls</podcast:person>
+      <enclosure url="https://podcast-cdn.searls.co/breaking-change/v9.mp3" length="123941119" type="audio/mpeg"/>
+      <link>https://justin.searls.co/casts/breaking-change-v9-learn-to-unicode/</link>
+      <description><![CDATA[<p>If you're itching for a discussion that explains why I'm afraid to move into my
+new bathroom, what I really think about Andrew Huberman, and why it might make
+more sense to learn French than Java… prepare to be scratched, I guess?</p>
+<p>I am highly confident that at least one person will get angry and unfollow this
+show as a result of words that came out of my mouth. If you've got thoughts
+and/or feelings, let me have'm at <a href="mailto:podcast@searls.co">podcast@searls.co</a>!</p>
+<p>Some links to things:</p>
+<ul>
+<li><a href="https://legitimate.us">legitimate.us</a></li>
+<li><a href="https://justin.searls.co/takes/2024-04-01-08h59m24s/">Added likes for my podcast</a></li>
+<li><a href="https://news.ycombinator.com/item?id=26309919">Browsers ignore <code>autocomplete=off</code></a></li>
+<li>My new <a href="https://github.com/searls/dry_eraser">dry_eraser gem</a></li>
+<li><a href="https://justin.searls.co/mails/2024-03/">My newsletter about chronic back issues</a></li>
+<li><a href="https://web.archive.org/web/20190123011724/https://www.syfy.com/syfywire/little-known-sci-fi-fact-why-trons-fx-got-snubbed-oscar">Tron got snubbed because they &quot;cheated&quot; by using computers</a> (a <a href="https://youtube.com/watch?v=jynrQE53iNY&amp;si=nFhO2f6cyEUDmYki">cool video</a> about its production)</li>
+<li>The <a href="https://nymag.com/intelligencer/article/andrew-huberman-podcast-stanford-joe-rogan.html">Huberman &quot;hit-piece&quot;</a> (<a href="https://apple.news/AgKcxFAK2S0-z7ZSfRvGjGg">News+</a>)</li>
+<li><a href="https://slate.com/technology/2024/03/andrew-huberman-huberman-lab-health-advice-podcast-debunk.html">Huberman as pseudo-science</a></li>
+<li><a href="https://www.theatlantic.com/technology/archive/2024/03/computing-college-cs-majors/677792/?utm_source=apple_news">Universities have a Computer-Science Problem</a> (<a href="https://apple.news/AxXmNyuqST72u35KUSLuPbg">News+</a>)</li>
+<li><a href="https://www.theatlantic.com/technology/archive/2024/03/generative-ai-translation-education/677883/?utm_source=apple_news">The End of Foreign-Language Education</a> (<a href="https://apple.news/ADpvAElRHQ9y8v7Ap1Nk7Vg">News+</a>)</li>
+<li><a href="https://www.stardewvalley.net/stardew-valley-1-6-update-full-changelog/">Stardew Valley 1.6</a></li>
+<li><a href="https://www.hbo.com/true-detective/season-4">True Detective Season 4</a></li>
+</ul>]]></description>
+    </item>
+
+    <item>
+      <guid isPermaLink="false">OqqjIAlFq6fNjP5VbqOFPlly</guid>
+      <pubDate>Sat, 23 Mar 2024 19:26:32 +0000</pubDate>
+      <title>v8 - Anti-trustworthy</title>
+      <itunes:title>v8 - Anti-trustworthy</itunes:title>
+      <itunes:episode>8</itunes:episode>
+      <itunes:author>Justin Searls</itunes:author>
+      <itunes:duration>02:47:41</itunes:duration>
+      <podcast:person role="host" href="https://justin.searls.co/about/" img="https://justin.searls.co/img/face.jpg">Justin Searls</podcast:person>
+      <enclosure url="https://podcast-cdn.searls.co/breaking-change/v8.mp3" length="160994874" type="audio/mpeg"/>
+      <link>https://justin.searls.co/casts/breaking-change-v8-antitrustworthy/</link>
+      <description><![CDATA[<p>This podcast is dedicated to the brave men and women at the Department of
+Justice for taking bold and decisive action against a clear and present danger
+to the continued existence of the United States of America: Apple's use of green
+bubbles and how they make some Android users feel bad.</p>
+<p>Since the DOJ's lawsuit is all about vibes, send me your vibes—good or bad—and
+I'll be there for you. Who knows, if you choose to direct your energy to
+<a href="mailto:podcast@searls.co">podcast@searls.co</a>, maybe I'll get lucky and
+finally feel something in this cold, dead heart of mine.</p>
+<p>Links and such follow:</p>
+<ul>
+<li><a href="https://rubyonrails.org/world/2024">Rails World 2024</a></li>
+<li><a href="https://disneyworld.disney.go.com/attractions/hollywood-studios/toy-story-mania/">Toy Story Mania</a></li>
+<li><a href="https://www.brainyquote.com/quotes/bertrand_russell_121392">Bertrand Russel dishin' out takes</a></li>
+<li>A look at <a href="https://www.youtube.com/watch?v=qC5KtatMcUw">Unreal Engine 5's new features like Nanite and Lumen</a></li>
+<li>Ubisoft's creepy <a href="https://www.theverge.com/2024/3/19/24105748/nvidia-neo-npc-prototypes-gdc-2024">AI chatbot NPCs</a></li>
+<li>The <a href="https://storage.courtlistener.com/recap/gov.uscourts.njd.544402/gov.uscourts.njd.544402.1.0_3.pdf">DOJ's 88-page complaint</a> against Apple</li>
+<li>Jason Snell's <a href="https://sixcolors.com/post/2024/03/u-s-versus-apple-a-first-reaction/">first take</a> on it</li>
+<li><a href="https://www.imdb.com/title/tt8369840/">Another Life</a>, finally answering the
+question, &quot;what if Battlestar Galactica was a CW show but only the Katee
+Sackhoff parts&quot;?</li>
+<li>The <a href="https://www.imdb.com/title/tt2934286/">Halo-flavored Halo show</a> and the mediocre <a href="https://www.xbox.com/en-US/games/halo-infinite">Halo Infinite game</a></li>
+<li><a href="https://mintrocketgames.com/en/DaveTheDiver">Dave the Diver</a>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Odell_Lake_(video_game)">Odell Lake</a> for the Apple II</li>
+<li><a href="https://www.cookservedelicious.com/">Cook Serve Delicious</a></li>
+</ul>
+</li>
+</ul>]]></description>
+    </item>
+
+    <item>
+      <guid isPermaLink="false">0e2wkWMVUzpIje0JzlNM8A5x</guid>
+      <pubDate>Sun, 10 Mar 2024 19:53:45 +0000</pubDate>
+      <title>v7 - Outside your app&#39;s business hours</title>
+      <itunes:title>v7 - Outside your app&#39;s business hours</itunes:title>
+      <itunes:episode>7</itunes:episode>
+      <itunes:author>Justin Searls</itunes:author>
+      <itunes:duration>03:04:43</itunes:duration>
+      <podcast:person role="host" href="https://justin.searls.co/about/" img="https://justin.searls.co/img/face.jpg">Justin Searls</podcast:person>
+      <enclosure url="https://podcast-cdn.searls.co/breaking-change/v7.mp3" length="177333317" type="audio/mpeg"/>
+      <link>https://justin.searls.co/casts/breaking-change-v7-outside-your-apps-business-hours/</link>
+      <description><![CDATA[<p>This was a long episode, so here are some short notes.</p>
+<p>As always, your e-mails delight and inspire me. Send one to
+<a href="mailto:podcast@searls.co">podcast@searls.co</a> with anything you want in it. I
+don't care if it's just emoji and gifs.</p>
+<p>Citations follow:</p>
+<ul>
+<li>iOS progressive web apps are <a href="https://appleinsider.com/articles/24/03/01/apple-reverses-course-on-death-of-progressive-web-apps-in-eu">back to how they were in the EU</a></li>
+<li>The <a href="https://youtu.be/dQjwj236c8I?si=QEV5Qr-sN9u5KdpG">Television app unveil</a></li>
+<li>&quot;We always overestimate the change that will occur in the next two years and underestimate the change that will occur in the next ten.&quot; - <a href="https://www.inc.com/damon-brown/this-perfect-bill-gates-quote-will-frame-your-next-decade-of-success.html#:~:text=We%20always%20overestimate%20the%20change,yourself%20be%20lulled%20into%20inaction.">Bill Gates</a></li>
+<li>Webpacker is <a href="https://edgeguides.rubyonrails.org/webpacker.html">retired</a></li>
+<li><a href="https://kamesame.com">KameSame</a> is my Japanese language app</li>
+<li><a href="https://world.hey.com/dhh/vscode-wsl-makes-windows-awesome-for-web-development-9bc4d528">DHH and Windows</a></li>
+<li><a href="https://smart-ex.jp/">Smart EX</a></li>
+<li>Starship Troopers led us to <a href="https://www.youtube.com/watch?v=Ahx35iVJn10">Helldivers 2</a></li>
+<li>The story behind <a href="https://www.youtube.com/watch?v=Yf28pr42Ugs">Game Dev Story</a></li>
+<li>That <a href="https://en.wikipedia.org/wiki/Weird:_The_Al_Yankovic_Story">Weird Al biopic</a></li>
+<li>The upcoming <a href="https://youtu.be/V-mugKDQDlg?si=JWlhs3ZceerT16WT">Fallout series</a></li>
+</ul>]]></description>
+    </item>
+
+    <item>
+      <guid isPermaLink="false">0U9qXYUFL2wSwVrDuWRNWOXk</guid>
+      <pubDate>Sun, 25 Feb 2024 20:59:26 +0000</pubDate>
+      <title>v6 - Pausing doesn&#39;t pause</title>
+      <itunes:title>v6 - Pausing doesn&#39;t pause</itunes:title>
+      <itunes:episode>6</itunes:episode>
+      <itunes:author>Justin Searls</itunes:author>
+      <itunes:duration>01:57:25</itunes:duration>
+      <podcast:person role="host" href="https://justin.searls.co/about/" img="https://justin.searls.co/img/face.jpg">Justin Searls</podcast:person>
+      <enclosure url="https://podcast-cdn.searls.co/breaking-change/v6.mp3" length="112732290" type="audio/mpeg"/>
+      <link>https://justin.searls.co/casts/breaking-change-v6-pausing-doesnt-pause/</link>
+      <description><![CDATA[<p><strong>[UPDATE:</strong> In this episode, I referenced Stripe having an IPO in the past
+tense. I was mistaken, they are not (yet) publicly traded. We regret the
+error.<strong>]</strong></p>
+<p>The audio is better this week! I'm learning.</p>
+<p>Also, I finally had something to talk about that has nothing to do with Apple!
+The target of the ion cannon that is my mouth this time? <em>drumroll</em>… it's
+Stripe! Sorry, Stripe. If you like rants about software quality and the systemic
+reasons everything is terrible, hoo boy! This one brings the heat. 🔥🔥🔥</p>
+<p>We're starting to work down our mailbag backlog, so help me freshen it up by
+e-mailing the show at <a href="mailto:podcast@searls.co">podcast@searls.co</a> and our
+dedicated staff (me) will read it and—potentially, maybe—respond on the air!</p>
+<p>And now, some URLs:</p>
+<ul>
+<li>Scott Hanselman didn't (doesn't?) think <a href="https://www.hanselman.com/blog/profanity-doesnt-work">profanity works</a></li>
+<li>Mike McQuaid's appearance on <a href="https://changelog.com/friends/32">Changelog and Friends</a> to talk about <a href="https://workbrew.com">Workbrew</a></li>
+<li>Aaron's humble <a href="https://tenderlovemaking.com/2024/02/16/using-serial-ports-with-ruby.html">love-making blog post</a></li>
+<li>Stripe's problematic pause button, which invokes <a href="https://docs.stripe.com/billing/subscriptions/pause#using-stripe-dashboard">this
+feature</a>,
+and which their <a href="https://stripe.com/covid-19">COVID-19 support page</a> touts</li>
+<li>iMessage's <a href="https://security.apple.com/blog/imessage-pq3/">post-quantum cryptography</a></li>
+<li><a href="https://www.executeprogram.com">Execute Program</a> by Gary Bernhardt, one of the
+only educational services teaching programming that I can recommend</li>
+<li><a href="https://wiredproductions.com/games/arcade-paradise/">Arcade Paradise</a> is a good game</li>
+<li><a href="https://www.netflix.com/title/80234448">The Killer</a> is a movie</li>
+</ul>
+<p>Also, &quot;Team Bally Total Fitness Extreme Racing&quot; doesn't turn up anything on Google. Just an FYI</p>]]></description>
+    </item>
+
+    <item>
+      <guid isPermaLink="false">O9pow0buE9bir0t5T4PEKcCN</guid>
+      <pubDate>Sat, 17 Feb 2024 20:50:53 +0000</pubDate>
+      <title>v5 - Regressive Web Apps</title>
+      <itunes:title>v5 - Regressive Web Apps</itunes:title>
+      <itunes:episode>5</itunes:episode>
+      <itunes:author>Justin Searls</itunes:author>
+      <itunes:duration>01:56:54</itunes:duration>
+      <podcast:person role="host" href="https://justin.searls.co/about/" img="https://justin.searls.co/img/face.jpg">Justin Searls</podcast:person>
+      <enclosure url="https://podcast-cdn.searls.co/breaking-change/v5.mp3" length="112238680" type="audio/mpeg"/>
+      <link>https://justin.searls.co/casts/breaking-change-v5-regressive-web-apps/</link>
+      <description><![CDATA[<p>Welcome to Breaking Change, the 14th most popular technology podcast in
+Argentina! (And 30th in Norway!)</p>
+<p>It's been a couple weeks since my last breaking change and, guess what, I done
+broke things again.</p>
+<p>If you would prefer I not make so many breaking changes (or if you wish me to
+break even more of them!), e-mail me at
+<a href="mailto:podcast@searls.co">podcast@searls.co</a> and let me know and/or share your
+darkest secrets under a pseudonym using a throwaway account. Nobody needs to
+know.</p>
+<p>Links and so forth:</p>
+<ul>
+<li>Open AI's <a href="https://openai.com/sora">Sora</a></li>
+<li><a href="https://justin.searls.co/posts/psa-the-first-good-vision-pro-strap/">The first good Apple Vision Pro strap</a></li>
+<li><a href="https://justin.searls.co/links/2024-02-15-apple-appears-to-be-breaking-iphone-web-apps-in-the-eu-the-verge/">Apple vindictively yanked PWAs from Europe</a></li>
+<li><a href="https://www.youtube.com/watch?v=QUa_pPUbpGQs">How to behead an M2 MacBook Air</a></li>
+<li><a href="https://runruby.dev">runruby.dev</a></li>
+<li>My <a href="https://justin.searls.co/newsletter">newsletter</a>, which if you sign up for now you'll see my announcement of <a href="https://gram.betterwithbecky.com">Beckygram</a></li>
+<li><a href="https://stripe.com/payments/link">Link by Stripe</a> seems neat</li>
+<li><a href="https://en.wikipedia.org/wiki/Welcome_to_Wrexham">Welcome to Wrexham</a> is a good show</li>
+<li><a href="https://en.wikipedia.org/wiki/Sidecar_(cocktail)">Sidecar</a> is a very grown-up drink for grown-ups</li>
+<li>Dark AF movies:
+<ul>
+<li><a href="https://www.imdb.com/title/tt14039582/">Drive my Car</a> (starring the guy from <a href="https://ja.wikipedia.org/wiki/%E3%81%8D%E3%81%AE%E3%81%86%E4%BD%95%E9%A3%9F%E3%81%B9%E3%81%9F%3F">きのう何食べた</a>)</li>
+<li><a href="https://www.imdb.com/title/tt1371111/">Cloud Atlas</a></li>
+<li><a href="https://www.imdb.com/title/tt0383028/?ref_=ttfc_fc_tt">Synecdoche, New York</a></li>
+<li><a href="https://www.imdb.com/title/tt0259711/">Vanilla Sky</a></li>
+<li><a href="https://www.imdb.com/title/tt0180093/">Requiem for a Dream</a></li>
+</ul>
+</li>
+</ul>]]></description>
+    </item>
+
+    <item>
+      <guid isPermaLink="false">gpcQw0M7fvS7wC5RucJA3k9p</guid>
+      <pubDate>Sat, 03 Feb 2024 18:44:10 +0000</pubDate>
+      <title>v4 - Facial Computing</title>
+      <itunes:title>v4 - Facial Computing</itunes:title>
+      <itunes:episode>4</itunes:episode>
+      <itunes:author>Justin Searls</itunes:author>
+      <itunes:duration>02:03:03</itunes:duration>
+      <podcast:person role="host" href="https://justin.searls.co/about/" img="https://justin.searls.co/img/face.jpg">Justin Searls</podcast:person>
+      <enclosure url="https://podcast-cdn.searls.co/breaking-change/v4.mp3" length="118142772" type="audio/mpeg"/>
+      <link>https://justin.searls.co/casts/breaking-change-v4-facial-computing/</link>
+      <description><![CDATA[<p>This podcast is a month old and four episodes in and the <em>singular event looming
+over all of it</em> has finally arrived! The era of facial computing has begun!</p>
+<p>Join me for a Vision Pro extravaganza in which I detail all of my first
+impressions using the device, including <em>dozens</em> of things that seemingly every
+media and YouTube reviewer missed or excluded. Listen to this podcast and you'll
+hear tell of bugs you wouldn't believe <em>even if you did</em> see them!</p>
+<p>The headline takeaway is: <strong>Apple Vision is clearly the future, because it's
+clearly not yet the present.</strong> (And why I'm probably keeping it anyway.)</p>
+<p>As always, e-mail me your reviews, reactions, and errata at
+<a href="mailto:podcast@searls.co">podcast@searls.co</a> and I'll absorb them into the
+bubbling stew of opinions I'm forming about this futuristic-and-not-necessarily-in-a-good-way computing platform.</p>
+<p>Scant show notes follow:</p>
+<ul>
+<li>Life updates:
+<ul>
+<li>What life? There is only Vision Pro!</li>
+</ul>
+</li>
+<li>Follow-up:
+<ul>
+<li>No time. Skipped it!</li>
+</ul>
+</li>
+<li>I managed to completely botch the reading of yet another of <a href="https://tenderlovemaking.com">Aaron</a>'s <a href="https://www.icloud.com/numbers/062q20-_1RbiD-VONwL1dHykA#breaking-change-puns">puns</a></li>
+<li>News:
+<ul>
+<li>Apple Vision Pro is here and I talk about it. At length!</li>
+</ul>
+</li>
+<li>Recommendations:
+<ul>
+<li><a href="https://apps.apple.com/us/app/flowriter-writers-retreat/id6470159510">Flowriter</a> is worth checking out for generating immersive 3D spaces with text prompts alone</li>
+</ul>
+</li>
+<li>Mailbag:
+<ul>
+<li><a href="https://culturedcode.com/things/blog/2024/02/things-for-apple-vision-pro/">Things 3 for visionOS</a></li>
+<li>You know the deal: <a href="mailto:podcast@searls.co">podcast@searls.co</a></li>
+</ul>
+</li>
+</ul>
+<p>See you, spatial cowboy.</p>]]></description>
+    </item>
+
+    <item>
+      <guid isPermaLink="false">Z63s74DxQQyqX3wlmABcgB9R</guid>
+      <pubDate>Sat, 27 Jan 2024 17:19:02 +0000</pubDate>
+      <title>v3 - Core Technology Fee</title>
+      <itunes:title>v3 - Core Technology Fee</itunes:title>
+      <itunes:episode>3</itunes:episode>
+      <itunes:author>Justin Searls</itunes:author>
+      <itunes:duration>02:27:29</itunes:duration>
+      <podcast:person role="host" href="https://justin.searls.co/about/" img="https://justin.searls.co/img/face.jpg">Justin Searls</podcast:person>
+      <enclosure url="https://podcast-cdn.searls.co/breaking-change/v3.mp3" length="141591954" type="audio/mpeg"/>
+      <link>https://justin.searls.co/casts/breaking-change-v3-core-technology-fee/</link>
+      <description><![CDATA[<p>Welp, Apple forced my hand and generated <em>even more news</em> in the run up to the
+launch of Apple Vision Pro and it demands a response! (Right?)</p>
+<p>As is so obvious and well-established that I forgot to mention it, you
+can e-mail me the show at
+<a href="mailto:podcast@searls.co">podcast@searls.co</a> and maybe I'll find a way to work
+it in. Comments, questions, and complaints are all welcome!</p>
+<p>Without further ado, let's a-do it:</p>
+<ul>
+<li>What's new:
+<ul>
+<li>It's finally shorts season! 🩳</li>
+<li><a href="https://dnsimple.com">DNSimple</a> is run by some lovely people and you should host your domains there</li>
+<li>My brother is Iron Man, <a href="https://www.instagram.com/reel/C2RCrYtsGQ_/">here's proof</a></li>
+</ul>
+</li>
+<li>Follow-up:
+<ul>
+<li><a href="https://mastodon.macstories.net/@viticci/111818212217420650">Messaging with Siri</a> paves the way to its becoming a multi-lingual voice assistant</li>
+<li><a href="https://store.steampowered.com/app/353380/Steam_Link/">Steam Link</a> and what it might mean if Valve (is allowed to) publish it on visionOS</li>
+</ul>
+</li>
+<li>Another <a href="https://www.icloud.com/numbers/062q20-_1RbiD-VONwL1dHykA#breaking-change-puns">pun</a> for the pun gods from <a href="https://tenderlovemaking.com">Aaron</a></li>
+<li>News:
+<ul>
+<li>The 40th anniversary of the Mac (and <a href="https://everymac.com/systems/apple/ibook/specs/ibook_g4_1.0_12.html">my first one</a>)</li>
+<li>The absolutely <a href="https://www.macrumors.com/2024/01/25/ios-17-4-beta-1-changes/">monumental changes</a> in iOS 17.4, including:
+<ul>
+<li>Automatic, lyrics-like <a href="https://www.macrumors.com/2024/01/26/ios-17-4-podcast-transcripts/">transcripts in the Podcasts app</a></li>
+<li>Evidence of <a href="https://9to5mac.com/2024/01/26/apple-siri-chatgpt-ios-18-development/">on-board LLM support for Siri</a> in iOS 18</li>
+</ul>
+</li>
+<li>Cloud streaming apps are <a href="https://developer.apple.com/news/?id=f1v8pyay">now allowed</a></li>
+<li>The <a href="https://apnews.com/article/apple-watch-patent-dispute-sales-ban-masimo-c54d277fad08fdca15576451cb2a600e">Apple-Masimo blood oxygen patent kerfuffle</a> impacting Apple Watch</li>
+<li>Why <a href="https://www.theverge.com/2024/1/26/24052067/mozilla-apple-ios-browser-rules-firefox">third-party browser rendering engine support</a> isn't what some people were hoping</li>
+<li>The <a href="https://developer.apple.com/support/storekit-external-entitlement-us/">27% / 12% external link &quot;entitlement&quot;</a></li>
+<li>Apple's cunning <a href="https://www.macrumors.com/2024/01/25/apple-eu-fees-could-bankrupt-app-developers/">50¢ core technology fee</a></li>
+</ul>
+</li>
+<li>Recommendations:
+<ul>
+<li><a href="https://www.cyberpunk.net/us/en/">Cyberpunk 2077</a> sucks less now</li>
+<li><a href="https://en.wikipedia.org/wiki/Upload_(TV_series)">Upload</a> season 3</li>
+</ul>
+</li>
+<li>Mailbag links:
+<ul>
+<li><a href="https://www.tonal.com/">Tonal</a> is my preferred way to &quot;get swole&quot;</li>
+<li>Even though I failed to mention it, remember to e-mail me! The address is still <a href="mailto:podcast@searls.co">podcast@searls.co</a></li>
+</ul>
+</li>
+</ul>
+<p>That's it. You've got places to be.</p>]]></description>
+    </item>
+
+    <item>
+      <guid isPermaLink="false">9gK8rcAVx4Gwee2T23EaFaU3</guid>
+      <pubDate>Fri, 19 Jan 2024 19:13:57 +0000</pubDate>
+      <title>v2 - Vision Pre-order</title>
+      <itunes:title>v2 - Vision Pre-order</itunes:title>
+      <itunes:episode>2</itunes:episode>
+      <itunes:author>Justin Searls</itunes:author>
+      <itunes:duration>01:43:03</itunes:duration>
+      <podcast:person role="host" href="https://justin.searls.co/about/" img="https://justin.searls.co/img/face.jpg">Justin Searls</podcast:person>
+      <enclosure url="https://podcast-cdn.searls.co/breaking-change/v2.mp3" length="98933367" type="audio/mpeg"/>
+      <link>https://justin.searls.co/casts/breaking-change-v2-vision-pre-order/</link>
+      <description><![CDATA[<p>Heads up gang, there's a new breaking change with this release: my wallet is
+like $8000 lighter thanks to the Vision Pro preorders.</p>
+<p>As always as of a week ago, you can e-mail me at
+<a href="mailto:podcast@searls.co">podcast@searls.co</a> and I'll read it silently in my
+head. If all goes well, I'll read it out loud, too. And everything works out, I
+may even read it out loud and into a microphone for the next show.</p>
+<p>Okay, let's dig into this latest version:</p>
+<ul>
+<li>What's new:
+<ul>
+<li>I flew a little too <a href="https://www.universalorlando.com/web/en/us/things-to-do/rides-attractions/hagrids-magical-creatures-motorbike-adventure">close to the sun</a> at Universal Studios</li>
+<li>Speaking of Universal, DJ Khaled is <a href="https://www.usatoday.com/story/travel/experience/theme-parks/2024/01/18/universal-orlando-mardi-gras-concert-lineup/72253351007/">billed for their Mardi Gras concert series</a></li>
+<li>Finally answered the question, &quot;how much of an <a href="https://gideonsbakehouse.com/product/carrot-cake/">8&quot;, 12-pound carrot cake</a> can I eat in one sitting?&quot;</li>
+</ul>
+</li>
+<li>Follow-up:
+<ul>
+<li>My v1 nervousness</li>
+<li>Fixing <a href="https://github.com/rails/rails/pull/50758">an ActiveStorage bug</a></li>
+<li>Vision Pro pre-order
+<ul>
+<li>This <a href="https://www.apple.com/shop/product/MW2F3LL/A/apple-vision-pro-travel-case">stupid travel case</a></li>
+<li>This hyper-dense <a href="https://www.amazon.com/dp/B09VPHVT2Z?psc=1&amp;ref=ppx_yo2ov_dt_b_product_details">24,000 mAH Anker Power Bank battery</a> to continuously charge <a href="https://www.apple.com/shop/product/MW283LL/A/apple-vision-pro-battery">the battery</a></li>
+<li>Dual Loop Band &gt;&gt;&gt;&gt; Solo Knit Band</li>
+<li>Will it have shake to undo?</li>
+<li>How heavy is <a href="https://www.macrumors.com/2024/01/19/vision-pro-weighs-almost-as-much-as-ipad-pro/">650 grams</a>?</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>News:
+<ul>
+<li>Siri and <a href="https://mastodon.social/@tenderlove/111722999951206622">multiple languages</a></li>
+<li>Victor Shepelev's <a href="https://zverok.space/blog/2023-10-02-syntax-sugar.html">Useless Ruby Syntax</a></li>
+<li>Landon Gray's <a href="https://github.com/thedayisntgray/react_ai">react_ai</a> gem / proof-of-concept (based on Cornell's <a href="https://arxiv.org/abs/2210.03629">ReAct</a> paper)</li>
+</ul>
+</li>
+<li>Entertainment
+<ul>
+<li><a href="https://tv.apple.com/us/show/foundation/umc.cmc.5983fipzqbicvrve6jdfep4x3">Foundation</a> Season 2</li>
+<li><a href="https://www.netflix.com/title/80025678">The Crown</a>'s final season</li>
+<li><a href="https://moonlighterthegame.com">Moonlighter</a></li>
+<li><a href="https://www.youtube.com/@yousuckatcooking">You Suck at Cooking</a></li>
+</ul>
+</li>
+<li>Mailbag:
+<ul>
+<li><a href="https://www.ea.com/games/dead-space">Dead Space</a> remake</li>
+<li><a href="https://www.fiverr.com/rileyhorbacio/create-a-catchy-custom-intro-and-outro-for-your-podcast?context_referrer=logged_in_homepage&amp;source=by_buy_it_again&amp;ref_ctx_id=9664f03f1b654539bc12fb48d3826a31&amp;">Riley H on Fiverr</a> is the fellow that made the show's jingle</li>
+<li><a href="https://www.rewind.ai">Rewind.ai</a></li>
+<li>Next time, it's up to you to e-mail <a href="mailto:podcast@searls.co">podcast@searls.co</a></li>
+</ul>
+</li>
+</ul>
+<p>Phew. Until next time, I guess.</p>]]></description>
+    </item>
+
+    <item>
+      <guid isPermaLink="false">R59sTj0WGOBKnxgxfYyRHxKK</guid>
+      <pubDate>Wed, 10 Jan 2024 14:59:04 +0000</pubDate>
+      <title>v1 - Initial Commit</title>
+      <itunes:title>v1 - Initial Commit</itunes:title>
+      <itunes:episode>1</itunes:episode>
+      <itunes:author>Justin Searls</itunes:author>
+      <itunes:duration>01:47:19</itunes:duration>
+      <podcast:person role="host" href="https://justin.searls.co/about/" img="https://justin.searls.co/img/face.jpg">Justin Searls</podcast:person>
+      <enclosure url="https://podcast-cdn.searls.co/breaking-change/v1.mp3" length="103035218" type="audio/mpeg"/>
+      <link>https://justin.searls.co/casts/breaking-change-v1-initial-commit/</link>
+      <description><![CDATA[<p>I finally gave up and recorded a podcast. And now I'm writing show notes. I
+tried not to let this happen but here I am typing this and it's happening.
+Forgive me.</p>
+<p>This is a podcast for anybody who shares my interests and likes passing the time
+with a friendly, opinionated voice in their head. I have done thousands of hours
+of chores and errands over the years listening to mostly agreeable, sometimes
+interesting 1.5-3 hour podcasts to keep my mind busy. Now it's time for me to
+give back, I guess.</p>
+<p>Here's the deal: e-mail me at <a href="mailto:podcast@searls.co">podcast@searls.co</a> and
+I'll talk about whatever you want me to talk about. Write whatever you want into
+that e-mail body: ask a question about video games, ask for my
+take on a new technology, ask for relationship advice, tell me my podcast sucks.
+You write it, I'll read it.</p>
+<p>Okay, here's what I covered in version one of Breaking Change:</p>
+<ul>
+<li>What's new:
+<ul>
+<li>I made a massive pot of <a href="https://www.justonecookbook.com/simple-chicken-curry/">Japanese curry rice</a> for my buddy <a href="https://mastodon.social/@lentesta">Len</a>, who hosts his own <a href="https://podcasts.jimhillmedia.com/show/the-disney-dish-with-jim-hill/">actually real podcast</a></li>
+<li>I'm building a couple apps for my <a href="https://betterwithbecky.com">better half's business</a>, which makes Becky my product owner and me her developer—what could go wrong?!</li>
+<li>Weather in Orlando has been freezing so please pity me and my inability to deal with temparatures below 65º F</li>
+</ul>
+</li>
+<li>Follow-up:
+<ul>
+<li>I made a video about speaking: <a href="https://www.youtube.com/watch?v=rOf5sPSBLjg">Secrets of Great Conference Talks</a></li>
+<li>I wrote a post about careering: <a href="https://blog.testdouble.com/posts/2024-01-02-plant-your-flag-career-advice/">Only you can give meaning to your career</a></li>
+<li>I shipped a newsletter about the book <a href="https://www.amazon.com/Courage-Be-Disliked-Phenomenon-Happiness/dp/1501197274">The Courage to Be Disliked</a>: <a href="https://justin.searls.co/newsletter/">Searls of Wisdom Newsletter</a></li>
+<li>I exhorted my fellow Rubyists: <a href="https://justin.searls.co/links/2024-01-07-why-you-should-come-to-rubykaigi-in-2024/">Why you should come to this RubyKaigi in 2024</a></li>
+</ul>
+</li>
+<li>Pun break:
+<ul>
+<li>I asked and <a href="https://mastodon.social/@tenderlove">@tenderlove</a> agreed to write me a pun for each episode of Breaking Change that I will read for the first time live as I record to the camera</li>
+<li>If you want to know the pun, you'll just have to listen to the podcast</li>
+<li>Actually, I'm going to rate the puns, so I've decided to (extremely inadvisably) share <a href="https://www.icloud.com/numbers/062q20-_1RbiD-VONwL1dHykA#breaking-change-puns">this Numbers spreadsheet publicly</a></li>
+</ul>
+</li>
+<li>News:
+<ul>
+<li>I am currently wearing the <a href="https://www.xreal.com/air2/">XREAL Air 2</a> glasses when working in public to prepare everyone around me to get ready for the <a href="https://www.theverge.com/2024/1/8/24001858/apple-vision-pro-release-date-availability-price">Vision Pro landing onto my face next month</a></li>
+<li>I paid for <a href="https://openai.com/blog/chatgpt-plus">GPT Plus</a> and it's just uncanny sometimes how good it is compared to Google Search, thanks in part to how much worse Google Search has gotten. There's no other way I'd have found <a href="https://www.amazon.com/dp/B000U6CRO6">these tweezers</a></li>
+<li>The original Workflow Team is angling to be the first group to sell their company to Apple twice by forming a new <a href="https://www.theverge.com/2023/11/29/23981802/software-applications-inc-workflow-shortcuts-apple-employees-startup">AI desktop automation startup</a></li>
+<li><a href="https://github.com/standardrb/standard">Standard Ruby</a> might have made it into Rails 8, but it didn't, and I basically completely agree with DHH that it shouldn't:
+<ul>
+<li><a href="https://github.com/rails/rails/issues/50456">David's original issue</a></li>
+<li>The new <a href="https://github.com/rails/rubocop-rails-omakase">bikeshed David built</a></li>
+<li>David's <a href="https://world.hey.com/dhh/a-writer-s-ruby-2050b634">blog post about style guides</a></li>
+</ul>
+</li>
+<li>I revisited the whole <a href="https://indieweb.org/POSSE">POSSE</a> meme for web sites and how I'm building another app to integrate with my <a href="https://github.com/searls/feed2gram">feed2gram</a> gem to help people escape Instagram</li>
+<li>I started using ActiveStorage and <a href="https://discuss.rubyonrails.org/t/active-storage-in-production-lessons-learned-and-in-depth-look-at-how-it-works/83289">this thread</a> was absolutely vital to figuring it out (the <a href="https://guides.rubyonrails.org/active_storage_overview.html">Rails Guide</a> could probably use a few updates, but the real issue is the API is probably due to be pruned a bit)</li>
+<li>Tailwind still feels like the Correct™ approach to styling web sites, but Rails needs a better answer for rendering forms with it. In lieu of an official solution, <a href="https://blog.testdouble.com/posts/2022-12-05-blending-tailwind-with-rails-forms/">Daniel Huss described an approach</a> I've been using since late 2022 with a <a href="https://api.rubyonrails.org/classes/ActionView/Helpers/FormBuilder.html">custom FormBuilder subclass</a></li>
+<li>Speaking of correct approaches, I'm convinced <a href="https://stimulus.hotwired.dev">Stimulus</a> and <a href="https://htmx.org">HTMX</a> are basically the right way to handle JavaScript in most apps, but I'll be damned if I don't have to totally relearn Stimulus's API every time I use it
+<ul>
+<li>I think I forgot to mention it, but <a href="https://www.stimulus-components.com/">Stimulus Components</a> is a neato project that I'd love to see more of—little modular, prepackaged actions that are (mostly) free of gnarly dependencies and import-map friendly</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>Entertainment
+<ul>
+<li>Playing <a href="https://harvestmoon.fandom.com/wiki/Harvest_Moon_64">Harvest Moon 64</a> and immediately falling for min-maxing the hell out of it instead of just playing the game</li>
+<li><a href="https://www.youtube.com/@Bulletsandblockbusters">Bullets and Blockbusters</a> is a great YouTube channel on films, especially &quot;what if&quot; scenarios</li>
+<li><a href="https://www.youtube.com/playlist?list=PLIuJbrOVyGjkRj7UM_whr-CPoqcXTOsZa">Searls After Dark</a> is less great, but also on YouTube. Please <a href="https://youtube.com/@JustinSearls">subscribe to my channel</a> so I can hit 1000 followers and disable ads on all my videos!</li>
+<li><a href="https://en.wikipedia.org/wiki/Foundation_(TV_series)">Foundation</a> is fine, but slow</li>
+<li><a href="https://en.wikipedia.org/wiki/Monarch:_Legacy_of_Monsters">Monarch: Legacy of Monsters</a> is… bad, I think? I'm muscling through it</li>
+<li><a href="https://en.wikipedia.org/wiki/Letterkenny_(TV_series)">Letterkenny</a> and <a href="https://en.wikipedia.org/wiki/Shoresy">Shoresy</a> never disappoint, however</li>
+</ul>
+</li>
+<li>Mailbag:
+<ul>
+<li>Empty! Nobody knew I was going to start a podcast, least of all me, so nobody e-mailed me. Get featured on my next installment by emailing <a href="mailto:podcast@searls.co">podcast@searls.co</a></li>
+</ul>
+</li>
+</ul>
+<p>Phew. Until next time, I guess.</p>]]></description>
+    </item>
+
+
+
+</channel>
+</rss>

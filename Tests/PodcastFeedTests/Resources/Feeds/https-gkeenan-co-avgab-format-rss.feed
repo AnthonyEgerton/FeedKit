@@ -1,0 +1,333 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>A Very Good (Audio) Blog</title>
+    <link>https://gkeenan.co</link>
+    <language>en-us</language>
+    <copyright>&#169; 2025 Keenan</copyright>
+    <lastBuildDate>Sat, 09 Aug 2025 13:29:02 +0000</lastBuildDate>
+    <generator>Eleventy</generator>
+    <description>A Very Good Blog, now in podcast form! Each episode is an audio companion to a piece from Keenan’s blog, read by the author, me (Keenan).</description>
+    <itunes:author>Keenan </itunes:author>
+    <itunes:explicit>yes</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:image href="https://gkeenan.co/assets/img/podcasts/avgab.png" />
+    <itunes:owner>
+      <itunes:name>Keenan</itunes:name>
+      <itunes:email>keenan@gkeenan.co</itunes:email>
+    </itunes:owner>
+    <itunes:category text="Society &amp; Culture">
+      <itunes:category text="Personal Journals" />
+    </itunes:category>
+    <itunes:category text="Arts">
+      <itunes:category text="Performing Arts" />
+    </itunes:category>
+    <itunes:new-feed-url>https://gkeenan.co/avgab/feed.xml</itunes:new-feed-url><item>
+        <pubDate>Thu, 03 Oct 2024 08:00:00 +0000</pubDate>
+        <link>https://gkeenan.co/avgb/ive-missed-sam-for-a-very-long-time-or-pick-your-battles</link>
+
+        
+          <guid>https://gkeenan.co/avgb/ive-missed-sam-for-a-very-long-time-or-pick-your-battles</guid>
+        
+
+        
+          <title>I&#39;ve missed Sam for a long time (or: Pick Your Battles)</title>
+        
+
+        
+          <description>Read this original post in its entirety at this link: &lt;a href=&quot;https://gkeenan.co/avgb/ive-missed-sam-for-a-very-long-time-or-pick-your-battles/&quot;&gt;https://gkeenan.co/avgb/ive-missed-sam-for-a-very-long-time-or-pick-your-battles/&lt;/a&gt;&lt;br&gt;&lt;br&gt;
+A Very Good Audio Blog is fully produced from start to finish by me, Keenan.</description>
+        
+        
+        <enclosure
+          url="https://avgb.b-cdn.net/AVGAB/episodes/AVGAB%20ep%206%20ive%20missed%20sam.mp3"
+          length="78538342.4"
+          type="audio/mpeg"
+        />
+
+        
+
+        
+            <itunes:explicit>yes</itunes:explicit>
+        
+
+        
+            <itunes:episodeType>full</itunes:episodeType>
+        
+
+        
+
+        
+            <itunes:episode>6</itunes:episode>
+        
+
+        
+
+        
+            <itunes:duration>2454</itunes:duration>
+               
+
+        
+            <itunes:summary>My cousin was someone I admired more than almost anyone else in the world. Until he wasn't.</itunes:summary>
+        
+
+        
+        
+      </item><item>
+        <pubDate>Fri, 05 Jul 2024 13:21:00 +0000</pubDate>
+        <link>https://gkeenan.co/avgb/they-and-me</link>
+
+        
+          <guid>https://gkeenan.co/avgb/they-and-me</guid>
+        
+
+        
+          <title>They and Me</title>
+        
+
+        
+          <description>Read this original post in its entirety at this link: &lt;a href=&quot;https://gkeenan.co/avgb/they-and-me/&quot;&gt;https://gkeenan.co/avgb/they-and-me/&lt;/a&gt;&lt;br&gt;&lt;br&gt;
+A Very Good Audio Blog is fully produced from start to finish by me, Keenan.</description>
+        
+        
+        <enclosure
+          url="https://avgb.b-cdn.net/AVGAB/episodes/AVGAB%20ep%205%20they%20and%20me.mp3"
+          length="16857883"
+          type="audio/mpeg"
+        />
+
+        
+
+        
+            <itunes:explicit>no</itunes:explicit>
+        
+
+        
+            <itunes:episodeType>full</itunes:episodeType>
+        
+
+        
+
+        
+            <itunes:episode>5</itunes:episode>
+        
+
+        
+
+        
+            <itunes:duration>526</itunes:duration>
+               
+
+        
+            <itunes:summary>Another step in the journey of self-discovery.</itunes:summary>
+        
+
+        
+        
+      </item><item>
+        <pubDate>Fri, 19 Apr 2024 16:21:00 +0000</pubDate>
+        <link>https://gkeenan.co/avgb/rss-readers-make-me-want-to-jump-into-a-vat-of-acid</link>
+
+        
+          <guid>https://gkeenan.co/avgb/rss-readers-make-me-want-to-jump-into-a-vat-of-acid</guid>
+        
+
+        
+          <title>RSS readers make me want to jump into a vat of acid!</title>
+        
+
+        
+          <description>Read this original post in its entirety at this link: &lt;a href=&quot;https://gkeenan.co/avgb/rss-readers-make-me-want-to-jump-into-a-vat-of-acid&quot;&gt;https://gkeenan.co/avgb/rss-readers-make-me-want-to-jump-into-a-vat-of-acid&lt;/a&gt;&lt;br&gt;&lt;br&gt;
+You won’t regret it. The footnotes are fun.&lt;br&gt;&lt;br&gt;
+A Very Good Audio Blog is fully produced from start to finish by me, Keenan.</description>
+        
+        
+        <enclosure
+          url="https://avgb.b-cdn.net/AVGAB/episodes/AVGAB%20ep%204%20rss%20readers.mp3"
+          length="15833497.6"
+          type="audio/mpeg"
+        />
+
+        
+
+        
+            <itunes:explicit>yes</itunes:explicit>
+        
+
+        
+            <itunes:episodeType>full</itunes:episodeType>
+        
+
+        
+
+        
+            <itunes:episode>4</itunes:episode>
+        
+
+        
+
+        
+            <itunes:duration>494</itunes:duration>
+               
+
+        
+            <itunes:summary>I wrote this because I am extremely normal.</itunes:summary>
+        
+
+        
+        
+      </item><item>
+        <pubDate>Fri, 19 Apr 2024 14:31:00 +0000</pubDate>
+        <link>https://gkeenan.co/avgb/the-meat-grinder</link>
+
+        
+          <guid>https://gkeenan.co/avgb/the-meat-grinder</guid>
+        
+
+        
+          <title>The Meat Grinder</title>
+        
+
+        
+          <description>Read this original post in its entirety (including all of the footnotes and links you could ever ask for) at this link: &lt;a href=&quot;https://gkeenan.co/avgb/the-meat-grinder&quot;&gt;https://gkeenan.co/avgb/the-meat-grinder&lt;/a&gt;&lt;br&gt;&lt;br&gt;
+A Very Good Audio Blog is fully produced from start to finish by me, Keenan.</description>
+        
+        
+        <enclosure
+          url="https://avgb.b-cdn.net/AVGAB/episodes/AVGAB%20ep%203%20the%20meat%20grinder.mp3"
+          length="34498150.4"
+          type="audio/mpeg"
+        />
+
+        
+
+        
+            <itunes:explicit>yes</itunes:explicit>
+        
+
+        
+            <itunes:episodeType>full</itunes:episodeType>
+        
+
+        
+
+        
+            <itunes:episode>3</itunes:episode>
+        
+
+        
+
+        
+            <itunes:duration>1078</itunes:duration>
+               
+
+        
+            <itunes:summary>In which I learn that corporations are not to be loved.</itunes:summary>
+        
+
+        
+        
+      </item><item>
+        <pubDate>Thu, 21 Dec 2023 13:58:00 +0000</pubDate>
+        <link>https://gkeenan.co/avgb/i-learned-to-love-cooking-and-all-i-had-to-do-was-destroy-my-entire-life</link>
+
+        
+          <guid>https://gkeenan.co/avgb/i-learned-to-love-cooking-and-all-i-had-to-do-was-destroy-my-entire-life</guid>
+        
+
+        
+          <title>I learned to love cooking, and all I had to do was destroy my entire life</title>
+        
+
+        
+          <description>Read this original post in its entirety (including copious footnotes for that little extra special seasoning) at this link: &lt;a href=&quot;https://gkeenan.co/avgb/i-learned-to-love-cooking-and-all-i-had-to-do-was-destroy-my-entire-life&quot;&gt;https://gkeenan.co/avgb/i-learned-to-love-cooking-and-all-i-had-to-do-was-destroy-my-entire-life&lt;/a&gt;&lt;br&gt;&lt;br&gt;
+A Very Good Audio Blog is fully produced from start to finish by me, Keenan.</description>
+        
+        
+        <enclosure
+          url="https://avgb.b-cdn.net/AVGAB/episodes/AVGAB%20ep%202%20i%20learned%20to%20love%20cooking.mp3"
+          length="66584576"
+          type="audio/mpeg"
+        />
+
+        
+
+        
+            <itunes:explicit>yes</itunes:explicit>
+        
+
+        
+            <itunes:episodeType>full</itunes:episodeType>
+        
+
+        
+
+        
+            <itunes:episode>2</itunes:episode>
+        
+
+        
+
+        
+            <itunes:duration>2082</itunes:duration>
+               
+
+        
+            <itunes:summary>Maybe this isn't really about cooking after all.</itunes:summary>
+        
+
+        
+        
+      </item><item>
+        <pubDate>Wed, 15 Nov 2023 13:58:00 +0000</pubDate>
+        <link>https://gkeenan.co/avgb/hot-take-its-okay-if-we-dont-consume-all-of-the-worlds-information-before-we-die</link>
+
+        
+          <guid>https://gkeenan.co/avgb/hot-take-its-okay-if-we-dont-consume-all-of-the-worlds-information-before-we-die</guid>
+        
+
+        
+          <title>Hot take: It’s okay if we don’t consume all of the world’s information before we die</title>
+        
+
+        
+          <description>Read this original post in its entirety (including all of the hilarious and excellent footnotes) at this link: &lt;a href=&quot;https://gkeenan.co/avgb/hot-take-its-okay-if-we-dont-consume-all-of-the-worlds-information-before-we-die&quot;&gt;https://gkeenan.co/avgb/hot-take-its-okay-if-we-dont-consume-all-of-the-worlds-information-before-we-die&lt;/a&gt;&lt;br&gt;&lt;br&gt;
+A Very Good Audio Blog is fully produced from start to finish by me, Keenan.</description>
+        
+        
+        <enclosure
+          url="https://avgb.b-cdn.net/AVGAB/episodes/AVGAB%20ep%201%20trim%20silence.mp3"
+          length="15938355.2"
+          type="audio/mpeg"
+        />
+
+        
+
+        
+            <itunes:explicit>yes</itunes:explicit>
+        
+
+        
+            <itunes:episodeType>full</itunes:episodeType>
+        
+
+        
+
+        
+            <itunes:episode>1</itunes:episode>
+        
+
+        
+
+        
+            <itunes:duration>500</itunes:duration>
+               
+
+        
+            <itunes:summary>Please don't listen to this with the trim silence feature enabled.</itunes:summary>
+        
+
+        
+        
+      </item></channel>
+</rss>

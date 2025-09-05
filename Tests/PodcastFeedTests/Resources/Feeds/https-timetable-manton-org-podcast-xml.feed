@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+	<channel>
+		<atom:link href="https://timetable.manton.org/podcast.xml" rel="self" type="application/rss+xml" />
+		<title>Timetable</title>
+		<link>https://timetable.manton.org/</link>
+		<description>A microcast with Manton Reece about working on Micro.blog.</description>
+		<copyright>Copyright 2025 Manton Reece</copyright>
+		<itunes:image href="https://micro.blog/timetable/podcast.png" />
+		<itunes:category text="Society &amp; Culture">
+			<itunes:category text="Personal Journals"></itunes:category>
+		</itunes:category>
+		<itunes:author>Manton Reece</itunes:author>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:owner>
+			<itunes:name>Manton Reece</itunes:name>
+			<itunes:email>timetable@manton.org</itunes:email>
+		</itunes:owner>
+		
+			<language>en</language>
+		
+		<lastBuildDate>Thu, 29 May 2025 12:59:47 -0500</lastBuildDate>
+			<item>
+				<title>Episode 137: Vladimir Prelovac</title>
+				<link>https://timetable.manton.org/2025/05/29/episode-vladimir-prelovac.html</link>
+				<pubDate>Thu, 29 May 2025 12:59:47 -0500</pubDate>
+				
+				<guid isPermaLink="true">https://timetable.manton.org/2025/05/29/episode-vladimir-prelovac.html</guid>
+				<description><![CDATA[<p>This is a special episode of Timetable featuring an interview with <a href="https://vladimir.prelovac.com/">Vladimir Prelovac</a>, founder of the search engine <a href="https://kagi.com/">Kagi</a>.</p>
+<p><audio controls="controls" src="https://cdn.uploads.micro.blog/4100/2025/timetable-137.mp3" preload="metadata"></audio></p>
+<p><a href="https://timetable.manton.org/transcripts/2025/05/29/2177.html" class="transcript_link">Transcript</a></p>
+]]></description>
+				
+					
+						<enclosure url="https://timetable.manton.org/uploads/2025/timetable-137.mp3" type="audio/mpeg" length="26497297"></enclosure>
+						<itunes:duration>1892</itunes:duration>
+					
+				
+			</item>
+		
+			<item>
+				<title>Episode 136: Bridge</title>
+				<link>https://timetable.manton.org/2025/05/28/episode-bridge.html</link>
+				<pubDate>Wed, 28 May 2025 08:32:12 -0500</pubDate>
+				
+				<guid isPermaLink="true">https://timetable.manton.org/2025/05/28/episode-bridge.html</guid>
+				<description><![CDATA[<p>Very short episode as I resume recording, with a quick status update on how I&rsquo;m feeling about Micro.blog and looking to the upcoming week.</p>
+<p><audio controls="controls" src="https://cdn.uploads.micro.blog/4100/2025/timetable-136.mp3" preload="metadata"></audio></p>
+<p><a href="https://timetable.manton.org/transcripts/2025/05/28/2174.html" class="transcript_link">Transcript</a></p>
+]]></description>
+				
+					
+						<enclosure url="https://timetable.manton.org/uploads/2025/timetable-136.mp3" type="audio/mpeg" length="1709154"></enclosure>
+						<itunes:duration>122</itunes:duration>
+					
+				
+			</item>
+		
+			<item>
+				<title>Episode 135: It is 2025</title>
+				<link>https://timetable.manton.org/2025/01/06/episode-it-is.html</link>
+				<pubDate>Mon, 06 Jan 2025 15:55:19 -0500</pubDate>
+				
+				<guid isPermaLink="true">https://timetable.manton.org/2025/01/06/episode-it-is.html</guid>
+				<description><![CDATA[<p>A short audio essay to start the new year. People are tired, distrustful, and ready for something different.</p>
+<p><audio controls="controls" src="https://cdn.uploads.micro.blog/4100/2025/it-is-2025.mp3" preload="metadata"></audio></p>
+<p><a href="https://timetable.manton.org/transcripts/2025/01/06/1789.html" class="transcript_link">Transcript</a></p>
+]]></description>
+				
+					
+						<enclosure url="https://timetable.manton.org/uploads/2025/it-is-2025.mp3" type="audio/mpeg" length="2056412"></enclosure>
+						<itunes:duration>102</itunes:duration>
+					
+				
+			</item>
+		
+			<item>
+				<title>Episode 134: On your own</title>
+				<link>https://timetable.manton.org/2024/11/09/episode-on-your.html</link>
+				<pubDate>Sat, 09 Nov 2024 12:40:08 -0500</pubDate>
+				
+				<guid isPermaLink="true">https://timetable.manton.org/2024/11/09/episode-on-your.html</guid>
+				<description><![CDATA[<p>Quick break to go camping. Background song from the 1975 live recording of Thunder Road by Bruce Springsteen.</p>
+<p><audio controls="controls" src="https://cdn.uploads.micro.blog/4100/2024/timetable-134.mp3" preload="metadata"></audio></p>
+<p><a href="https://timetable.manton.org/transcripts/2024/11/09/1629.html" class="transcript_link">Transcript</a></p>
+]]></description>
+				
+					
+						<enclosure url="https://timetable.manton.org/uploads/2024/timetable-134.mp3" type="audio/mpeg" length="7167330"></enclosure>
+						<itunes:duration>316</itunes:duration>
+					
+				
+			</item>
+		
+			<item>
+				<title>Episode 133: Freedom</title>
+				<link>https://timetable.manton.org/2024/11/07/episode-freedom.html</link>
+				<pubDate>Thu, 07 Nov 2024 11:13:18 -0500</pubDate>
+				
+				<guid isPermaLink="true">https://timetable.manton.org/2024/11/07/episode-freedom.html</guid>
+				<description><![CDATA[<p>Two days after the election. Walking to the coffee shop and thinking about politics and the future of Micro.blog.</p>
+<p><audio controls="controls" src="https://cdn.uploads.micro.blog/4100/2024/timetable-133.mp3" preload="metadata"></audio></p>
+<p><a href="https://timetable.manton.org/transcripts/2024/11/07/1623.html" class="transcript_link">Transcript</a></p>
+]]></description>
+				
+					
+						<enclosure url="https://timetable.manton.org/uploads/2024/timetable-133.mp3" type="audio/mpeg" length="9203322"></enclosure>
+						<itunes:duration>418</itunes:duration>
+					
+				
+			</item>
+		
+	</channel>
+</rss>

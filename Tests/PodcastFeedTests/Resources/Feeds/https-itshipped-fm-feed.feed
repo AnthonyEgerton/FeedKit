@@ -1,0 +1,1579 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+
+    <channel>
+        <title>It Shipped That Way</title>
+
+        <link>https://www.itshipped.fm/</link>
+
+        <itunes:explicit>false</itunes:explicit>
+
+        <language>en</language>
+
+        <copyright>&#xA9; Steamclock Software</copyright>
+
+        <itunes:subtitle>Lessons learned leading and building great products.</itunes:subtitle>
+
+        <itunes:author>Steamclock Software</itunes:author>
+
+        <itunes:keywords>technology, mobile apps, product, software, career, design, development</itunes:keywords>
+
+        <itunes:summary>An interview series featuring product leaders in tech about the lessons they've learned building great products and teams. Hosted by Allen Pike, new episodes every 3 weeks. Supported by Steamclock Software and Forestwalk Labs.</itunes:summary>
+
+        <description>An interview series featuring product leaders in tech about the lessons they've learned building great products and teams. Hosted by Allen Pike, new episodes every 3 weeks. Supported by Steamclock Software and Forestwalk Labs.</description>
+
+        <itunes:owner>
+            <itunes:name>Steamclock Software</itunes:name>
+            <itunes:email>istw@steamclock.com</itunes:email>
+        </itunes:owner>
+
+        <itunes:image href="https://www.itshipped.fm/img/header.jpg" />
+
+        <itunes:category text="Arts">
+            <itunes:category text="Design" />
+        </itunes:category>
+
+        <itunes:category text="Technology">
+        </itunes:category>
+
+        <itunes:category text="Business">
+        <itunes:category text="Marketing">
+        </itunes:category>
+        </itunes:category>
+
+        <itunes:new-feed-url>https://www.itshipped.fm/feed/</itunes:new-feed-url>
+
+        
+
+        <item>
+
+            <title>Winning is Fun, with Jane App Co-founder Trevor Johnston</title>
+
+            <itunes:title>Winning is Fun, with Jane App Co-founder Trevor Johnston</itunes:title>
+
+            <itunes:episode>33</itunes:episode>
+
+            <itunes:author>Steamclock Software</itunes:author>
+
+            <itunes:subtitle>Winning is Fun, with Jane App Co-founder Trevor Johnston - It Shipped That Way</itunes:subtitle>
+
+            <itunes:summary>Jane App Co-Founder &amp; Co-CEO Trevor Johnston shares lessons from building a vertical SaaS that now serves hundreds of thousands of clinicians worldwide. We discuss the geometric power of referrals, obsessing over churn, turning your customers into your salespeople, scaling product engineering past Dunbar’s number, transcending a Rails monolith, and finding the fun in 6 hours of Zoom meetings.</itunes:summary>
+
+            <description>
+                <![CDATA[Jane App Co-Founder &amp; Co-CEO Trevor Johnston shares lessons from building a vertical SaaS that now serves hundreds of thousands of clinicians worldwide. We discuss the geometric power of referrals, obsessing over churn, turning your customers into your salespeople, scaling product engineering past Dunbar’s number, transcending a Rails monolith, and finding the fun in 6 hours of Zoom meetings.&lt;ul&gt;
+  &lt;li&gt;&lt;a href=&quot;https://jane.app&quot;&gt;Jane App&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+                Have feedback for the show? Send an email or message to <a href="https://allenpike.com/contact/">Allen</a> any time. 
+                It Shipped That Way is supported by <a href="https://steamclock.com">Steamclock Software</a> and <a href="https://forestwalk.ai">Forestwalk Labs</a>.
+                ]]> 
+
+            </description>
+
+            <itunes:image href="https://www.itshipped.fm//img/show-art/episode_33.jpg" />
+
+            <link>https://www.itshipped.fm/episodes/33</link>
+
+            <enclosure url="https://pinecast.com/listen/a6bafa51-5b8c-4742-acb3-41c574be14cc.mp3" length="37344836" type="audio/mpeg" />
+
+            <guid>https://www.itshipped.fm/episodes/33</guid>
+
+            <pubDate>Thu, 24 Oct 2024 18:00:00 GMT</pubDate>
+
+            <itunes:duration>00:51:52</itunes:duration>
+
+            <itunes:explicit>false</itunes:explicit>
+
+            <itunes:keywords></itunes:keywords>
+
+        </item>
+
+        
+
+        <item>
+
+            <title>Making Email Wonderful, with Superhuman’s Lorilyn McCue</title>
+
+            <itunes:title>Making Email Wonderful, with Superhuman’s Lorilyn McCue</itunes:title>
+
+            <itunes:episode>32</itunes:episode>
+
+            <itunes:author>Steamclock Software</itunes:author>
+
+            <itunes:subtitle>Making Email Wonderful, with Superhuman’s Lorilyn McCue - It Shipped That Way</itunes:subtitle>
+
+            <itunes:summary>Lorilyn McCue, head of AI product at Superhuman, joins to share what she’s learned building LLM-powered products. She talks about how Superhuman executes on shipping delightful software, how to pursue both attention to detail and rapid iteration, optimizing your roadmap for learning, questions that are surprisingly easy (and hard) for LLMs, evaluation and testing of AI-powered features, and ruthlessly prioritizing the user.</itunes:summary>
+
+            <description>
+                <![CDATA[Lorilyn McCue, head of AI product at Superhuman, joins to share what she’s learned building LLM-powered products. She talks about how Superhuman executes on shipping delightful software, how to pursue both attention to detail and rapid iteration, optimizing your roadmap for learning, questions that are surprisingly easy (and hard) for LLMs, evaluation and testing of AI-powered features, and ruthlessly prioritizing the user.&lt;ul&gt;
+  &lt;li&gt;The &lt;a href=&quot;https://blog.superhuman.com/&quot;&gt;Superhuman Blog&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+                Have feedback for the show? Send an email or message to <a href="https://allenpike.com/contact/">Allen</a> any time. 
+                It Shipped That Way is supported by <a href="https://steamclock.com">Steamclock Software</a> and <a href="https://forestwalk.ai">Forestwalk Labs</a>.
+                ]]> 
+
+            </description>
+
+            <itunes:image href="https://www.itshipped.fm//img/show-art/episode_32.jpg" />
+
+            <link>https://www.itshipped.fm/episodes/32</link>
+
+            <enclosure url="https://pinecast.com/listen/1b83214b-fd38-4336-ab09-a9d78ec368c6.mp3" length="33545540" type="audio/mpeg" />
+
+            <guid>https://www.itshipped.fm/episodes/32</guid>
+
+            <pubDate>Wed, 18 Sep 2024 18:00:00 GMT</pubDate>
+
+            <itunes:duration>00:46:35</itunes:duration>
+
+            <itunes:explicit>false</itunes:explicit>
+
+            <itunes:keywords></itunes:keywords>
+
+        </item>
+
+        
+
+        <item>
+
+            <title>Building What Customers Need, with Milun Tesovic</title>
+
+            <itunes:title>Building What Customers Need, with Milun Tesovic</itunes:title>
+
+            <itunes:episode>31</itunes:episode>
+
+            <itunes:author>Steamclock Software</itunes:author>
+
+            <itunes:subtitle>Building What Customers Need, with Milun Tesovic - It Shipped That Way</itunes:subtitle>
+
+            <itunes:summary>Milun Tesovic, founder of Metrolyrics, Cmd, and Gitalytics – and now Parter at Expa – shares lessons learned building startups. We talk about building the largest lyrics site in the world, turning organizational dysfunction into startup ideas, solving problems without making people change their behaviour, getting acquired by Github a month after launch, making early hires on a product team, and how to get a great domain with one weird trick.</itunes:summary>
+
+            <description>
+                <![CDATA[Milun Tesovic, founder of Metrolyrics, Cmd, and Gitalytics – and now Parter at Expa – shares lessons learned building startups. We talk about building the largest lyrics site in the world, turning organizational dysfunction into startup ideas, solving problems without making people change their behaviour, getting acquired by Github a month after launch, making early hires on a product team, and how to get a great domain with one weird trick.&lt;ul&gt;
+  &lt;li&gt;&lt;a href=&quot;https://expa.com/&quot;&gt;expa.com&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+                Have feedback for the show? Send an email or message to <a href="https://allenpike.com/contact/">Allen</a> any time. 
+                It Shipped That Way is supported by <a href="https://steamclock.com">Steamclock Software</a> and <a href="https://forestwalk.ai">Forestwalk Labs</a>.
+                ]]> 
+
+            </description>
+
+            <itunes:image href="https://www.itshipped.fm//img/show-art/episode_31.jpg" />
+
+            <link>https://www.itshipped.fm/episodes/31</link>
+
+            <enclosure url="https://pinecast.com/listen/6634178d-2ffa-4e33-a00a-dd1f7cd90bd5.mp3" length="43058485" type="audio/mpeg" />
+
+            <guid>https://www.itshipped.fm/episodes/31</guid>
+
+            <pubDate>Wed, 28 Aug 2024 18:00:00 GMT</pubDate>
+
+            <itunes:duration>00:59:48</itunes:duration>
+
+            <itunes:explicit>false</itunes:explicit>
+
+            <itunes:keywords></itunes:keywords>
+
+        </item>
+
+        
+
+        <item>
+
+            <title>Solving Impossible Problems, with The Browser Company’s Dolapo Falola</title>
+
+            <itunes:title>Solving Impossible Problems, with The Browser Company’s Dolapo Falola</itunes:title>
+
+            <itunes:episode>30</itunes:episode>
+
+            <itunes:author>Steamclock Software</itunes:author>
+
+            <itunes:subtitle>Solving Impossible Problems, with The Browser Company’s Dolapo Falola - It Shipped That Way</itunes:subtitle>
+
+            <itunes:summary>The Browser Company’s Head Of Engineering, Dolapo Falola, shares lessons from Google, Facebook, and Slack, and how they’ve informed his leadership of the team building Arc. He shares about the rush to launch Stories at Meta, reinventing the browser with Arc, finding work that energizes people vs. finding people energized by the work, “working out loud” for velocity, the challenge of bringing Arc to Windows, rewarding complexity vs. business impact, and playing the long game to hire exceptional talent.</itunes:summary>
+
+            <description>
+                <![CDATA[The Browser Company’s Head Of Engineering, Dolapo Falola, shares lessons from Google, Facebook, and Slack, and how they’ve informed his leadership of the team building Arc. He shares about the rush to launch Stories at Meta, reinventing the browser with Arc, finding work that energizes people vs. finding people energized by the work, “working out loud” for velocity, the challenge of bringing Arc to Windows, rewarding complexity vs. business impact, and playing the long game to hire exceptional talent.&lt;ul&gt;
+  &lt;li&gt;&lt;a href=&quot;https://dolapo.io/&quot;&gt;dolapo.io&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://arc.net/&quot;&gt;The Arc Browser&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+                Have feedback for the show? Send an email or message to <a href="https://allenpike.com/contact/">Allen</a> any time. 
+                It Shipped That Way is supported by <a href="https://steamclock.com">Steamclock Software</a> and <a href="https://forestwalk.ai">Forestwalk Labs</a>.
+                ]]> 
+
+            </description>
+
+            <itunes:image href="https://www.itshipped.fm//img/show-art/episode_30.jpg" />
+
+            <link>https://www.itshipped.fm/episodes/30</link>
+
+            <enclosure url="https://pinecast.com/listen/1677fff0-cebc-46f6-9a04-9ce2244f5d31.mp3" length="32450581" type="audio/mpeg" />
+
+            <guid>https://www.itshipped.fm/episodes/30</guid>
+
+            <pubDate>Wed, 17 Jul 2024 18:00:00 GMT</pubDate>
+
+            <itunes:duration>00:45:04</itunes:duration>
+
+            <itunes:explicit>false</itunes:explicit>
+
+            <itunes:keywords></itunes:keywords>
+
+        </item>
+
+        
+
+        <item>
+
+            <title>Scaling Teams and Yourself, with Cate Huston</title>
+
+            <itunes:title>Scaling Teams and Yourself, with Cate Huston</itunes:title>
+
+            <itunes:episode>29</itunes:episode>
+
+            <itunes:author>Steamclock Software</itunes:author>
+
+            <itunes:subtitle>Scaling Teams and Yourself, with Cate Huston - It Shipped That Way</itunes:subtitle>
+
+            <itunes:summary>Cate Huston joins to talk about her new book, The Engineering Leader. She shares why she wrote a book, leadership problems endemic to fast-growing organizations, why career growth is more than promotions, coachability, levelling up your hiring pipeline, how hiring “bars” can go wrong, and why energy management matters more than time management.</itunes:summary>
+
+            <description>
+                <![CDATA[Cate Huston joins to talk about her new book, The Engineering Leader. She shares why she wrote a book, leadership problems endemic to fast-growing organizations, why career growth is more than promotions, coachability, levelling up your hiring pipeline, how hiring “bars” can go wrong, and why energy management matters more than time management.&lt;ul&gt;
+  &lt;li&gt;&lt;a href=&quot;https://www.itshipped.fm/episodes/4&quot;&gt;It Shipped Ep. 4 with Cate Huston&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;Cate’s new book, &lt;a href=&quot;https://www.oreilly.com/library/view/the-engineering-leader/9781098154059/&quot;&gt;The Engineering Leader&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;http://cate.blog&quot;&gt;cate.blog&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+                Have feedback for the show? Send an email or message to <a href="https://allenpike.com/contact/">Allen</a> any time. 
+                It Shipped That Way is supported by <a href="https://steamclock.com">Steamclock Software</a> and <a href="https://forestwalk.ai">Forestwalk Labs</a>.
+                ]]> 
+
+            </description>
+
+            <itunes:image href="https://www.itshipped.fm//img/show-art/episode_29.jpg" />
+
+            <link>https://www.itshipped.fm/episodes/29</link>
+
+            <enclosure url="https://pinecast.com/listen/b8bd26e2-9e0a-4226-90ca-6c66b6d765ce.mp3" length="45242677" type="audio/mpeg" />
+
+            <guid>https://www.itshipped.fm/episodes/29</guid>
+
+            <pubDate>Wed, 12 Jun 2024 18:00:00 GMT</pubDate>
+
+            <itunes:duration>01:02:50</itunes:duration>
+
+            <itunes:explicit>false</itunes:explicit>
+
+            <itunes:keywords></itunes:keywords>
+
+        </item>
+
+        
+
+        <item>
+
+            <title>Building Slack, with Johnny Rodgers</title>
+
+            <itunes:title>Building Slack, with Johnny Rodgers</itunes:title>
+
+            <itunes:episode>28</itunes:episode>
+
+            <itunes:author>Steamclock Software</itunes:author>
+
+            <itunes:subtitle>Building Slack, with Johnny Rodgers - It Shipped That Way</itunes:subtitle>
+
+            <itunes:summary>Johnny Rodgers, one of Slack’s founding engineers, shares stories and lessons from building Slack. He shares Slack’s origin, the art of extreme responsiveness to customer feedback, how features like threads and reacji came together, Slack’s positioning and north star, product-led growth as a path to building startups, and how to have an outsized impact in a scaling organization.</itunes:summary>
+
+            <description>
+                <![CDATA[Johnny Rodgers, one of Slack’s founding engineers, shares stories and lessons from building Slack. He shares Slack’s origin, the art of extreme responsiveness to customer feedback, how features like threads and reacji came together, Slack’s positioning and north star, product-led growth as a path to building startups, and how to have an outsized impact in a scaling organization.&lt;ul&gt;
+  &lt;li&gt;&lt;a href=&quot;https://johnnyrodgers.is/&quot;&gt;johnnyrodgers.is&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://buildingslack.com/&quot;&gt;buildingslack.com&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+                Have feedback for the show? Send an email or message to <a href="https://allenpike.com/contact/">Allen</a> any time. 
+                It Shipped That Way is supported by <a href="https://steamclock.com">Steamclock Software</a> and <a href="https://forestwalk.ai">Forestwalk Labs</a>.
+                ]]> 
+
+            </description>
+
+            <itunes:image href="https://www.itshipped.fm//img/show-art/episode_28.jpg" />
+
+            <link>https://www.itshipped.fm/episodes/28</link>
+
+            <enclosure url="https://pinecast.com/listen/918d5581-967e-4e4c-a16f-4fa4402899d7.mp3" length="40389589" type="audio/mpeg" />
+
+            <guid>https://www.itshipped.fm/episodes/28</guid>
+
+            <pubDate>Wed, 22 May 2024 18:00:00 GMT</pubDate>
+
+            <itunes:duration>00:56:06</itunes:duration>
+
+            <itunes:explicit>false</itunes:explicit>
+
+            <itunes:keywords></itunes:keywords>
+
+        </item>
+
+        
+
+        <item>
+
+            <title>Continuous Discovery Habits, with Teresa Torres</title>
+
+            <itunes:title>Continuous Discovery Habits, with Teresa Torres</itunes:title>
+
+            <itunes:episode>27</itunes:episode>
+
+            <itunes:author>Steamclock Software</itunes:author>
+
+            <itunes:subtitle>Continuous Discovery Habits, with Teresa Torres - It Shipped That Way</itunes:subtitle>
+
+            <itunes:summary>Teresa Torres, author of Continuous Discovery Habits, joins to share lessons from her popular and acclaimed book. We talk about the benefits of constantly talking to customers, why it can be worth seeking delight rather than strictly building products in terms of problems, how to avoid choosing perverse outcomes and metrics, and how to get the truth from customers – despite their aspirational overconfidence.</itunes:summary>
+
+            <description>
+                <![CDATA[Teresa Torres, author of Continuous Discovery Habits, joins to share lessons from her popular and acclaimed book. We talk about the benefits of constantly talking to customers, why it can be worth seeking delight rather than strictly building products in terms of problems, how to avoid choosing perverse outcomes and metrics, and how to get the truth from customers – despite their aspirational overconfidence.&lt;ul&gt;
+  &lt;li&gt;&lt;a href=&quot;https://www.producttalk.org/&quot;&gt;ProductTalk.org&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://www.linkedin.com/in/teresatorres/&quot;&gt;Teresa on LinkedIn&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+                Have feedback for the show? Send an email or message to <a href="https://allenpike.com/contact/">Allen</a> any time. 
+                It Shipped That Way is supported by <a href="https://steamclock.com">Steamclock Software</a> and <a href="https://forestwalk.ai">Forestwalk Labs</a>.
+                ]]> 
+
+            </description>
+
+            <itunes:image href="https://www.itshipped.fm//img/show-art/episode_27.jpg" />
+
+            <link>https://www.itshipped.fm/episodes/27</link>
+
+            <enclosure url="https://pinecast.com/listen/9b8a4585-0f33-4849-ba3c-38e284c4c419.mp3" length="40046293" type="audio/mpeg" />
+
+            <guid>https://www.itshipped.fm/episodes/27</guid>
+
+            <pubDate>Wed, 01 May 2024 18:00:00 GMT</pubDate>
+
+            <itunes:duration>00:55:37</itunes:duration>
+
+            <itunes:explicit>false</itunes:explicit>
+
+            <itunes:keywords></itunes:keywords>
+
+        </item>
+
+        
+
+        <item>
+
+            <title>The Problems Get Squishier, with Luke Hutscal</title>
+
+            <itunes:title>The Problems Get Squishier, with Luke Hutscal</itunes:title>
+
+            <itunes:episode>26</itunes:episode>
+
+            <itunes:author>Steamclock Software</itunes:author>
+
+            <itunes:subtitle>The Problems Get Squishier, with Luke Hutscal - It Shipped That Way</itunes:subtitle>
+
+            <itunes:summary>Luke Hutscal, Principal Engineer at Clio – formerly of Shopify and Testflight – joins to talk about finding ways to learn rapidly, the downsides of a mercenary mindset, spending time with people who intimidate you, building a coaching village, making wrong things look wrong, choosing boring technology, resume-driven development, and putting in the reps to get great at hiring.</itunes:summary>
+
+            <description>
+                <![CDATA[Luke Hutscal, Principal Engineer at Clio – formerly of Shopify and Testflight – joins to talk about finding ways to learn rapidly, the downsides of a mercenary mindset, spending time with people who intimidate you, building a coaching village, making wrong things look wrong, choosing boring technology, resume-driven development, and putting in the reps to get great at hiring.&lt;ul&gt;
+  &lt;li&gt;&lt;a href=&quot;http://lukehutscal.com/&quot;&gt;Luke Hutscal&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://mcfunley.com/choose-boring-technology&quot;&gt;Choose boring technology&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+                Have feedback for the show? Send an email or message to <a href="https://allenpike.com/contact/">Allen</a> any time. 
+                It Shipped That Way is supported by <a href="https://steamclock.com">Steamclock Software</a> and <a href="https://forestwalk.ai">Forestwalk Labs</a>.
+                ]]> 
+
+            </description>
+
+            <itunes:image href="https://www.itshipped.fm//img/show-art/episode_26.jpg" />
+
+            <link>https://www.itshipped.fm/episodes/26</link>
+
+            <enclosure url="https://pinecast.com/listen/ba7ef5c3-26e5-4c66-acec-ce8202fc8d21.mp3" length="40596085" type="audio/mpeg" />
+
+            <guid>https://www.itshipped.fm/episodes/26</guid>
+
+            <pubDate>Wed, 10 Apr 2024 18:00:00 GMT</pubDate>
+
+            <itunes:duration>00:56:23</itunes:duration>
+
+            <itunes:explicit>false</itunes:explicit>
+
+            <itunes:keywords></itunes:keywords>
+
+        </item>
+
+        
+
+        <item>
+
+            <title>Focusing on the Right Things, with Durable Founder James Clift</title>
+
+            <itunes:title>Focusing on the Right Things, with Durable Founder James Clift</itunes:title>
+
+            <itunes:episode>25</itunes:episode>
+
+            <itunes:author>Steamclock Software</itunes:author>
+
+            <itunes:subtitle>Focusing on the Right Things, with Durable Founder James Clift - It Shipped That Way</itunes:subtitle>
+
+            <itunes:summary>James Clift, Founder and CEO of Durable and VisualCV, joins us to talk about helping folks build great businesses, staying long-term optimistic yet short-term pessimistic, choosing between exciting ideas vs. clearly profitable ones, the distraction of “fake work”, getting good at rapidly trying and killing ideas, lessons learned from two years of building on LLMs, and the longevity of non-chat workflows.</itunes:summary>
+
+            <description>
+                <![CDATA[James Clift, Founder and CEO of Durable and VisualCV, joins us to talk about helping folks build great businesses, staying long-term optimistic yet short-term pessimistic, choosing between exciting ideas vs. clearly profitable ones, the distraction of “fake work”, getting good at rapidly trying and killing ideas, lessons learned from two years of building on LLMs, and the longevity of non-chat workflows.&lt;ul&gt;
+  &lt;li&gt;&lt;a href=&quot;https://twitter.com/jamesclift&quot;&gt;@jamesclift on Twitter&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://durable.co/&quot;&gt;Durable&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+                Have feedback for the show? Send an email or message to <a href="https://allenpike.com/contact/">Allen</a> any time. 
+                It Shipped That Way is supported by <a href="https://steamclock.com">Steamclock Software</a> and <a href="https://forestwalk.ai">Forestwalk Labs</a>.
+                ]]> 
+
+            </description>
+
+            <itunes:image href="https://www.itshipped.fm//img/show-art/episode_25.jpg" />
+
+            <link>https://www.itshipped.fm/episodes/25</link>
+
+            <enclosure url="https://pinecast.com/listen/f7704b94-da03-45c7-be8d-14f28154af62.mp3" length="38078660" type="audio/mpeg" />
+
+            <guid>https://www.itshipped.fm/episodes/25</guid>
+
+            <pubDate>Wed, 20 Mar 2024 18:00:00 GMT</pubDate>
+
+            <itunes:duration>00:52:53</itunes:duration>
+
+            <itunes:explicit>false</itunes:explicit>
+
+            <itunes:keywords></itunes:keywords>
+
+        </item>
+
+        
+
+        <item>
+
+            <title>The Frontier of Developer Tooling, with GitKraken CTO Eric Amodio</title>
+
+            <itunes:title>The Frontier of Developer Tooling, with GitKraken CTO Eric Amodio</itunes:title>
+
+            <itunes:episode>24</itunes:episode>
+
+            <itunes:author>Steamclock Software</itunes:author>
+
+            <itunes:subtitle>The Frontier of Developer Tooling, with GitKraken CTO Eric Amodio - It Shipped That Way</itunes:subtitle>
+
+            <itunes:summary>Eric Amodio, creator of GitLens, GitKraken CTO, and former Principal Engineer on VS Code, joins us to talk about founding products by scratching your own itch, building GitLens from an idea to tens of millions of users, the audacity of charging for software, the origins of github.dev and Copilot at Microsoft, LLMs as a new layer of abstraction for developers, and how GitKraken is helping engineers understand large codebases faster.</itunes:summary>
+
+            <description>
+                <![CDATA[Eric Amodio, creator of GitLens, GitKraken CTO, and former Principal Engineer on VS Code, joins us to talk about founding products by scratching your own itch, building GitLens from an idea to tens of millions of users, the audacity of charging for software, the origins of github.dev and Copilot at Microsoft, LLMs as a new layer of abstraction for developers, and how GitKraken is helping engineers understand large codebases faster.&lt;ul&gt;
+  &lt;li&gt;&lt;a href=&quot;https://www.gitkraken.com/&quot;&gt;GitKraken&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens&quot;&gt;GitLens&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+                Have feedback for the show? Send an email or message to <a href="https://allenpike.com/contact/">Allen</a> any time. 
+                It Shipped That Way is supported by <a href="https://steamclock.com">Steamclock Software</a> and <a href="https://forestwalk.ai">Forestwalk Labs</a>.
+                ]]> 
+
+            </description>
+
+            <itunes:image href="https://www.itshipped.fm//img/show-art/episode_24.jpg" />
+
+            <link>https://www.itshipped.fm/episodes/24</link>
+
+            <enclosure url="https://pinecast.com/listen/287c30d5-3554-468c-8a70-e8443a296c65.mp3" length="36469909" type="audio/mpeg" />
+
+            <guid>https://www.itshipped.fm/episodes/24</guid>
+
+            <pubDate>Wed, 28 Feb 2024 18:00:00 GMT</pubDate>
+
+            <itunes:duration>00:50:39</itunes:duration>
+
+            <itunes:explicit>false</itunes:explicit>
+
+            <itunes:keywords></itunes:keywords>
+
+        </item>
+
+        
+
+        <item>
+
+            <title>Building and Funding Growth Teams, with Panobi CEO Merci Grace</title>
+
+            <itunes:title>Building and Funding Growth Teams, with Panobi CEO Merci Grace</itunes:title>
+
+            <itunes:episode>23</itunes:episode>
+
+            <itunes:author>Steamclock Software</itunes:author>
+
+            <itunes:subtitle>Building and Funding Growth Teams, with Panobi CEO Merci Grace - It Shipped That Way</itunes:subtitle>
+
+            <itunes:summary>Merci Grace, CEO and co-founder of Panobi, and former partner at Lightspeed Ventures and first Head of Growth at Slack, shares lessons about growth as a discipline, pitfalls of fundraising and her “Marauder’s Map” to raising capital, best practices for starting and scaling growth teams, and her vision for making metrics and growth tooling far better.</itunes:summary>
+
+            <description>
+                <![CDATA[Merci Grace, CEO and co-founder of Panobi, and former partner at Lightspeed Ventures and first Head of Growth at Slack, shares lessons about growth as a discipline, pitfalls of fundraising and her “Marauder’s Map” to raising capital, best practices for starting and scaling growth teams, and her vision for making metrics and growth tooling far better.&lt;ul&gt;
+  &lt;li&gt;&lt;a href=&quot;https://panobi.com/&quot;&gt;Panobi&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+                Have feedback for the show? Send an email or message to <a href="https://allenpike.com/contact/">Allen</a> any time. 
+                It Shipped That Way is supported by <a href="https://steamclock.com">Steamclock Software</a> and <a href="https://forestwalk.ai">Forestwalk Labs</a>.
+                ]]> 
+
+            </description>
+
+            <itunes:image href="https://www.itshipped.fm//img/show-art/episode_23.jpg" />
+
+            <link>https://www.itshipped.fm/episodes/23</link>
+
+            <enclosure url="https://pinecast.com/listen/17583d83-4d19-4227-a238-ac682b006181.mp3" length="40514581" type="audio/mpeg" />
+
+            <guid>https://www.itshipped.fm/episodes/23</guid>
+
+            <pubDate>Wed, 07 Feb 2024 18:00:00 GMT</pubDate>
+
+            <itunes:duration>00:56:16</itunes:duration>
+
+            <itunes:explicit>false</itunes:explicit>
+
+            <itunes:keywords></itunes:keywords>
+
+        </item>
+
+        
+
+        <item>
+
+            <title>Winning with Boring Competence, with Ian Crosby</title>
+
+            <itunes:title>Winning with Boring Competence, with Ian Crosby</itunes:title>
+
+            <itunes:episode>22</itunes:episode>
+
+            <itunes:author>Steamclock Software</itunes:author>
+
+            <itunes:subtitle>Winning with Boring Competence, with Ian Crosby - It Shipped That Way</itunes:subtitle>
+
+            <itunes:summary>Ian Crosby, founding CEO of Bench and now Teal, talks building Bench from zero to hundreds, how vertical SaaS is transforming SMB startups, what it really takes to become highly profitable, why Teal hires for “boring competence”, paying highly for top talent, the psychology of firing, and the limits of culture docs.</itunes:summary>
+
+            <description>
+                <![CDATA[Ian Crosby, founding CEO of Bench and now Teal, talks building Bench from zero to hundreds, how vertical SaaS is transforming SMB startups, what it really takes to become highly profitable, why Teal hires for “boring competence”, paying highly for top talent, the psychology of firing, and the limits of culture docs.&lt;ul&gt;
+  &lt;li&gt;&lt;a href=&quot;https://teal.dev/&quot;&gt;teal.dev&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://www.linkedin.com/in/iwcrosby/&quot;&gt;Ian Crosby on LinkedIn&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+                Have feedback for the show? Send an email or message to <a href="https://allenpike.com/contact/">Allen</a> any time. 
+                It Shipped That Way is supported by <a href="https://steamclock.com">Steamclock Software</a> and <a href="https://forestwalk.ai">Forestwalk Labs</a>.
+                ]]> 
+
+            </description>
+
+            <itunes:image href="https://www.itshipped.fm//img/show-art/episode_22.jpg" />
+
+            <link>https://www.itshipped.fm/episodes/22</link>
+
+            <enclosure url="https://pinecast.com/listen/af7a3293-b151-44d0-931d-d53cb14ca24f.mp3" length="43691282" type="audio/mpeg" />
+
+            <guid>https://www.itshipped.fm/episodes/22</guid>
+
+            <pubDate>Wed, 17 Jan 2024 18:00:00 GMT</pubDate>
+
+            <itunes:duration>01:00:41</itunes:duration>
+
+            <itunes:explicit>false</itunes:explicit>
+
+            <itunes:keywords></itunes:keywords>
+
+        </item>
+
+        
+
+        <item>
+
+            <title>A Way Better Mousetrap, with Quilt founder Paul Lambert</title>
+
+            <itunes:title>A Way Better Mousetrap, with Quilt founder Paul Lambert</itunes:title>
+
+            <itunes:episode>21</itunes:episode>
+
+            <itunes:author>Steamclock Software</itunes:author>
+
+            <itunes:subtitle>A Way Better Mousetrap, with Quilt founder Paul Lambert - It Shipped That Way</itunes:subtitle>
+
+            <itunes:summary>Paul Lambert, CEO and founder of Quilt and former Director at Google’s Area 120, joins Allen to talk society-scale problems, why searching for product-market fit is overrated, the power of building a better mousetrap, why the “internal incubator” model usually fails, how modern hardware startups iterate rapidly, and why different cities lend themselves to different startups.</itunes:summary>
+
+            <description>
+                <![CDATA[Paul Lambert, CEO and founder of Quilt and former Director at Google’s Area 120, joins Allen to talk society-scale problems, why searching for product-market fit is overrated, the power of building a better mousetrap, why the “internal incubator” model usually fails, how modern hardware startups iterate rapidly, and why different cities lend themselves to different startups.&lt;ul&gt;
+  &lt;li&gt;&lt;a href=&quot;https://www.quilt.com/&quot;&gt;Quilt&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://medium.com/@prlambert/four-rules-for-starting-a-startup-7f54d2e0e20c#.uc86i65bb&quot;&gt;Paul’s Four Rules for Starting a Startup&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://www.linkedin.com/in/paulrolandlambert/&quot;&gt;Paul Lambert&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+                Have feedback for the show? Send an email or message to <a href="https://allenpike.com/contact/">Allen</a> any time. 
+                It Shipped That Way is supported by <a href="https://steamclock.com">Steamclock Software</a> and <a href="https://forestwalk.ai">Forestwalk Labs</a>.
+                ]]> 
+
+            </description>
+
+            <itunes:image href="https://www.itshipped.fm//img/show-art/episode_21.jpg" />
+
+            <link>https://www.itshipped.fm/episodes/21</link>
+
+            <enclosure url="https://pinecast.com/listen/e95d00da-9266-42b7-8286-52749d4463f6.mp3" length="37939349" type="audio/mpeg" />
+
+            <guid>https://www.itshipped.fm/episodes/21</guid>
+
+            <pubDate>Wed, 27 Dec 2023 18:00:00 GMT</pubDate>
+
+            <itunes:duration>00:52:41</itunes:duration>
+
+            <itunes:explicit>false</itunes:explicit>
+
+            <itunes:keywords></itunes:keywords>
+
+        </item>
+
+        
+
+        <item>
+
+            <title>Doing Something Hard, with Unblocked Founder Dennis Pilarinos</title>
+
+            <itunes:title>Doing Something Hard, with Unblocked Founder Dennis Pilarinos</itunes:title>
+
+            <itunes:episode>20</itunes:episode>
+
+            <itunes:author>Steamclock Software</itunes:author>
+
+            <itunes:subtitle>Doing Something Hard, with Unblocked Founder Dennis Pilarinos - It Shipped That Way</itunes:subtitle>
+
+            <itunes:summary>Dennis Pilarinos, founder of Buddybuild and now Unblocked (and former Director at Microsoft, Amazon, and Apple) shares what he’s learned about product leadership. We talk about why you should build a product that is hard, how providing support is key to product culture, staying deeply curious about what’s not working, cutting down recurring meetings, and how startups with distribution outcompete the giants.</itunes:summary>
+
+            <description>
+                <![CDATA[Dennis Pilarinos, founder of Buddybuild and now Unblocked (and former Director at Microsoft, Amazon, and Apple) shares what he’s learned about product leadership. We talk about why you should build a product that is hard, how providing support is key to product culture, staying deeply curious about what’s not working, cutting down recurring meetings, and how startups with distribution outcompete the giants.&lt;ul&gt;
+  &lt;li&gt;&lt;a href=&quot;https://twitter.com/dennispilarinos&quot;&gt;Dennis on Twitter&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;Get &lt;a href=&quot;https://getunblocked.com/&quot;&gt;Unblocked&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+                Have feedback for the show? Send an email or message to <a href="https://allenpike.com/contact/">Allen</a> any time. 
+                It Shipped That Way is supported by <a href="https://steamclock.com">Steamclock Software</a> and <a href="https://forestwalk.ai">Forestwalk Labs</a>.
+                ]]> 
+
+            </description>
+
+            <itunes:image href="https://www.itshipped.fm//img/show-art/episode_20.jpg" />
+
+            <link>https://www.itshipped.fm/episodes/20</link>
+
+            <enclosure url="https://pinecast.com/listen/2d872173-4c44-4877-b90a-0d8c31d91a29.mp3" length="31911653" type="audio/mpeg" />
+
+            <guid>https://www.itshipped.fm/episodes/20</guid>
+
+            <pubDate>Wed, 06 Dec 2023 18:00:00 GMT</pubDate>
+
+            <itunes:duration>00:44:19</itunes:duration>
+
+            <itunes:explicit>false</itunes:explicit>
+
+            <itunes:keywords></itunes:keywords>
+
+        </item>
+
+        
+
+        <item>
+
+            <title>The Culture You Want to Build, with Charity Majors</title>
+
+            <itunes:title>The Culture You Want to Build, with Charity Majors</itunes:title>
+
+            <itunes:episode>19</itunes:episode>
+
+            <itunes:author>Steamclock Software</itunes:author>
+
+            <itunes:subtitle>The Culture You Want to Build, with Charity Majors - It Shipped That Way</itunes:subtitle>
+
+            <itunes:summary>Honeycomb.io co-founder and CTO Charity Majors joins Allen to share what she’s learned growing Honeycomb from idea to 170-person distributed company, including what goes into being a good manager beyond supporting your reports, how to build a team that feels supportive and safe while still keeping boundaries and limits, systems thinking for teams and cultures, the difference between generic company values and ones that take a stand, and why having a healthy culture is more important than having a novel one.</itunes:summary>
+
+            <description>
+                <![CDATA[Honeycomb.io co-founder and CTO Charity Majors joins Allen to share what she’s learned growing Honeycomb from idea to 170-person distributed company, including what goes into being a good manager beyond supporting your reports, how to build a team that feels supportive and safe while still keeping boundaries and limits, systems thinking for teams and cultures, the difference between generic company values and ones that take a stand, and why having a healthy culture is more important than having a novel one.&lt;ul&gt;
+  &lt;li&gt;Charity’s blog, &lt;a href=&quot;https://charity.wtf/&quot;&gt;charity.wtf&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;The &lt;a href=&quot;https://www.honeycomb.io/blog&quot;&gt;Honeycomb.io engineering blog&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;Emily Nakashima on the Honeycomb blog: &lt;a href=&quot;https://www.honeycomb.io/blog/becoming-vp-of-engineering-pt1&quot;&gt;On Becoming a VP of Engineering&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+                Have feedback for the show? Send an email or message to <a href="https://allenpike.com/contact/">Allen</a> any time. 
+                It Shipped That Way is supported by <a href="https://steamclock.com">Steamclock Software</a> and <a href="https://forestwalk.ai">Forestwalk Labs</a>.
+                ]]> 
+
+            </description>
+
+            <itunes:image href="https://www.itshipped.fm//img/show-art/episode_19.jpg" />
+
+            <link>https://www.itshipped.fm/episodes/19</link>
+
+            <enclosure url="https://pinecast.com/listen/cbd5245e-208c-489e-8f9f-c740d2d449bf.mp3" length="45358889" type="audio/mpeg" />
+
+            <guid>https://www.itshipped.fm/episodes/19</guid>
+
+            <pubDate>Wed, 15 Nov 2023 18:00:00 GMT</pubDate>
+
+            <itunes:duration>01:02:59</itunes:duration>
+
+            <itunes:explicit>true</itunes:explicit>
+
+            <itunes:keywords></itunes:keywords>
+
+        </item>
+
+        
+
+        <item>
+
+            <title>Building Great Experiences Using LLMs, with David Hariri</title>
+
+            <itunes:title>Building Great Experiences Using LLMs, with David Hariri</itunes:title>
+
+            <itunes:episode>18</itunes:episode>
+
+            <itunes:author>Steamclock Software</itunes:author>
+
+            <itunes:subtitle>Building Great Experiences Using LLMs, with David Hariri - It Shipped That Way</itunes:subtitle>
+
+            <itunes:summary>Ada co-founder David Hariri joins Allen to talk about an audacious product discovery process that kicked off a 250-employee startup, limitations of hand-scripted workflows, strengths and weaknesses of LLM techniques like code execution, RAG, and function calling, and how support automation may create whole new business models.</itunes:summary>
+
+            <description>
+                <![CDATA[Ada co-founder David Hariri joins Allen to talk about an audacious product discovery process that kicked off a 250-employee startup, limitations of hand-scripted workflows, strengths and weaknesses of LLM techniques like code execution, RAG, and function calling, and how support automation may create whole new business models.&lt;ul&gt;
+  &lt;li&gt;&lt;a href=&quot;https://www.ada.cx/&quot;&gt;Ada Support&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://dhariri.com/&quot;&gt;David Hariri&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+                Have feedback for the show? Send an email or message to <a href="https://allenpike.com/contact/">Allen</a> any time. 
+                It Shipped That Way is supported by <a href="https://steamclock.com">Steamclock Software</a> and <a href="https://forestwalk.ai">Forestwalk Labs</a>.
+                ]]> 
+
+            </description>
+
+            <itunes:image href="https://www.itshipped.fm//img/show-art/episode_18.jpg" />
+
+            <link>https://www.itshipped.fm/episodes/18</link>
+
+            <enclosure url="https://pinecast.com/listen/a2df5577-6c7d-4ec2-a459-bb5097aa5613.mp3" length="42371837" type="audio/mpeg" />
+
+            <guid>https://www.itshipped.fm/episodes/18</guid>
+
+            <pubDate>Wed, 25 Oct 2023 18:00:00 GMT</pubDate>
+
+            <itunes:duration>00:58:51</itunes:duration>
+
+            <itunes:explicit>false</itunes:explicit>
+
+            <itunes:keywords></itunes:keywords>
+
+        </item>
+
+        
+
+        <item>
+
+            <title>The Puzzle of Engineering Leadership, with Michael Lopp</title>
+
+            <itunes:title>The Puzzle of Engineering Leadership, with Michael Lopp</itunes:title>
+
+            <itunes:episode>17</itunes:episode>
+
+            <itunes:author>Steamclock Software</itunes:author>
+
+            <itunes:subtitle>The Puzzle of Engineering Leadership, with Michael Lopp - It Shipped That Way</itunes:subtitle>
+
+            <itunes:summary>Michael Lopp, aka Rands, joins Allen to talk about the fundamental need for growth, finding your team’s core motivations, the value of writing for developing clear thinking, the joys and perils of writing a book, the art of a compelling presentation, habits for editing and refining writing, and fostering clarity of responsibility – and curiosity – on your team.</itunes:summary>
+
+            <description>
+                <![CDATA[Michael Lopp, aka Rands, joins Allen to talk about the fundamental need for growth, finding your team’s core motivations, the value of writing for developing clear thinking, the joys and perils of writing a book, the art of a compelling presentation, habits for editing and refining writing, and fostering clarity of responsibility – and curiosity – on your team.&lt;ul&gt;
+  &lt;li&gt;&lt;a href=&quot;https://randsinrepose.com/&quot;&gt;Rands in Repose&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://randsinrepose.com/the-important-thing/&quot;&gt;The Important Thing&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://randsinrepose.com/welcome-to-rands-leadership-slack/&quot;&gt;Rands Leadership Slack&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://www.oreilly.com/library/view/the-software-developers/9781098116668/&quot;&gt;The Software Developer’s Career Handbook&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+                Have feedback for the show? Send an email or message to <a href="https://allenpike.com/contact/">Allen</a> any time. 
+                It Shipped That Way is supported by <a href="https://steamclock.com">Steamclock Software</a> and <a href="https://forestwalk.ai">Forestwalk Labs</a>.
+                ]]> 
+
+            </description>
+
+            <itunes:image href="https://www.itshipped.fm//img/show-art/episode_17.jpg" />
+
+            <link>https://www.itshipped.fm/episodes/17</link>
+
+            <enclosure url="https://pinecast.com/listen/a386646b-021d-45fa-95cc-2588b13bb628.mp3" length="35149818" type="audio/mpeg" />
+
+            <guid>https://www.itshipped.fm/episodes/17</guid>
+
+            <pubDate>Wed, 04 Oct 2023 18:00:00 GMT</pubDate>
+
+            <itunes:duration>00:48:49</itunes:duration>
+
+            <itunes:explicit>false</itunes:explicit>
+
+            <itunes:keywords></itunes:keywords>
+
+        </item>
+
+        
+
+        <item>
+
+            <title>Coaching New Managers, with Tiffany Conroy</title>
+
+            <itunes:title>Coaching New Managers, with Tiffany Conroy</itunes:title>
+
+            <itunes:episode>16</itunes:episode>
+
+            <itunes:author>Steamclock Software</itunes:author>
+
+            <itunes:subtitle>Coaching New Managers, with Tiffany Conroy - It Shipped That Way</itunes:subtitle>
+
+            <itunes:summary>Tiffany Conroy, former VP of Engineering at SoundCloud, shares what she’s learned about where new engineering managers stumble and how to support them, considering whether you want to be a manager at all, the value of explicitly asking those around you what success means, the power of having the confidence to say “I don’t know”, coaching managers through their first case of underperformance, how rigid role definitions hold back folks that perform both product and engineering work, the power of the Six Thinking Hats for making intense decisions, and the cultural responsibilities of senior leadership.</itunes:summary>
+
+            <description>
+                <![CDATA[Tiffany Conroy, former VP of Engineering at SoundCloud, shares what she’s learned about where new engineering managers stumble and how to support them, considering whether you want to be a manager at all, the value of explicitly asking those around you what success means, the power of having the confidence to say “I don’t know”, coaching managers through their first case of underperformance, how rigid role definitions hold back folks that perform both product and engineering work, the power of the Six Thinking Hats for making intense decisions, and the cultural responsibilities of senior leadership.&lt;ul&gt;
+  &lt;li&gt;&lt;a href=&quot;https://hachyderm.io/@theophani&quot;&gt;Tiffany Conroy – theophani on Mastodon&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://www.golaminar.de/&quot;&gt;Laminar&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://www.youtube.com/watch?v=LGDryOB8gZc&quot;&gt;Tiffany’s talk on Workplace Confidence&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://en.wikipedia.org/wiki/Six_Thinking_Hats&quot;&gt;Six Thinking Hats&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+                Have feedback for the show? Send an email or message to <a href="https://allenpike.com/contact/">Allen</a> any time. 
+                It Shipped That Way is supported by <a href="https://steamclock.com">Steamclock Software</a> and <a href="https://forestwalk.ai">Forestwalk Labs</a>.
+                ]]> 
+
+            </description>
+
+            <itunes:image href="https://www.itshipped.fm//img/show-art/episode_16.jpg" />
+
+            <link>https://www.itshipped.fm/episodes/16</link>
+
+            <enclosure url="https://pinecast.com/listen/d8131f96-6d17-47e5-ba64-03f2d58f7a07.mp3" length="40116114" type="audio/mpeg" />
+
+            <guid>https://www.itshipped.fm/episodes/16</guid>
+
+            <pubDate>Wed, 20 Sep 2023 18:00:00 GMT</pubDate>
+
+            <itunes:duration>00:55:43</itunes:duration>
+
+            <itunes:explicit>false</itunes:explicit>
+
+            <itunes:keywords></itunes:keywords>
+
+        </item>
+
+        
+
+        <item>
+
+            <title>Telling Product Stories with Adam Lisagor of Sandwich</title>
+
+            <itunes:title>Telling Product Stories with Adam Lisagor of Sandwich</itunes:title>
+
+            <itunes:episode>15</itunes:episode>
+
+            <itunes:author>Steamclock Software</itunes:author>
+
+            <itunes:subtitle>Telling Product Stories with Adam Lisagor of Sandwich - It Shipped That Way</itunes:subtitle>
+
+            <itunes:summary>Adam Lisagor, Founder of Sandwich Video, shares what he’s learned about the nature of storytelling, about how to zoom out to tell the story of your product, understanding the emotional valence of our work, when pre-visualization and storyboarding does and doesn’t pay off, spotting great talent, the value of making pretty good decisions quickly, learning how to let go (a little bit) as a founder, execution-centric leadership vs. results-centric leadership, what kinds of products he likes to invest in, and making people glad to have worked with you.</itunes:summary>
+
+            <description>
+                <![CDATA[Adam Lisagor, Founder of Sandwich Video, shares what he’s learned about the nature of storytelling, about how to zoom out to tell the story of your product, understanding the emotional valence of our work, when pre-visualization and storyboarding does and doesn’t pay off, spotting great talent, the value of making pretty good decisions quickly, learning how to let go (a little bit) as a founder, execution-centric leadership vs. results-centric leadership, what kinds of products he likes to invest in, and making people glad to have worked with you.&lt;ul&gt;
+  &lt;li&gt;&lt;a href=&quot;https://sandwich.co/&quot;&gt;Sandwich Video&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://sandwich.co/clients/breadwinner/&quot;&gt;The Breadwinner Fellowship&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;http://adamlisagor.com/&quot;&gt;adamlisagor.com&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://masto.sndw.ch/@adamlisagor&quot;&gt;Adam Lisagor on Mastodon&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+                Have feedback for the show? Send an email or message to <a href="https://allenpike.com/contact/">Allen</a> any time. 
+                It Shipped That Way is supported by <a href="https://steamclock.com">Steamclock Software</a> and <a href="https://forestwalk.ai">Forestwalk Labs</a>.
+                ]]> 
+
+            </description>
+
+            <itunes:image href="https://www.itshipped.fm//img/show-art/episode_15.jpg" />
+
+            <link>https://www.itshipped.fm/episodes/15</link>
+
+            <enclosure url="https://pinecast.com/listen/ed1a0745-911e-4b1e-af25-0061b352f999.mp3" length="40429896" type="audio/mpeg" />
+
+            <guid>https://www.itshipped.fm/episodes/15</guid>
+
+            <pubDate>Wed, 06 Sep 2023 18:00:00 GMT</pubDate>
+
+            <itunes:duration>00:56:09</itunes:duration>
+
+            <itunes:explicit>false</itunes:explicit>
+
+            <itunes:keywords></itunes:keywords>
+
+        </item>
+
+        
+
+        <item>
+
+            <title>Small But Mighty, with Ridwell Co-founder Aliya Marder</title>
+
+            <itunes:title>Small But Mighty, with Ridwell Co-founder Aliya Marder</itunes:title>
+
+            <itunes:episode>14</itunes:episode>
+
+            <itunes:author>Steamclock Software</itunes:author>
+
+            <itunes:subtitle>Small But Mighty, with Ridwell Co-founder Aliya Marder - It Shipped That Way</itunes:subtitle>
+
+            <itunes:summary>Aliya Marder, Co-Founder of Ridwell, joins us to share what she’s learned about the people-service mindset for product work, the demands of running a startup with a real-world footprint, the power of a higher mission for rallying a company, doing more with a smaller team, the pathologies of product backlogs, strategic communication past 150 employees, and the challenge of delegating for detail-oriented leaders.</itunes:summary>
+
+            <description>
+                <![CDATA[Aliya Marder, Co-Founder of Ridwell, joins us to share what she’s learned about the people-service mindset for product work, the demands of running a startup with a real-world footprint, the power of a higher mission for rallying a company, doing more with a smaller team, the pathologies of product backlogs, strategic communication past 150 employees, and the challenge of delegating for detail-oriented leaders.&lt;ul&gt;
+  &lt;li&gt;&lt;a href=&quot;https://www.ridwell.com/&quot;&gt;Ridwell&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://www.linkedin.com/in/aliyamarder/&quot;&gt;Aliya’s LinkedIn&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://allenpike.com/2023/do-something-so-we-can-change-it&quot;&gt;Do Something, So We Can Change It!&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+                Have feedback for the show? Send an email or message to <a href="https://allenpike.com/contact/">Allen</a> any time. 
+                It Shipped That Way is supported by <a href="https://steamclock.com">Steamclock Software</a> and <a href="https://forestwalk.ai">Forestwalk Labs</a>.
+                ]]> 
+
+            </description>
+
+            <itunes:image href="https://www.itshipped.fm//img/show-art/episode_14.jpg" />
+
+            <link>https://www.itshipped.fm/episodes/14</link>
+
+            <enclosure url="https://pinecast.com/listen/1edc9598-d3a0-44e7-8cdf-b8c0807b3c00.mp3" length="29074155" type="audio/mpeg" />
+
+            <guid>https://www.itshipped.fm/episodes/14</guid>
+
+            <pubDate>Wed, 23 Aug 2023 18:00:00 GMT</pubDate>
+
+            <itunes:duration>00:40:23</itunes:duration>
+
+            <itunes:explicit>false</itunes:explicit>
+
+            <itunes:keywords></itunes:keywords>
+
+        </item>
+
+        
+
+        <item>
+
+            <title>Engineering Practices That Pay Off, with Later CTO Ian MacKinnon</title>
+
+            <itunes:title>Engineering Practices That Pay Off, with Later CTO Ian MacKinnon</itunes:title>
+
+            <itunes:episode>13</itunes:episode>
+
+            <itunes:author>Steamclock Software</itunes:author>
+
+            <itunes:subtitle>Engineering Practices That Pay Off, with Later CTO Ian MacKinnon - It Shipped That Way</itunes:subtitle>
+
+            <itunes:summary>Ian MacKinnon, CTO of Later and Mavrck, shares lessons learned building Later from founding to success to acquisition – and from the startups that weren’t so fortunate. We discuss early engineering practices that paid off, approaches for moving fast and tolerance for breaking (small) things in that pursuit, the pros and cons of PaaS platforms like Heroku, the insurmountability of building the wrong thing, the virtues of boring tech stacks, and Later’s successes using GPT-4 to migrate and modernize legacy codebases.</itunes:summary>
+
+            <description>
+                <![CDATA[Ian MacKinnon, CTO of Later and Mavrck, shares lessons learned building Later from founding to success to acquisition – and from the startups that weren’t so fortunate. We discuss early engineering practices that paid off, approaches for moving fast and tolerance for breaking (small) things in that pursuit, the pros and cons of PaaS platforms like Heroku, the insurmountability of building the wrong thing, the virtues of boring tech stacks, and Later’s successes using GPT-4 to migrate and modernize legacy codebases.&lt;ul&gt;
+  &lt;li&gt;&lt;a href=&quot;https://later.com/&quot;&gt;Later&lt;/a&gt; and &lt;a href=&quot;https://www.mavrck.co/&quot;&gt;Mavrck&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;Ian on &lt;a href=&quot;https://twitter.com/imackinn&quot;&gt;Twitter&lt;/a&gt; and &lt;a href=&quot;https://www.threads.net/@imack&quot;&gt;Threads&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+                Have feedback for the show? Send an email or message to <a href="https://allenpike.com/contact/">Allen</a> any time. 
+                It Shipped That Way is supported by <a href="https://steamclock.com">Steamclock Software</a> and <a href="https://forestwalk.ai">Forestwalk Labs</a>.
+                ]]> 
+
+            </description>
+
+            <itunes:image href="https://www.itshipped.fm//img/show-art/episode_13.jpg" />
+
+            <link>https://www.itshipped.fm/episodes/13</link>
+
+            <enclosure url="https://pinecast.com/listen/989a9e68-1eb0-4044-a87a-ee34b00ecff7.mp3" length="33815693" type="audio/mpeg" />
+
+            <guid>https://www.itshipped.fm/episodes/13</guid>
+
+            <pubDate>Fri, 11 Aug 2023 18:00:00 GMT</pubDate>
+
+            <itunes:duration>00:46:58</itunes:duration>
+
+            <itunes:explicit>false</itunes:explicit>
+
+            <itunes:keywords></itunes:keywords>
+
+        </item>
+
+        
+
+        <item>
+
+            <title>The Intersection of Business and Design, with former Shopify Product GM Lynsey Thornton</title>
+
+            <itunes:title>The Intersection of Business and Design, with former Shopify Product GM Lynsey Thornton</itunes:title>
+
+            <itunes:episode>12</itunes:episode>
+
+            <itunes:author>Steamclock Software</itunes:author>
+
+            <itunes:subtitle>The Intersection of Business and Design, with former Shopify Product GM Lynsey Thornton - It Shipped That Way</itunes:subtitle>
+
+            <itunes:summary>Lynsey Thornton shares what she learned helping Shopify grow almost 100x as GM of Core Product, VP of UX, and more. We review some common challenges companies hit as they scale, how to identify hires that have high growth potential, how different personalities contribute to team effectiveness, how to design an org for maximum impact, user research as a driver of strategic outcomes rather than checkbox-checking, and how to level up as a leader.</itunes:summary>
+
+            <description>
+                <![CDATA[Lynsey Thornton shares what she learned helping Shopify grow almost 100x as GM of Core Product, VP of UX, and more. We review some common challenges companies hit as they scale, how to identify hires that have high growth potential, how different personalities contribute to team effectiveness, how to design an org for maximum impact, user research as a driver of strategic outcomes rather than checkbox-checking, and how to level up as a leader.&lt;ul&gt;
+  &lt;li&gt;&lt;a href=&quot;https://www.backboneangels.com/&quot;&gt;Backbone Angels&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://www.linkedin.com/in/lynseythornton/&quot;&gt;Lynsey on LinkedIn&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://larahogan.me/blog/questions-for-biceps-core-needs/&quot;&gt;Lara Hogan on the BICEPS framework&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+                Have feedback for the show? Send an email or message to <a href="https://allenpike.com/contact/">Allen</a> any time. 
+                It Shipped That Way is supported by <a href="https://steamclock.com">Steamclock Software</a> and <a href="https://forestwalk.ai">Forestwalk Labs</a>.
+                ]]> 
+
+            </description>
+
+            <itunes:image href="https://www.itshipped.fm//img/show-art/episode_12.jpg" />
+
+            <link>https://www.itshipped.fm/episodes/12</link>
+
+            <enclosure url="https://pinecast.com/listen/65bbc787-66b7-4815-b075-319a3b498348.mp3" length="52158971" type="audio/mpeg" />
+
+            <guid>https://www.itshipped.fm/episodes/12</guid>
+
+            <pubDate>Wed, 26 Jul 2023 18:00:00 GMT</pubDate>
+
+            <itunes:duration>00:54:20</itunes:duration>
+
+            <itunes:explicit>false</itunes:explicit>
+
+            <itunes:keywords></itunes:keywords>
+
+        </item>
+
+        
+
+        <item>
+
+            <title>Product Management and Growing Up as an Organization, with Mailchimp’s Bruce Alderson</title>
+
+            <itunes:title>Product Management and Growing Up as an Organization, with Mailchimp’s Bruce Alderson</itunes:title>
+
+            <itunes:episode>11</itunes:episode>
+
+            <itunes:author>Steamclock Software</itunes:author>
+
+            <itunes:subtitle>Product Management and Growing Up as an Organization, with Mailchimp’s Bruce Alderson - It Shipped That Way</itunes:subtitle>
+
+            <itunes:summary>Bruce Alderson, Senior Product Manager at Mailchimp, shares what he’s learned in 20 years as a CTO, engineering leader, and product manager. We discuss the role of multi-disciplinarians in large orgs, engineering leadership vs. product leadership, the value of repeating yourself, finding the team members who can help share context across your company, what it means to stay focused as you scale, and being effective in the face of great uncertainty.</itunes:summary>
+
+            <description>
+                <![CDATA[Bruce Alderson, Senior Product Manager at Mailchimp, shares what he’s learned in 20 years as a CTO, engineering leader, and product manager. We discuss the role of multi-disciplinarians in large orgs, engineering leadership vs. product leadership, the value of repeating yourself, finding the team members who can help share context across your company, what it means to stay focused as you scale, and being effective in the face of great uncertainty.&lt;ul&gt;
+  &lt;li&gt;&lt;a href=&quot;https://mas.to/@robotpony/&quot;&gt;Bruce on Mastodon&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://twitter.com/robotpony/&quot;&gt;Bruce on Twitter&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://warpedvisions.org&quot;&gt;warpedvisions.org&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+                Have feedback for the show? Send an email or message to <a href="https://allenpike.com/contact/">Allen</a> any time. 
+                It Shipped That Way is supported by <a href="https://steamclock.com">Steamclock Software</a> and <a href="https://forestwalk.ai">Forestwalk Labs</a>.
+                ]]> 
+
+            </description>
+
+            <itunes:image href="https://www.itshipped.fm//img/show-art/episode_11.jpg" />
+
+            <link>https://www.itshipped.fm/episodes/11</link>
+
+            <enclosure url="https://pinecast.com/listen/6c16ca36-dd5f-42bd-88ba-a8b19154225c.mp3" length="51415423" type="audio/mpeg" />
+
+            <guid>https://www.itshipped.fm/episodes/11</guid>
+
+            <pubDate>Wed, 05 Jul 2023 18:00:00 GMT</pubDate>
+
+            <itunes:duration>00:53:33</itunes:duration>
+
+            <itunes:explicit>false</itunes:explicit>
+
+            <itunes:keywords></itunes:keywords>
+
+        </item>
+
+        
+
+        <item>
+
+            <title>Building Developer Experiences at Slack, with Steve Gill</title>
+
+            <itunes:title>Building Developer Experiences at Slack, with Steve Gill</itunes:title>
+
+            <itunes:episode>10</itunes:episode>
+
+            <itunes:author>Steamclock Software</itunes:author>
+
+            <itunes:subtitle>Building Developer Experiences at Slack, with Steve Gill - It Shipped That Way</itunes:subtitle>
+
+            <itunes:summary>Steve Gill, Slack’s Director of DevRel Engineering, digs in to the craft of building great APIs for developers. We discuss the power of open source for informing platform work, building platforms that developers will actually use, the tricky issues around building and supporting SDKs, the concept of “raccooning” at Slack, how Slack’s new composable apps enable a whole new category of app, and the importance of saying “no” when a new feature isn’t working out.</itunes:summary>
+
+            <description>
+                <![CDATA[Steve Gill, Slack’s Director of DevRel Engineering, digs in to the craft of building great APIs for developers. We discuss the power of open source for informing platform work, building platforms that developers will actually use, the tricky issues around building and supporting SDKs, the concept of “raccooning” at Slack, how Slack’s new composable apps enable a whole new category of app, and the importance of saying “no” when a new feature isn’t working out.&lt;ul&gt;
+  &lt;li&gt;&lt;a href=&quot;https://api.slack.com/&quot;&gt;Slack’s new API&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://twitter.com/stevesgill&quot;&gt;stevesgill on Twitter&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+                Have feedback for the show? Send an email or message to <a href="https://allenpike.com/contact/">Allen</a> any time. 
+                It Shipped That Way is supported by <a href="https://steamclock.com">Steamclock Software</a> and <a href="https://forestwalk.ai">Forestwalk Labs</a>.
+                ]]> 
+
+            </description>
+
+            <itunes:image href="https://www.itshipped.fm//img/show-art/episode_10.jpg" />
+
+            <link>https://www.itshipped.fm/episodes/10</link>
+
+            <enclosure url="https://pinecast.com/listen/a0354f17-95ea-41f3-8a2a-a7d738fb7804.mp3" length="34720701" type="audio/mpeg" />
+
+            <guid>https://www.itshipped.fm/episodes/10</guid>
+
+            <pubDate>Tue, 13 Jun 2023 18:00:00 GMT</pubDate>
+
+            <itunes:duration>00:48:13</itunes:duration>
+
+            <itunes:explicit>false</itunes:explicit>
+
+            <itunes:keywords></itunes:keywords>
+
+        </item>
+
+        
+
+        <item>
+
+            <title>Principal Engineering at AWS Scale, with Nik Pinski</title>
+
+            <itunes:title>Principal Engineering at AWS Scale, with Nik Pinski</itunes:title>
+
+            <itunes:episode>9</itunes:episode>
+
+            <itunes:author>Steamclock Software</itunes:author>
+
+            <itunes:subtitle>Principal Engineering at AWS Scale, with Nik Pinski - It Shipped That Way</itunes:subtitle>
+
+            <itunes:summary>Nik Pinski, Principal Engineer at AWS, shares how AWS is organized for autonomy and customer-centric product development, dealing with millions of events per second, and how Staff and Principal Engineer career tracks work across different software organizations.</itunes:summary>
+
+            <description>
+                <![CDATA[Nik Pinski, Principal Engineer at AWS, shares how AWS is organized for autonomy and customer-centric product development, dealing with millions of events per second, and how Staff and Principal Engineer career tracks work across different software organizations.&lt;ul&gt;
+  &lt;li&gt;&lt;a href=&quot;https://staffeng.com/&quot;&gt;staffeng.com&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://levels.fyi&quot;&gt;levels.fyi&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://aws.amazon.com/eventbridge/&quot;&gt;Amazon EventBridge&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+                Have feedback for the show? Send an email or message to <a href="https://allenpike.com/contact/">Allen</a> any time. 
+                It Shipped That Way is supported by <a href="https://steamclock.com">Steamclock Software</a> and <a href="https://forestwalk.ai">Forestwalk Labs</a>.
+                ]]> 
+
+            </description>
+
+            <itunes:image href="https://www.itshipped.fm//img/show-art/episode_9.jpg" />
+
+            <link>https://www.itshipped.fm/episodes/9</link>
+
+            <enclosure url="https://pinecast.com/listen/1ac2888a-34c9-4729-bf93-a97bd43ae4ef.mp3" length="34086368" type="audio/mpeg" />
+
+            <guid>https://www.itshipped.fm/episodes/9</guid>
+
+            <pubDate>Wed, 17 May 2023 18:00:00 GMT</pubDate>
+
+            <itunes:duration>00:47:20</itunes:duration>
+
+            <itunes:explicit>false</itunes:explicit>
+
+            <itunes:keywords></itunes:keywords>
+
+        </item>
+
+        
+
+        <item>
+
+            <title>Scaling a UX Org from 30 to 450, with Shopify’s former Head of Design Kyle Peatt</title>
+
+            <itunes:title>Scaling a UX Org from 30 to 450, with Shopify’s former Head of Design Kyle Peatt</itunes:title>
+
+            <itunes:episode>8</itunes:episode>
+
+            <itunes:author>Steamclock Software</itunes:author>
+
+            <itunes:subtitle>Scaling a UX Org from 30 to 450, with Shopify’s former Head of Design Kyle Peatt - It Shipped That Way</itunes:subtitle>
+
+            <itunes:summary>Kyle Peatt, former Head of Design at Shopify, shares lessons he learned helping rapidly scale Shopify’s UX team from 30 folks to 450. We talk about effective triads of product, design, and engineering leadership; building a UX organization without becoming a matrix org; the concept of UX Leads that manage folks from front-end engineering through design and content strategy; what makes a Staff Designer; and the importance of having an opinion in design leadership.</itunes:summary>
+
+            <description>
+                <![CDATA[Kyle Peatt, former Head of Design at Shopify, shares lessons he learned helping rapidly scale Shopify’s UX team from 30 folks to 450. We talk about effective triads of product, design, and engineering leadership; building a UX organization without becoming a matrix org; the concept of UX Leads that manage folks from front-end engineering through design and content strategy; what makes a Staff Designer; and the importance of having an opinion in design leadership.&lt;ul&gt;
+  &lt;li&gt;&lt;a href=&quot;https://kylepeatt.com/&quot;&gt;kylepeatt.com&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+                Have feedback for the show? Send an email or message to <a href="https://allenpike.com/contact/">Allen</a> any time. 
+                It Shipped That Way is supported by <a href="https://steamclock.com">Steamclock Software</a> and <a href="https://forestwalk.ai">Forestwalk Labs</a>.
+                ]]> 
+
+            </description>
+
+            <itunes:image href="https://www.itshipped.fm//img/show-art/episode_8.jpg" />
+
+            <link>https://www.itshipped.fm/episodes/8</link>
+
+            <enclosure url="https://pinecast.com/listen/c65e063f-185e-49a4-96d8-bad749b9c932.mp3" length="40394260" type="audio/mpeg" />
+
+            <guid>https://www.itshipped.fm/episodes/8</guid>
+
+            <pubDate>Wed, 26 Apr 2023 18:00:00 GMT</pubDate>
+
+            <itunes:duration>00:56:06</itunes:duration>
+
+            <itunes:explicit>false</itunes:explicit>
+
+            <itunes:keywords></itunes:keywords>
+
+        </item>
+
+        
+
+        <item>
+
+            <title>Effective and Scalable Machine Learning, with Opendoor Co-Founder Ian Wong</title>
+
+            <itunes:title>Effective and Scalable Machine Learning, with Opendoor Co-Founder Ian Wong</itunes:title>
+
+            <itunes:episode>7</itunes:episode>
+
+            <itunes:author>Steamclock Software</itunes:author>
+
+            <itunes:subtitle>Effective and Scalable Machine Learning, with Opendoor Co-Founder Ian Wong - It Shipped That Way</itunes:subtitle>
+
+            <itunes:summary>Ian Wong, co-founder of Opendoor, shares what he’s learned about machine learning and data science in his work as CTO of Opendoor and helping detect fraud at Square. We talk about the differences between descriptive and predictive ML, approaches to human-in-the-loop prediction, setting up a data science org to deliver real business impact, why so many internal tooling projects fail, and how leaders should be dividing their attention between top-level strategy and the details that really matter.</itunes:summary>
+
+            <description>
+                <![CDATA[Ian Wong, co-founder of Opendoor, shares what he’s learned about machine learning and data science in his work as CTO of Opendoor and helping detect fraud at Square. We talk about the differences between descriptive and predictive ML, approaches to human-in-the-loop prediction, setting up a data science org to deliver real business impact, why so many internal tooling projects fail, and how leaders should be dividing their attention between top-level strategy and the details that really matter.&lt;ul&gt;
+  &lt;li&gt;&lt;a href=&quot;https://twitter.com/ihat&quot;&gt;@ihat on Twitter&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+                Have feedback for the show? Send an email or message to <a href="https://allenpike.com/contact/">Allen</a> any time. 
+                It Shipped That Way is supported by <a href="https://steamclock.com">Steamclock Software</a> and <a href="https://forestwalk.ai">Forestwalk Labs</a>.
+                ]]> 
+
+            </description>
+
+            <itunes:image href="https://www.itshipped.fm//img/show-art/episode_7.jpg" />
+
+            <link>https://www.itshipped.fm/episodes/7</link>
+
+            <enclosure url="https://pinecast.com/listen/18c2c6cb-cb7c-4622-917e-277f701be5f6.mp3" length="33428424" type="audio/mpeg" />
+
+            <guid>https://www.itshipped.fm/episodes/7</guid>
+
+            <pubDate>Wed, 05 Apr 2023 18:00:00 GMT</pubDate>
+
+            <itunes:duration>00:46:26</itunes:duration>
+
+            <itunes:explicit>false</itunes:explicit>
+
+            <itunes:keywords></itunes:keywords>
+
+        </item>
+
+        
+
+        <item>
+
+            <title>Architecting Apps at Netflix Scale, with Arik Devens</title>
+
+            <itunes:title>Architecting Apps at Netflix Scale, with Arik Devens</itunes:title>
+
+            <itunes:episode>6</itunes:episode>
+
+            <itunes:author>Steamclock Software</itunes:author>
+
+            <itunes:subtitle>Architecting Apps at Netflix Scale, with Arik Devens - It Shipped That Way</itunes:subtitle>
+
+            <itunes:summary>Netflix’s Arik Devens shares what he’s learned about architecting mobile apps with many millions of users, building from early adventures at Netscape and Palm up to architectural roles at Fitbit and Netflix. We talk about Netflix’s culture of small, high-trust teams; some of the pathologies of very large engineering teams; how to sell new architectural patterns to a team working on a large existing codebase; and the challenges of A/B testing hundreds of millions of users.</itunes:summary>
+
+            <description>
+                <![CDATA[Netflix’s Arik Devens shares what he’s learned about architecting mobile apps with many millions of users, building from early adventures at Netscape and Palm up to architectural roles at Fitbit and Netflix. We talk about Netflix’s culture of small, high-trust teams; some of the pathologies of very large engineering teams; how to sell new architectural patterns to a team working on a large existing codebase; and the challenges of A/B testing hundreds of millions of users.&lt;ul&gt;
+  &lt;li&gt;&lt;a href=&quot;https://jobs.netflix.com/culture&quot;&gt;Netflix’s famed culture doc&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;http://danieltiger.com/&quot;&gt;danieltiger.com, Arik’s website&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://funfact.fm&quot;&gt;Fun Fact&lt;/a&gt;, Allen and Arik’s podcast about facts&lt;/li&gt;
+&lt;/ul&gt;
+
+                Have feedback for the show? Send an email or message to <a href="https://allenpike.com/contact/">Allen</a> any time. 
+                It Shipped That Way is supported by <a href="https://steamclock.com">Steamclock Software</a> and <a href="https://forestwalk.ai">Forestwalk Labs</a>.
+                ]]> 
+
+            </description>
+
+            <itunes:image href="https://www.itshipped.fm//img/show-art/episode_6.jpg" />
+
+            <link>https://www.itshipped.fm/episodes/6</link>
+
+            <enclosure url="https://pinecast.com/listen/5c7fb850-87df-4c44-a55a-603d9cb783e0.mp3" length="40515160" type="audio/mpeg" />
+
+            <guid>https://www.itshipped.fm/episodes/6</guid>
+
+            <pubDate>Fri, 17 Mar 2023 18:00:00 GMT</pubDate>
+
+            <itunes:duration>00:56:16</itunes:duration>
+
+            <itunes:explicit>false</itunes:explicit>
+
+            <itunes:keywords></itunes:keywords>
+
+        </item>
+
+        
+
+        <item>
+
+            <title>Making Billions with Ethical Onboarding, with Jaycee Day</title>
+
+            <itunes:title>Making Billions with Ethical Onboarding, with Jaycee Day</itunes:title>
+
+            <itunes:episode>5</itunes:episode>
+
+            <itunes:author>Steamclock Software</itunes:author>
+
+            <itunes:subtitle>Making Billions with Ethical Onboarding, with Jaycee Day - It Shipped That Way</itunes:subtitle>
+
+            <itunes:summary>Jaycee Day, a seasoned designer having worked at GitHub and Blinkist, shares what she learned designing a now world-famous app onboarding flow. We talk about onboarding flows, subscription and trial mechanics in apps, the tensions between ethics and short-term profiteering, the business model of mobile games, and A/B testing.</itunes:summary>
+
+            <description>
+                <![CDATA[Jaycee Day, a seasoned designer having worked at GitHub and Blinkist, shares what she learned designing a now world-famous app onboarding flow. We talk about onboarding flows, subscription and trial mechanics in apps, the tensions between ethics and short-term profiteering, the business model of mobile games, and A/B testing.&lt;ul&gt;
+  &lt;li&gt;
+    &lt;p&gt;Jaycee’s website, &lt;a href=&quot;https://jayceeday.com/&quot;&gt;jayceeday.com&lt;/a&gt;&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;Jaycee’s original article about her onboarding workflow, &lt;a href=&quot;https://uxplanet.org/how-solving-our-biggest-customer-complaint-at-blinkist-led-to-a-23-increase-in-conversion-b60ad514134b&quot;&gt;How Solving Our Biggest Customer Complaint at Blinkist Led to a 23% Increase in Conversion&lt;/a&gt;&lt;/p&gt;
+  &lt;/li&gt;
+&lt;/ul&gt;
+
+                Have feedback for the show? Send an email or message to <a href="https://allenpike.com/contact/">Allen</a> any time. 
+                It Shipped That Way is supported by <a href="https://steamclock.com">Steamclock Software</a> and <a href="https://forestwalk.ai">Forestwalk Labs</a>.
+                ]]> 
+
+            </description>
+
+            <itunes:image href="https://www.itshipped.fm//img/show-art/episode_5.jpg" />
+
+            <link>https://www.itshipped.fm/episodes/5</link>
+
+            <enclosure url="https://pinecast.com/listen/85bd9a94-c1f8-4554-b47b-bd19c3babb38.mp3" length="30104526" type="audio/mpeg" />
+
+            <guid>https://www.itshipped.fm/episodes/5</guid>
+
+            <pubDate>Wed, 15 Feb 2023 18:00:00 GMT</pubDate>
+
+            <itunes:duration>00:41:48</itunes:duration>
+
+            <itunes:explicit>false</itunes:explicit>
+
+            <itunes:keywords></itunes:keywords>
+
+        </item>
+
+        
+
+        <item>
+
+            <title>Solving Engineering Problems with DuckDuckGo’s Cate Huston</title>
+
+            <itunes:title>Solving Engineering Problems with DuckDuckGo’s Cate Huston</itunes:title>
+
+            <itunes:episode>4</itunes:episode>
+
+            <itunes:author>Steamclock Software</itunes:author>
+
+            <itunes:subtitle>Solving Engineering Problems with DuckDuckGo’s Cate Huston - It Shipped That Way</itunes:subtitle>
+
+            <itunes:summary>Cate Huston shares what she’s learned leading engineering teams at DuckDuckGo, Automattic, and Google. We talk about the challenges of hiring directors, what makes DuckDuckGo weird, supporting team happiness vs. team effectiveness, the quagmire of trying to measure team velocity, and the tradeoffs inherent in cross-platform app development.</itunes:summary>
+
+            <description>
+                <![CDATA[Cate Huston shares what she’s learned leading engineering teams at DuckDuckGo, Automattic, and Google. We talk about the challenges of hiring directors, what makes DuckDuckGo weird, supporting team happiness vs. team effectiveness, the quagmire of trying to measure team velocity, and the tradeoffs inherent in cross-platform app development.&lt;ul&gt;
+  &lt;li&gt;&lt;a href=&quot;https://cate.blog/&quot;&gt;Cate’s blog&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://cate.blog/2022/04/25/escaping-the-house-elf-management-trap/&quot;&gt;Cate’s article on servant leadership&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+                Have feedback for the show? Send an email or message to <a href="https://allenpike.com/contact/">Allen</a> any time. 
+                It Shipped That Way is supported by <a href="https://steamclock.com">Steamclock Software</a> and <a href="https://forestwalk.ai">Forestwalk Labs</a>.
+                ]]> 
+
+            </description>
+
+            <itunes:image href="https://www.itshipped.fm//img/show-art/episode_4.jpg" />
+
+            <link>https://www.itshipped.fm/episodes/4</link>
+
+            <enclosure url="https://pinecast.com/listen/c210e375-47dc-461a-aa53-99b0513ac41e.mp3" length="28707706" type="audio/mpeg" />
+
+            <guid>https://www.itshipped.fm/episodes/4</guid>
+
+            <pubDate>Fri, 20 Jan 2023 18:00:00 GMT</pubDate>
+
+            <itunes:duration>00:39:52</itunes:duration>
+
+            <itunes:explicit>false</itunes:explicit>
+
+            <itunes:keywords></itunes:keywords>
+
+        </item>
+
+        
+
+        <item>
+
+            <title>Effectively Leading Technical Teams, with Khan Academy’s Shawn Jansepar</title>
+
+            <itunes:title>Effectively Leading Technical Teams, with Khan Academy’s Shawn Jansepar</itunes:title>
+
+            <itunes:episode>3</itunes:episode>
+
+            <itunes:author>Steamclock Software</itunes:author>
+
+            <itunes:subtitle>Effectively Leading Technical Teams, with Khan Academy’s Shawn Jansepar - It Shipped That Way</itunes:subtitle>
+
+            <itunes:summary>Shawn Jansepar, Director of Engineering at Khan Academy, shares what he’s learned about keeping product teams engaged, effective engineering practices and how to teach them, and building trust.</itunes:summary>
+
+            <description>
+                <![CDATA[Shawn Jansepar, Director of Engineering at Khan Academy, shares what he’s learned about keeping product teams engaged, effective engineering practices and how to teach them, and building trust.&lt;ul&gt;
+  &lt;li&gt;&lt;a href=&quot;https://www.linkedin.com/in/jansepar/&quot;&gt;Shawn Jansepar on LinkedIn&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://www.khanacademy.org/&quot;&gt;Khan Academy&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://developer.squareup.com/blog/squares-growth-framework-for-engineers-and-engineering-managers/&quot;&gt;Square’s Engineering Growth Framework&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+                Have feedback for the show? Send an email or message to <a href="https://allenpike.com/contact/">Allen</a> any time. 
+                It Shipped That Way is supported by <a href="https://steamclock.com">Steamclock Software</a> and <a href="https://forestwalk.ai">Forestwalk Labs</a>.
+                ]]> 
+
+            </description>
+
+            <itunes:image href="https://www.itshipped.fm//img/show-art/episode_3.jpg" />
+
+            <link>https://www.itshipped.fm/episodes/3</link>
+
+            <enclosure url="https://pinecast.com/listen/344baaf3-d525-4282-9a17-11f9b2631ec2.mp3" length="29771310" type="audio/mpeg" />
+
+            <guid>https://www.itshipped.fm/episodes/3</guid>
+
+            <pubDate>Wed, 28 Dec 2022 18:00:00 GMT</pubDate>
+
+            <itunes:duration>00:41:20</itunes:duration>
+
+            <itunes:explicit>false</itunes:explicit>
+
+            <itunes:keywords></itunes:keywords>
+
+        </item>
+
+        
+
+        <item>
+
+            <title>Lessons Learned Building Alexa, with Product Manager Polly Allen</title>
+
+            <itunes:title>Lessons Learned Building Alexa, with Product Manager Polly Allen</itunes:title>
+
+            <itunes:episode>2</itunes:episode>
+
+            <itunes:author>Steamclock Software</itunes:author>
+
+            <itunes:subtitle>Lessons Learned Building Alexa, with Product Manager Polly Allen - It Shipped That Way</itunes:subtitle>
+
+            <itunes:summary>Polly Allen, former Principal Product Manager on Amazon Alexa, shares what she’s learned about the challenging world of building products for voice and AI, as well the roles of data-driven decision-making and computing science education in product leadership.</itunes:summary>
+
+            <description>
+                <![CDATA[Polly Allen, former Principal Product Manager on Amazon Alexa, shares what she’s learned about the challenging world of building products for voice and AI, as well the roles of data-driven decision-making and computing science education in product leadership.&lt;ul&gt;
+  &lt;li&gt;Polly is &lt;a href=&quot;https://twitter.com/yukonpolly&quot;&gt;@yukonpolly on Twitter&lt;/a&gt; and is also &lt;a href=&quot;https://www.linkedin.com/in/pollymallen/&quot;&gt;on LinkedIn&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;Polly’s business, &lt;a href=&quot;https://www.aicareerboost.com/&quot;&gt;AI Career Boost&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+                Have feedback for the show? Send an email or message to <a href="https://allenpike.com/contact/">Allen</a> any time. 
+                It Shipped That Way is supported by <a href="https://steamclock.com">Steamclock Software</a> and <a href="https://forestwalk.ai">Forestwalk Labs</a>.
+                ]]> 
+
+            </description>
+
+            <itunes:image href="https://www.itshipped.fm//img/show-art/episode_2.jpg" />
+
+            <link>https://www.itshipped.fm/episodes/2</link>
+
+            <enclosure url="https://pinecast.com/listen/3f69cc6e-7998-4490-9ac6-0e1dec9852ac.mp3" length="31603222" type="audio/mpeg" />
+
+            <guid>https://www.itshipped.fm/episodes/2</guid>
+
+            <pubDate>Wed, 07 Dec 2022 18:00:00 GMT</pubDate>
+
+            <itunes:duration>00:43:53</itunes:duration>
+
+            <itunes:explicit>false</itunes:explicit>
+
+            <itunes:keywords></itunes:keywords>
+
+        </item>
+
+        
+
+        <item>
+
+            <title>How Not to Ship Your Org Chart, with veteran product designer Brad Ellis</title>
+
+            <itunes:title>How Not to Ship Your Org Chart, with veteran product designer Brad Ellis</itunes:title>
+
+            <itunes:episode>1</itunes:episode>
+
+            <itunes:author>Steamclock Software</itunes:author>
+
+            <itunes:subtitle>How Not to Ship Your Org Chart, with veteran product designer Brad Ellis - It Shipped That Way</itunes:subtitle>
+
+            <itunes:summary>Brad Ellis pulls from his experience designing for Square, Lyft, and many other products to share what he’s learned about the incredible value of user testing, scaling product design across a large org, and how to make great experiences instead of shipping your org chart.</itunes:summary>
+
+            <description>
+                <![CDATA[Brad Ellis pulls from his experience designing for Square, Lyft, and many other products to share what he’s learned about the incredible value of user testing, scaling product design across a large org, and how to make great experiences instead of shipping your org chart.
+
+                Have feedback for the show? Send an email or message to <a href="https://allenpike.com/contact/">Allen</a> any time. 
+                It Shipped That Way is supported by <a href="https://steamclock.com">Steamclock Software</a> and <a href="https://forestwalk.ai">Forestwalk Labs</a>.
+                ]]> 
+
+            </description>
+
+            <itunes:image href="https://www.itshipped.fm//img/show-art/episode_1.jpg" />
+
+            <link>https://www.itshipped.fm/episodes/1</link>
+
+            <enclosure url="https://pinecast.com/listen/fa1e9c74-19bd-46b1-8d01-62ef8541a333.mp3" length="42205116" type="audio/mpeg" />
+
+            <guid>https://www.itshipped.fm/episodes/1</guid>
+
+            <pubDate>Wed, 16 Nov 2022 18:00:00 GMT</pubDate>
+
+            <itunes:duration>00:58:36</itunes:duration>
+
+            <itunes:explicit>false</itunes:explicit>
+
+            <itunes:keywords></itunes:keywords>
+
+        </item>
+
+        
+
+    </channel>
+
+</rss>

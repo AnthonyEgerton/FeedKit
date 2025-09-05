@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+	<channel>
+		<title>JellyStyle</title>
+		<description>Posts to JellyStyle</description>
+		<link>https://jellystyle.com</link>
+		<image>
+			<url>https://jellystyle-d5a.kxcdn.com/icons/favicon.png</url>
+			<title>JellyStyle</title>
+			<link>https://jellystyle.com</link>
+		</image>
+		<lastBuildDate>Mon, 01 Sep 2025 09:59:42 +1000</lastBuildDate>
+		<atom:link href="https://jellystyle.com/rss" rel="self" type="application/rss+xml"/>
+		<pubDate>Mon, 01 Sep 2025 09:59:42 +1000</pubDate>
+		<copyright>2025 Daniel Farrelly</copyright>
+		<language>en-AU</language>
+		<ttl>60</ttl>
+		
+		<itunes:subtitle>Posts to JellyStyle</itunes:subtitle>
+		<itunes:image href="https://jellystyle-d5a.kxcdn.com/icons/iphone.png"/>
+		<itunes:author>Daniel &#8220;Jelly&#8221; Farrelly</itunes:author>
+		<itunes:explicit>no</itunes:explicit>
+		<itunes:category text="Society &amp; Culture">
+			<itunes:category text="Personal Journals" />
+		</itunes:category>
+		<itunes:category text="Technology" />
+		<itunes:owner>
+			<itunes:name>JellyStyle Media</itunes:name>
+			<itunes:email>hello@jellystyle.com</itunes:email>
+		</itunes:owner>
+
+					<item>
+				<title><![CDATA[Relay for St. Jude 2025]]></title>
+				<description><![CDATA[<p>If you&#8217;ve paid any attention to my nonsense over the past couple of years, you may already know that I&#8217;ve been making art for my friends at Relay, <a href="https://www.theenthusiast.net/relay-for-st-jude-2025/">Myke Hurley</a> and <a href="https://512pixels.net/2025/08/st-jude-2025/">Stephen Hackett</a>, who spend the month of September hosting <a href="https://stjude.org/relay">an epic fundraiser for the fine folk at St. Jude Children&#8217;s Hospital</a>.</p>
+
+<figure><img src="https://jellystyle-d5a.kxcdn.com/posts/2025/08/relay-for-st-jude-2025/relay-for-st-jude-2025@2x.png" width="1000" height="505.5" alt="The main artwork, which will adorn this year's desk mat, and is the inspiration for the rest of the art used throughout the campaign." /></figure>
+
+<p>This year is no different… except that it totally is.</p><p class="read-more"><a href="https://jellystyle.com/2025/08/relay-for-st-jude-2025">Read More&#8230;</a></p>]]></description>
+				<link>https://jellystyle.com/2025/08/relay-for-st-jude-2025</link>
+				<guid isPermaLink="true">https://jellystyle.com/2025/08/relay-for-st-jude-2025</guid>
+				<dc:creator>Daniel &#8220;Jelly&#8221; Farrelly</dc:creator>
+				<pubDate>Thu, 28 Aug 2025 22:20:00 +1000</pubDate>
+				
+				
+			</item>
+					<item>
+				<title><![CDATA[The Hunt for a Better Search]]></title>
+				<description><![CDATA[<p>It was all Twitter&#8217;s fault.</p>
+
+<p>To be clear, I don&#8217;t mean the version owned by the over-confident billionaire. It started well before that. The service had always been a minefield to work with. <a href="https://gifwrapped.co">GIFwrapped</a> had users that really wanted to be able to download GIFs from their timeline, but I&#8217;d never really managed to articulate my needs well enough to be granted API access.</p>
+
+<p>So I had made do with grabbing the HTML source with a <code>URLSession</code> and inferring as much as I could from there. Eventually, of course, that ended up breaking… almost as if Twitter never wanted people to have unrestricted access to its content in the first place.</p>
+
+<p>For a few years, I just nailed on new features, workarounds for this issue and that one, until the architecture was a mess of code with wacky bolt-ons for dealing with Twitter&#8217;s nonsense. It had to be, because my customers <em>demanded</em> it.</p>
+
+<p>At the end of 2022, it all came to a head, and I broke. I was constantly dealing with Twitter breaking the insane web of code, and I needed something better designed to be able to deal with its nonsense. Something extensible. Something I could use to run live tests <em>way</em> more easily.</p>
+
+<p>That would allow me to validate whether my code was still working, and ideally stay ahead of issues, as opposed to playing catchup every time they deployed updates.</p>
+
+<p>So I began to pull apart GIFwrapped&#8217;s search architecture, and rebuild it from scratch.</p><p class="read-more"><a href="https://jellystyle.com/2025/01/hunt-for-better-search">Read More&#8230;</a></p>]]></description>
+				<link>https://jellystyle.com/2025/01/hunt-for-better-search</link>
+				<guid isPermaLink="true">https://jellystyle.com/2025/01/hunt-for-better-search</guid>
+				<dc:creator>Daniel &#8220;Jelly&#8221; Farrelly</dc:creator>
+				<pubDate>Fri, 31 Jan 2025 19:40:00 +1100</pubDate>
+				
+				<enclosure url="https://jellystyle-d5a.kxcdn.com/posts/2025/01/hunt-for-better-search/hunt-for-better-search.mp3" length="17196098" type="audio/mpeg"/><itunes:author>Daniel &#8220;Jelly&#8221; Farrelly</itunes:author><itunes:duration>28:38</itunes:duration><itunes:image href="https://jellystyle-d5a.kxcdn.com/icons/iphone.png"/><itunes:summary>It was all Twitter&#8217;s fault&#8230;</itunes:summary>
+			</item>
+					<item>
+				<title><![CDATA[Tales of a Callsheet Icon]]></title>
+				<description><![CDATA[<p>I was listening to <a href="https://atp.fm">Accidental Tech Podcast</a> one day, and my good mate <a href="https://www.caseyliss.com">Casey Liss</a> was chatting away about his upcoming app, Flookup. I don&#8217;t recall if he&#8217;d let anyone know what it was or what it was called at the time, but I was one of the lucky few who got a TestFlight build quite early on.</p>
+
+<p>It was a great little app, even at that early stage, but the icon let a lot to be desired for me. Casey is many things. A great friend. An excellent developer. A half-decent podcaster. But an artist?</p>
+
+<figure><img src="https://jellystyle-d5a.kxcdn.com/posts/2024/tales-of-a-callsheet-icon/original.jpg" width="2000" height="1125" alt="An app icon centred over a colourful background. It depicts a red magnifying glass with a depiction of a film slate showing in the lens. The clapper stick is open. The background of the icon is a gradient from blue in the top left corner to purple in the bottom right." title="It's no message bubble with feet, but the concept has hands." /><figcaption><p>It&#8217;s no message bubble with feet, but the concept has hands.</p></figcaption></figure>
+
+<p>So I found myself opening up Sketch and getting to work. Could I make an icon before the episode was done?</p><p class="read-more"><a href="https://jellystyle.com/2024/06/callsheet-icon">Read More&#8230;</a></p>]]></description>
+				<link>https://jellystyle.com/2024/06/callsheet-icon</link>
+				<guid isPermaLink="true">https://jellystyle.com/2024/06/callsheet-icon</guid>
+				<dc:creator>Daniel &#8220;Jelly&#8221; Farrelly</dc:creator>
+				<pubDate>Fri, 28 Jun 2024 21:30:00 +1000</pubDate>
+				
+				<enclosure url="https://jellystyle-d5a.kxcdn.com/posts/2024/tales-of-a-callsheet-icon/callsheet-icon.mp3" length="7365255" type="audio/mpeg"/><itunes:author>Daniel &#8220;Jelly&#8221; Farrelly</itunes:author><itunes:duration>7:40</itunes:duration><itunes:image href="https://jellystyle-d5a.kxcdn.com/icons/iphone.png"/><itunes:summary>I was listening to Accidental Tech Podcast one day, and my good mate Casey Liss was chatting away about his upcoming app, Flookup. I don&#8217;t recall if he&#8217;d let anyone know what it was or&#8230;</itunes:summary><itunes:keywords>callsheet,flookup,app icon,icon,ios,casey liss,sketch,design</itunes:keywords>
+			</item>
+					<item>
+				<title><![CDATA[1Password Abandons the Robot]]></title>
+				<description><![CDATA[<figure><img src="https://jellystyle-d5a.kxcdn.com/posts/2021/1password-abandons-the-robot/1password-abandons-the-robot.jpg" width="4000" height="3013" alt="A somber illustration of a humanoid robot sitting against a wall in a dimly lit alley. The robot is partially disassembled, with a cloak draped over its shoulders. It appears abandoned, surrounded by bags of garbage and debris." /></figure>
+
+<p>The internet is mad again, but maybe we should all remember the real victim here.</p><p class="read-more"><a href="https://jellystyle.com/2021/08/1password-abandons-the-robot">Read More&#8230;</a></p>]]></description>
+				<link>https://jellystyle.com/2021/08/1password-abandons-the-robot</link>
+				<guid isPermaLink="true">https://jellystyle.com/2021/08/1password-abandons-the-robot</guid>
+				<dc:creator>Daniel &#8220;Jelly&#8221; Farrelly</dc:creator>
+				<pubDate>Wed, 18 Aug 2021 00:00:00 +1000</pubDate>
+				
+				
+			</item>
+					<item>
+				<title><![CDATA[My Favourite Things: Helpsters]]></title>
+				<description><![CDATA[<figure><img src="https://jellystyle-d5a.kxcdn.com/posts/series/my-favourite-things/helpsters.jpg" width="4000" height="3000" alt="Helpsters" /></figure>
+
+<p>It caught me a little by surprise, but Zephyr and I have really connected with <a href="https://www.apple.com/au/tv-pr/originals/helpsters/">Helpsters</a> on Apple TV. Cody, Scatter, Heart, and Mr. Primm bring a joy to solving problems and helping people that is unmatched, and I appreciate the chance to share something so amazing with Zephyr.</p><p class="read-more"><a href="https://jellystyle.com/2021/08/helpsters">Read More&#8230;</a></p>]]></description>
+				<link>https://jellystyle.com/2021/08/helpsters</link>
+				<guid isPermaLink="true">https://jellystyle.com/2021/08/helpsters</guid>
+				<dc:creator>Daniel &#8220;Jelly&#8221; Farrelly</dc:creator>
+				<pubDate>Wed, 11 Aug 2021 00:00:00 +1000</pubDate>
+				
+				
+			</item>
+					<item>
+				<title><![CDATA[Hourly Comic Day 2020]]></title>
+				<description><![CDATA[<p>I didn&#8217;t do Hourly Comic Day in 2019 due to, well… forgetting… but I was totally prepared to do it this year.</p><p class="read-more"><a href="https://jellystyle.com/2020/02/hourly-comic-day-2020">Read More&#8230;</a></p>]]></description>
+				<link>https://jellystyle.com/2020/02/hourly-comic-day-2020</link>
+				<guid isPermaLink="true">https://jellystyle.com/2020/02/hourly-comic-day-2020</guid>
+				<dc:creator>Daniel &#8220;Jelly&#8221; Farrelly</dc:creator>
+				<pubDate>Sat, 01 Feb 2020 22:49:00 +1100</pubDate>
+				
+				
+			</item>
+					<item>
+				<title><![CDATA[Playing for Fun: Minit]]></title>
+				<description><![CDATA[<figure><img src="https://jellystyle-d5a.kxcdn.com/posts/series/playing-for-fun/playing-for-sword.jpg" width="4000" height="3000" alt="A cartoon illustration of two characters. One dramatically wields a watering can and a sword which emits beams of light, while the other, sporting an eye patch, stands unimpressed with arms crossed. The tagline reads 'Playing for Fun – Just the good stuff.'" title="Playing for Sword" /><figcaption><p>Playing for Sword</p></figcaption></figure>
+
+<p>We never did get a <a href="https://www.relay.fm/playingforfun">Playing for Fun</a> episode about Minit, but I discovered this commissioned illustration in my archives anyway, so here it is!</p><p class="read-more"><a href="https://jellystyle.com/2019/08/playing-for-sword">Read More&#8230;</a></p>]]></description>
+				<link>https://jellystyle.com/2019/08/playing-for-sword</link>
+				<guid isPermaLink="true">https://jellystyle.com/2019/08/playing-for-sword</guid>
+				<dc:creator>Daniel &#8220;Jelly&#8221; Farrelly</dc:creator>
+				<pubDate>Mon, 26 Aug 2019 00:00:00 +1000</pubDate>
+				
+				
+			</item>
+					<item>
+				<title><![CDATA[My Favourite Things: Relay FM]]></title>
+				<description><![CDATA[<figure><img src="https://jellystyle-d5a.kxcdn.com/posts/series/my-favourite-things/relay-fm.jpg" width="4000" height="3000" alt="Relay FM" /></figure>
+
+<p>As the home of many of my favourite podcasts, <a href="https://relay.fm">Relay FM</a> holds a pretty special place in my heart. Thanks to Myke and Stephen for bringing together this wonderful collection of people and shows. You created something truly amazing five years ago!</p><p class="read-more"><a href="https://jellystyle.com/2019/08/relay-fm">Read More&#8230;</a></p>]]></description>
+				<link>https://jellystyle.com/2019/08/relay-fm</link>
+				<guid isPermaLink="true">https://jellystyle.com/2019/08/relay-fm</guid>
+				<dc:creator>Daniel &#8220;Jelly&#8221; Farrelly</dc:creator>
+				<pubDate>Fri, 16 Aug 2019 00:00:00 +1000</pubDate>
+				
+				
+			</item>
+					<item>
+				<title><![CDATA[My Favourite Things: It&#8217;s Alive]]></title>
+				<description><![CDATA[<figure><img src="https://jellystyle-d5a.kxcdn.com/posts/series/my-favourite-things/its-alive.jpg" width="4000" height="3000" alt="It's Alive" /></figure>
+
+<p>The effervescent personality of Brad Leone is what drew me to Bon Appetit&#8217;s <a href="https://www.bonappetit.com/video/series/it-s-alive-with-brad">It&#8217;s Alive</a>, and the zany kitchen adventures are what keep me coming back. Thank you to everyone involved in making this show what it is: Brad, Vinny, Hunzi… who&#8217;s better&#8217;n you?</p><p class="read-more"><a href="https://jellystyle.com/2019/08/its-alive">Read More&#8230;</a></p>]]></description>
+				<link>https://jellystyle.com/2019/08/its-alive</link>
+				<guid isPermaLink="true">https://jellystyle.com/2019/08/its-alive</guid>
+				<dc:creator>Daniel &#8220;Jelly&#8221; Farrelly</dc:creator>
+				<pubDate>Fri, 02 Aug 2019 00:00:00 +1000</pubDate>
+				
+				
+			</item>
+					<item>
+				<title><![CDATA[Playing for Fun: Uncharted: A Thief&#8217;s End]]></title>
+				<description><![CDATA[<figure><img src="https://jellystyle-d5a.kxcdn.com/posts/series/playing-for-fun/playing-for-treasure.jpg" width="4000" height="3000" alt="A dynamic cartoon scene featuring two characters in an Uncharted-inspired scene. One character smokes a cigar confidently, while the other enthusiastically wields a rifle. Bullet trails streak across the background. The tagline reads 'Playing for Fun – Just the good stuff.'" title="Playing for Treasure" /><figcaption><p>Playing for Treasure</p></figcaption></figure>
+
+<p>Maybe the real treasure is the friends that <a href="https://www.mykehurley.net">Myke</a> and <a href="https://www.tiffanyarment.com">Tiff</a> made along the way, in this commissioned illustration for the newest <a href="https://www.relay.fm/playingforfun">Playing for Fun</a> episode about Uncharted: A Thief&#8217;s End!</p><p class="read-more"><a href="https://jellystyle.com/2019/07/playing-for-treasure">Read More&#8230;</a></p>]]></description>
+				<link>https://jellystyle.com/2019/07/playing-for-treasure</link>
+				<guid isPermaLink="true">https://jellystyle.com/2019/07/playing-for-treasure</guid>
+				<dc:creator>Daniel &#8220;Jelly&#8221; Farrelly</dc:creator>
+				<pubDate>Tue, 30 Jul 2019 00:00:00 +1000</pubDate>
+				
+				
+			</item>
+			</channel>
+</rss>

@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:media="http://search.yahoo.com/mrss/" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+  <channel>
+    <atom:link href="https://feeds.simplecast.com/ASAdCBih" rel="self" title="MP3 Audio" type="application/atom+xml"/>
+    <atom:link href="https://simplecast.superfeedr.com" rel="hub" xmlns="http://www.w3.org/2005/Atom"/>
+    <generator>https://simplecast.com</generator>
+    <title>Crash Course Pods: The Universe</title>
+    <description>Dr. Katie Mack, a theoretical astrophysicist, walks #1 New York Times bestselling author John Green through the history of the entire universe - including the parts that haven’t been written yet.</description>
+    <copyright>Complexly</copyright>
+    <language>en</language>
+    <pubDate>Wed, 11 Sep 2024 07:00:00 +0000</pubDate>
+    <lastBuildDate>Wed, 11 Sep 2024 07:00:15 +0000</lastBuildDate>
+    <image>
+      <link>https://crash-course-pods-the-universe.simplecast.com</link>
+      <title>Crash Course Pods: The Universe</title>
+      <url>https://image.simplecastcdn.com/images/668f0185-dfe8-4091-9640-238097cd5bed/f790f606-d50e-45bf-b0e2-cb33052e6e45/3000x3000/ccpod-coverart-alt-1.jpg?aid=rss_feed</url>
+    </image>
+    <link>https://crash-course-pods-the-universe.simplecast.com</link>
+    <itunes:type>episodic</itunes:type>
+    <itunes:summary>Dr. Katie Mack, a theoretical astrophysicist, walks #1 New York Times bestselling author John Green through the history of the entire universe - including the parts that haven’t been written yet.</itunes:summary>
+    <itunes:author>Crash Course Pods, Complexly</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://image.simplecastcdn.com/images/668f0185-dfe8-4091-9640-238097cd5bed/f790f606-d50e-45bf-b0e2-cb33052e6e45/3000x3000/ccpod-coverart-alt-1.jpg?aid=rss_feed"/>
+    <itunes:new-feed-url>https://feeds.simplecast.com/ASAdCBih</itunes:new-feed-url>
+    <itunes:keywords>astronomy, complexly, crash course, john green</itunes:keywords>
+    <itunes:owner>
+      <itunes:name>Complexly</itunes:name>
+      <itunes:email>seth@complexly.com</itunes:email>
+    </itunes:owner>
+    <itunes:category text="Science">
+      <itunes:category text="Astronomy"/>
+    </itunes:category>
+    <itunes:category text="Science">
+      <itunes:category text="Physics"/>
+    </itunes:category>
+    <itunes:category text="Education">
+      <itunes:category text="Courses"/>
+    </itunes:category>
+    <item>
+      <guid isPermaLink="false">0c7fc558-0073-4573-b462-dd077b5990df</guid>
+      <title>Ep. 11: How It All Ends</title>
+      <description><![CDATA[<p>In our last episode, Dr. Katie Mack and John Green discuss what the ultimate fate of the universe might look like. </p><p>Head to https://policygenius.com/crashcourse to get your free life insurance quotes and see how much you could save.</p><p>This show is a production of Complexly. If you want to help keep Crash Course free for everyone, forever, you can join our community on Patreon at  http://www.patreon.com/crashcourse </p>
+]]></description>
+      <pubDate>Wed, 11 Sep 2024 07:00:00 +0000</pubDate>
+      <author>seth@complexly.com (Complexly)</author>
+      <link>https://crash-course-pods-the-universe.simplecast.com/episodes/ep-11-how-it-all-ends-g_dgTPkt</link>
+      <content:encoded><![CDATA[<p>In our last episode, Dr. Katie Mack and John Green discuss what the ultimate fate of the universe might look like. </p><p>Head to https://policygenius.com/crashcourse to get your free life insurance quotes and see how much you could save.</p><p>This show is a production of Complexly. If you want to help keep Crash Course free for everyone, forever, you can join our community on Patreon at  http://www.patreon.com/crashcourse </p>
+]]></content:encoded>
+      <enclosure length="71345915" type="audio/mpeg" url="https://prfx.byspotify.com/e/afp-8544.calisto.simplecastaudio.com/a8610b82-9fe9-4579-88e4-2fa530abbf60/episodes/e0e56ce2-8e35-4a26-9486-941942f9daca/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=a8610b82-9fe9-4579-88e4-2fa530abbf60&amp;awEpisodeId=e0e56ce2-8e35-4a26-9486-941942f9daca&amp;feed=ASAdCBih"/>
+      <itunes:title>Ep. 11: How It All Ends</itunes:title>
+      <itunes:author>Complexly</itunes:author>
+      <itunes:duration>01:14:18</itunes:duration>
+      <itunes:summary>In our final episode, Dr. Katie Mack and John Green discuss what the ultimate fate of the universe might look like. </itunes:summary>
+      <itunes:subtitle>In our final episode, Dr. Katie Mack and John Green discuss what the ultimate fate of the universe might look like. </itunes:subtitle>
+      <itunes:keywords>understanding the universe, astrophysicist, universe, perimeter institute, dftba, physics teaching, crash course podcast, the future of the universe, katie mack, education podcast, science communication, podcast, hank green, john green, education, dark energy, green, crash course, science project, science, cosmos, vlogbrothers, secrets of the universe, physics, dark matter, john green podcast, timeline of the universe, physics podcast, dear hank &amp; john</itunes:keywords>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>11</itunes:episode>
+      <itunes:season>1</itunes:season>
+    </item>
+    <item>
+      <guid isPermaLink="false">2db262cd-574b-4df0-9713-e305eb7c8c40</guid>
+      <title>Ep. 10: The Future</title>
+      <description><![CDATA[<p>In this episode, Dr. Katie Mack gives John Green an idea of what to expect for the future of our universe. </p><p>Head to https://policygenius.com/crashcourse to get your free life insurance quotes and see how much you could save.</p><p>This show is a production of Complexly. If you want to help keep Crash Course free for everyone, forever, you can join our community on Patreon at  http://www.patreon.com/crashcourse </p>
+]]></description>
+      <pubDate>Wed, 28 Aug 2024 07:00:00 +0000</pubDate>
+      <author>seth@complexly.com (Complexly)</author>
+      <link>https://crash-course-pods-the-universe.simplecast.com/episodes/ep-10-the-future-t59_BwcO</link>
+      <content:encoded><![CDATA[<p>In this episode, Dr. Katie Mack gives John Green an idea of what to expect for the future of our universe. </p><p>Head to https://policygenius.com/crashcourse to get your free life insurance quotes and see how much you could save.</p><p>This show is a production of Complexly. If you want to help keep Crash Course free for everyone, forever, you can join our community on Patreon at  http://www.patreon.com/crashcourse </p>
+]]></content:encoded>
+      <enclosure length="56116731" type="audio/mpeg" url="https://prfx.byspotify.com/e/afp-8544.calisto.simplecastaudio.com/a8610b82-9fe9-4579-88e4-2fa530abbf60/episodes/68a99f7f-a8d3-4476-8b10-efa5bde4fd17/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=a8610b82-9fe9-4579-88e4-2fa530abbf60&amp;awEpisodeId=68a99f7f-a8d3-4476-8b10-efa5bde4fd17&amp;feed=ASAdCBih"/>
+      <itunes:title>Ep. 10: The Future</itunes:title>
+      <itunes:author>Complexly</itunes:author>
+      <itunes:duration>00:58:26</itunes:duration>
+      <itunes:summary>In this episode, Dr. Katie Mack gives John Green an idea of what to expect for the future of our universe. </itunes:summary>
+      <itunes:subtitle>In this episode, Dr. Katie Mack gives John Green an idea of what to expect for the future of our universe. </itunes:subtitle>
+      <itunes:keywords>understanding the universe, astrophysicist, universe, perimeter institute, dftba, physics teaching, crash course podcast, the future of the universe, katie mack, education podcast, science communication, podcast, hank green, john green, education, dark energy, green, crash course, science, cosmos, science podcast, vlogbrothers, secrets of the universe, physics, dark matter, john green podcast, timeline of the universe, physics podcast, dear hank &amp; john</itunes:keywords>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>10</itunes:episode>
+      <itunes:season>1</itunes:season>
+    </item>
+    <item>
+      <guid isPermaLink="false">3759435c-79d9-4e48-9749-9ffa4c66bf23</guid>
+      <title>Ep. 9: The Cosmos and Us</title>
+      <description><![CDATA[<p>In our journey through the history of the entire universe, we have finally reached the present. Before we continue moving forward in our timeline, John has some questions for Katie that he's been holding back. </p><p>Head to https://policygenius.com/crashcourse to get your free life insurance quotes and see how much you could save.</p><p>This show is a production of Complexly. If you want to help keep Crash Course free for everyone, forever, you can join our community on Patreon at  http://www.patreon.com/crashcourse </p>
+]]></description>
+      <pubDate>Wed, 14 Aug 2024 07:00:00 +0000</pubDate>
+      <author>seth@complexly.com (Complexly)</author>
+      <link>https://crash-course-pods-the-universe.simplecast.com/episodes/ep-9-the-cosmos-and-us-wuUXoTse</link>
+      <content:encoded><![CDATA[<p>In our journey through the history of the entire universe, we have finally reached the present. Before we continue moving forward in our timeline, John has some questions for Katie that he's been holding back. </p><p>Head to https://policygenius.com/crashcourse to get your free life insurance quotes and see how much you could save.</p><p>This show is a production of Complexly. If you want to help keep Crash Course free for everyone, forever, you can join our community on Patreon at  http://www.patreon.com/crashcourse </p>
+]]></content:encoded>
+      <enclosure length="54840832" type="audio/mpeg" url="https://prfx.byspotify.com/e/afp-8544.calisto.simplecastaudio.com/a8610b82-9fe9-4579-88e4-2fa530abbf60/episodes/4477b5a3-4546-431c-a5fc-eeacba3252e2/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=a8610b82-9fe9-4579-88e4-2fa530abbf60&amp;awEpisodeId=4477b5a3-4546-431c-a5fc-eeacba3252e2&amp;feed=ASAdCBih"/>
+      <itunes:title>Ep. 9: The Cosmos and Us</itunes:title>
+      <itunes:author>Complexly</itunes:author>
+      <itunes:duration>00:57:00</itunes:duration>
+      <itunes:summary>In our journey through the history of the entire universe, we have reached the present. Before we continue moving forward in our timeline, John has some questions for Katie that he&apos;s been holding back. </itunes:summary>
+      <itunes:subtitle>In our journey through the history of the entire universe, we have reached the present. Before we continue moving forward in our timeline, John has some questions for Katie that he&apos;s been holding back. </itunes:subtitle>
+      <itunes:keywords>understanding the universe, astrophysicist, universe, perimeter institute, dftba, physics teaching, crash course podcast, the future of the universe, katie mack, education podcast, science communication, podcast, hank green, john green, education, complexly, dark energy, green, crash course, science, cosmos, science podcast, vlogbrothers, secrets of the universe, physics, dark matter, john green podcast, timeline of the universe, physics podcast, dear hank &amp; john</itunes:keywords>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>9</itunes:episode>
+      <itunes:season>1</itunes:season>
+    </item>
+    <item>
+      <guid isPermaLink="false">86677d91-3bc8-40f0-8991-fd3c4499b122</guid>
+      <title>Ep. 8: Life In Our Universe</title>
+      <description><![CDATA[<p>In this episode, Katie Mack and John Green discuss why life was able to happen. </p><p>Head to https://policygenius.com/crashcourse to get your free life insurance quotes and see how much you could save. </p><p>This show is a production of Complexly. If you want to help keep Crash Course free for everyone, forever, you can join our community on Patreon at http://www.patreon.com/crashcourse</p>
+]]></description>
+      <pubDate>Wed, 31 Jul 2024 07:00:00 +0000</pubDate>
+      <author>seth@complexly.com (Complexly)</author>
+      <link>https://crash-course-pods-the-universe.simplecast.com/episodes/ep-8-life-in-our-universe-BSZaGGPw</link>
+      <content:encoded><![CDATA[<p>In this episode, Katie Mack and John Green discuss why life was able to happen. </p><p>Head to https://policygenius.com/crashcourse to get your free life insurance quotes and see how much you could save. </p><p>This show is a production of Complexly. If you want to help keep Crash Course free for everyone, forever, you can join our community on Patreon at http://www.patreon.com/crashcourse</p>
+]]></content:encoded>
+      <enclosure length="60664854" type="audio/mpeg" url="https://prfx.byspotify.com/e/afp-8544.calisto.simplecastaudio.com/a8610b82-9fe9-4579-88e4-2fa530abbf60/episodes/fccedf2d-344e-4536-a6fc-32790f8db81e/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=a8610b82-9fe9-4579-88e4-2fa530abbf60&amp;awEpisodeId=fccedf2d-344e-4536-a6fc-32790f8db81e&amp;feed=ASAdCBih"/>
+      <itunes:title>Ep. 8: Life In Our Universe</itunes:title>
+      <itunes:author>Complexly</itunes:author>
+      <itunes:duration>01:02:48</itunes:duration>
+      <itunes:summary>In this episode, Katie Mack and John Green discuss why life was able to happen. </itunes:summary>
+      <itunes:subtitle>In this episode, Katie Mack and John Green discuss why life was able to happen. </itunes:subtitle>
+      <itunes:keywords>understanding the universe, astrophysicist, universe, perimeter institute, dftba, physics teaching, crash course podcast, the future of the universe, katie mack, education podcast, science communication, podcast, hank green, john green, education, complexly, dark energy, green, crash course, science, cosmos, science podcast, vlogbrothers, secrets of the universe, physics, dark matter, john green podcast, timeline of the universe, physics podcast, dear hank &amp; john</itunes:keywords>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>8</itunes:episode>
+      <itunes:season>1</itunes:season>
+    </item>
+    <item>
+      <guid isPermaLink="false">dcf9a3b4-d88d-4de1-a394-78bb6884ff43</guid>
+      <title>Ep. 7: What’s Keeping the Stars Apart</title>
+      <description><![CDATA[<p>In this episode, Katie Mack and John Green discuss the wonder keeping the stars apart... dark energy.</p><p>Head to https://policygenius.com/crashcourse to get your free life insurance quotes and see how much you could save.<br /><br />This show is a production of Complexly. If you want to help keep Crash Course free for everyone, forever, you can join our community on Patreon at  http://www.patreon.com/crashcourse </p>
+]]></description>
+      <pubDate>Wed, 17 Jul 2024 07:00:00 +0000</pubDate>
+      <author>seth@complexly.com (Complexly)</author>
+      <link>https://crash-course-pods-the-universe.simplecast.com/episodes/ep-7-whats-keeping-the-stars-apart-OSHAFrwE</link>
+      <content:encoded><![CDATA[<p>In this episode, Katie Mack and John Green discuss the wonder keeping the stars apart... dark energy.</p><p>Head to https://policygenius.com/crashcourse to get your free life insurance quotes and see how much you could save.<br /><br />This show is a production of Complexly. If you want to help keep Crash Course free for everyone, forever, you can join our community on Patreon at  http://www.patreon.com/crashcourse </p>
+]]></content:encoded>
+      <enclosure length="57835811" type="audio/mpeg" url="https://prfx.byspotify.com/e/afp-8544.calisto.simplecastaudio.com/a8610b82-9fe9-4579-88e4-2fa530abbf60/episodes/c4c6a630-b349-4d57-abf5-19016ffa6068/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=a8610b82-9fe9-4579-88e4-2fa530abbf60&amp;awEpisodeId=c4c6a630-b349-4d57-abf5-19016ffa6068&amp;feed=ASAdCBih"/>
+      <itunes:title>Ep. 7: What’s Keeping the Stars Apart</itunes:title>
+      <itunes:author>Complexly</itunes:author>
+      <itunes:duration>01:00:14</itunes:duration>
+      <itunes:summary>In this episode, Katie Mack and John Green discuss the wonder keeping the stars apart... dark energy.</itunes:summary>
+      <itunes:subtitle>In this episode, Katie Mack and John Green discuss the wonder keeping the stars apart... dark energy.</itunes:subtitle>
+      <itunes:keywords>understanding the universe, astrophysicist, universe, perimeter institute, dftba, physics teaching, crash course podcast, the future of the universe, katie mack, education podcast, science communication, podcast, hank green, john green, education, complexly, dark energy, dear hank&amp; john, green, crash course, science, cosmos, science podcast, vlogbrothers, secrets of the universe, physics, dark matter, john green podcast, timeline of the universe, physics podcast</itunes:keywords>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>7</itunes:episode>
+      <itunes:season>1</itunes:season>
+    </item>
+    <item>
+      <guid isPermaLink="false">9f54c35a-da81-42cb-a4ff-298d7f324d93</guid>
+      <title>Ep. 6: The Story of Dark Matter</title>
+      <description><![CDATA[<p>"How do we know that dark matter is there?"  </p><p>In this episode, Dr. Katie Mack and John Green unpack the full story of dark matter.</p><p>Head to https://policygenius.com/crashcourse to get your free life insurance quotes and see how much you could save.<br /><br />This show is a production of Complexly. If you want to help keep Crash Course free for everyone, forever, you can join our community on Patreon at  http://www.patreon.com/crashcourse </p>
+]]></description>
+      <pubDate>Wed, 3 Jul 2024 07:00:00 +0000</pubDate>
+      <author>seth@complexly.com (Complexly)</author>
+      <link>https://crash-course-pods-the-universe.simplecast.com/episodes/ep-6-the-story-of-dark-matter-BaRkAD4i</link>
+      <content:encoded><![CDATA[<p>"How do we know that dark matter is there?"  </p><p>In this episode, Dr. Katie Mack and John Green unpack the full story of dark matter.</p><p>Head to https://policygenius.com/crashcourse to get your free life insurance quotes and see how much you could save.<br /><br />This show is a production of Complexly. If you want to help keep Crash Course free for everyone, forever, you can join our community on Patreon at  http://www.patreon.com/crashcourse </p>
+]]></content:encoded>
+      <enclosure length="66386378" type="audio/mpeg" url="https://prfx.byspotify.com/e/afp-8544.calisto.simplecastaudio.com/a8610b82-9fe9-4579-88e4-2fa530abbf60/episodes/0113368e-21b0-4315-85ef-be3946a24840/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=a8610b82-9fe9-4579-88e4-2fa530abbf60&amp;awEpisodeId=0113368e-21b0-4315-85ef-be3946a24840&amp;feed=ASAdCBih"/>
+      <itunes:title>Ep. 6: The Story of Dark Matter</itunes:title>
+      <itunes:author>Complexly</itunes:author>
+      <itunes:duration>01:08:09</itunes:duration>
+      <itunes:summary>&quot;How do we know that dark matter is there?&quot;  In this episode, Dr. Katie Mack and John Green unpack the full story of dark matter.</itunes:summary>
+      <itunes:subtitle>&quot;How do we know that dark matter is there?&quot;  In this episode, Dr. Katie Mack and John Green unpack the full story of dark matter.</itunes:subtitle>
+      <itunes:keywords>understanding the universe, astrophysicist, universe, physics podcsat, perimeter institute, dftba, physics teaching, crash course podcast, the future of the universe, katie mack, education podcast, science communication, podcast, hank green, john green, education, complexly, green, crash course, science, cosmos, science podcast, vlogbrothers, secrets of the universe, physics, dark matter, john green podcast, timeline of the universe, dear hank &amp; john</itunes:keywords>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>6</itunes:episode>
+      <itunes:season>1</itunes:season>
+    </item>
+    <item>
+      <guid isPermaLink="false">6407309d-cbb6-4343-a26f-2640ec6b3bdf</guid>
+      <title>Ep. 5: Black Holes</title>
+      <description><![CDATA[<p>In this episode, John and Katie take a break from talking through the universe's timeline to focus on a mystery of our cosmos: black holes.</p><p>Head to https://policygenius.com/crashcourse to get your free life insurance quotes and see how much you could save.<br /><br />This show is a production of Complexly. If you want to help keep Crash Course free for everyone, forever, you can join our community on Patreon at  http://www.patreon.com/crashcourse </p>
+]]></description>
+      <pubDate>Wed, 19 Jun 2024 09:00:00 +0000</pubDate>
+      <author>seth@complexly.com (Complexly)</author>
+      <link>https://crash-course-pods-the-universe.simplecast.com/episodes/ep-5-black-holes-LmH_L0fJ</link>
+      <content:encoded><![CDATA[<p>In this episode, John and Katie take a break from talking through the universe's timeline to focus on a mystery of our cosmos: black holes.</p><p>Head to https://policygenius.com/crashcourse to get your free life insurance quotes and see how much you could save.<br /><br />This show is a production of Complexly. If you want to help keep Crash Course free for everyone, forever, you can join our community on Patreon at  http://www.patreon.com/crashcourse </p>
+]]></content:encoded>
+      <enclosure length="63498320" type="audio/mpeg" url="https://prfx.byspotify.com/e/afp-8544.calisto.simplecastaudio.com/a8610b82-9fe9-4579-88e4-2fa530abbf60/episodes/5d2c676d-e1fe-4715-9e44-98ad38a473e4/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=a8610b82-9fe9-4579-88e4-2fa530abbf60&amp;awEpisodeId=5d2c676d-e1fe-4715-9e44-98ad38a473e4&amp;feed=ASAdCBih"/>
+      <itunes:title>Ep. 5: Black Holes</itunes:title>
+      <itunes:author>Complexly</itunes:author>
+      <itunes:duration>01:05:05</itunes:duration>
+      <itunes:summary>In this episode, John and Katie take a break from talking through the universe&apos;s timeline to focus on a mystery of our cosmos: black holes.</itunes:summary>
+      <itunes:subtitle>In this episode, John and Katie take a break from talking through the universe&apos;s timeline to focus on a mystery of our cosmos: black holes.</itunes:subtitle>
+      <itunes:keywords>understanding the universe, astrophysicist, astrophysics, universe, perimeter institute, dftba, physics teaching, crash course podcast, the future of the universe, katie mack, education podcast, science communication, podcast, hank green, john green, education, complexly, crashcourse, green, crash course, science, cosmos, science podcast, vlogbrothers, secrets of the universe, physics, dark matter, john green podcast, timeline of the universe, physics podcast, dear hank &amp; john</itunes:keywords>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>5</itunes:episode>
+      <itunes:season>1</itunes:season>
+    </item>
+    <item>
+      <guid isPermaLink="false">a451ab21-d117-4445-be69-a880a6a231dd</guid>
+      <title>Ep. 4: When The Stars Turned On</title>
+      <description><![CDATA[<p>"Is free will still in the equation?"</p><p>In this episode, the universe begins to become visible to itself. Dr. Katie Mack teaches John Green about the moment the stars turned on, while John seeks to answer one question... do humans matter to the universe? </p><p>Head to https://policygenius.com/crashcourse to get your free life insurance quotes and see how much you could save.<br /><br />This show is a production of Complexly. If you want to help keep Crash Course free for everyone, forever, you can join our community on Patreon at  http://www.patreon.com/crashcourse </p>
+]]></description>
+      <pubDate>Wed, 5 Jun 2024 07:00:00 +0000</pubDate>
+      <author>seth@complexly.com (Complexly)</author>
+      <link>https://crash-course-pods-the-universe.simplecast.com/episodes/ep-4-when-the-stars-turned-on-dERpWybc</link>
+      <content:encoded><![CDATA[<p>"Is free will still in the equation?"</p><p>In this episode, the universe begins to become visible to itself. Dr. Katie Mack teaches John Green about the moment the stars turned on, while John seeks to answer one question... do humans matter to the universe? </p><p>Head to https://policygenius.com/crashcourse to get your free life insurance quotes and see how much you could save.<br /><br />This show is a production of Complexly. If you want to help keep Crash Course free for everyone, forever, you can join our community on Patreon at  http://www.patreon.com/crashcourse </p>
+]]></content:encoded>
+      <enclosure length="56441673" type="audio/mpeg" url="https://prfx.byspotify.com/e/afp-8544.calisto.simplecastaudio.com/a8610b82-9fe9-4579-88e4-2fa530abbf60/episodes/74ddb62d-ee37-44af-9db1-3634352ccf85/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=a8610b82-9fe9-4579-88e4-2fa530abbf60&amp;awEpisodeId=74ddb62d-ee37-44af-9db1-3634352ccf85&amp;feed=ASAdCBih"/>
+      <itunes:title>Ep. 4: When The Stars Turned On</itunes:title>
+      <itunes:author>Complexly</itunes:author>
+      <itunes:duration>00:58:11</itunes:duration>
+      <itunes:summary>In this episode, the universe begins to become visible to itself. Dr. Katie Mack teaches John Green about the moment the stars turned on, while John seeks to answer one question... do humans matter to the universe? </itunes:summary>
+      <itunes:subtitle>In this episode, the universe begins to become visible to itself. Dr. Katie Mack teaches John Green about the moment the stars turned on, while John seeks to answer one question... do humans matter to the universe? </itunes:subtitle>
+      <itunes:keywords>understanding the universe, astrophysicist, astrophysics, universe, perimeter institute, dftba, physics teaching, crash course podcast, the future of the universe, katie mack, education podcast, science communication, podcast, hank green, john green, education, complexly, crashcourse, green, crash course, science, cosmos, science podcast, vlogbrothers, secrets of the universe, physics, dark matter, john green podcast, timeline of the universe, dear hank and john, physics podcast</itunes:keywords>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>4</itunes:episode>
+      <itunes:season>1</itunes:season>
+    </item>
+    <item>
+      <guid isPermaLink="false">6b1d7cda-d7df-45dd-8a1c-390ba2c72afc</guid>
+      <title>Ep. 3: The Dark Ages of the Cosmos</title>
+      <description><![CDATA[<p>"The only thing that could have happened, happened" </p><p>In this episode, the universe as we know it starts to come into focus. Dr. Katie Mack teaches John Green about the cosmic dark ages, the possibility of a multiverse, and the connection between the hot, dense early universe and today.</p><p>Head to https://policygenius.com/crashcourse to get your free life insurance quotes and see how much you could save.<br /><br />This show is a production of Complexly. If you want to help keep Crash Course free for everyone, forever, you can join our community on Patreon at  http://www.patreon.com/crashcourse </p>
+]]></description>
+      <pubDate>Wed, 22 May 2024 07:00:00 +0000</pubDate>
+      <author>seth@complexly.com (Complexly)</author>
+      <link>https://crash-course-pods-the-universe.simplecast.com/episodes/ep-3-the-dark-ages-of-the-cosmos-eAtUL6AH</link>
+      <content:encoded><![CDATA[<p>"The only thing that could have happened, happened" </p><p>In this episode, the universe as we know it starts to come into focus. Dr. Katie Mack teaches John Green about the cosmic dark ages, the possibility of a multiverse, and the connection between the hot, dense early universe and today.</p><p>Head to https://policygenius.com/crashcourse to get your free life insurance quotes and see how much you could save.<br /><br />This show is a production of Complexly. If you want to help keep Crash Course free for everyone, forever, you can join our community on Patreon at  http://www.patreon.com/crashcourse </p>
+]]></content:encoded>
+      <enclosure length="50631093" type="audio/mpeg" url="https://prfx.byspotify.com/e/afp-8544.calisto.simplecastaudio.com/a8610b82-9fe9-4579-88e4-2fa530abbf60/episodes/1f4b5178-5be8-46db-839e-fc35fff3a4b5/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=a8610b82-9fe9-4579-88e4-2fa530abbf60&amp;awEpisodeId=1f4b5178-5be8-46db-839e-fc35fff3a4b5&amp;feed=ASAdCBih"/>
+      <itunes:title>Ep. 3: The Dark Ages of the Cosmos</itunes:title>
+      <itunes:author>Complexly</itunes:author>
+      <itunes:duration>00:52:11</itunes:duration>
+      <itunes:summary>In this episode, the universe as we know it starts to come into focus. Dr. Katie Mack teaches John Green about the cosmic dark ages, the possibility of a multiverse, and the connection between the hot, dense early universe and today.</itunes:summary>
+      <itunes:subtitle>In this episode, the universe as we know it starts to come into focus. Dr. Katie Mack teaches John Green about the cosmic dark ages, the possibility of a multiverse, and the connection between the hot, dense early universe and today.</itunes:subtitle>
+      <itunes:keywords>understanding the universe, astrophysicist, astrophysics, universe, perimeter institute, dftba, physics teaching, crash course podcast, the future of the universe, katie mack, education podcast, science communication, podcast, hank green, john green, education, complexly, crashcourse, green, crash course, science, cosmos, science podcast, vlogbrothers, secrets of the universe, physics, dark matter, john green podcast, timeline of the universe, dear hank and john, physics podcast</itunes:keywords>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>3</itunes:episode>
+      <itunes:season>1</itunes:season>
+    </item>
+    <item>
+      <guid isPermaLink="false">5f23101c-7de3-4e9f-a9ca-a2d173ad6096</guid>
+      <title>Ep. 2: Why We Can Exist</title>
+      <description><![CDATA[<p>"That’s why we’re here. Something broke."</p><p>Head to https://policygenius.com/crashcourse to get your free life insurance quotes and see how much you could save. <br /><br />In episode 2 of their journey through the history of the universe, Dr. Katie Mack and John Green discuss the fundamental forces of nature, the tiny ovens we know as particle colliders, and how we all can exist.</p>
+]]></description>
+      <pubDate>Wed, 8 May 2024 07:00:00 +0000</pubDate>
+      <author>seth@complexly.com (Complexly)</author>
+      <link>https://crash-course-pods-the-universe.simplecast.com/episodes/ep-2-why-we-can-exist-JREW39Ar</link>
+      <content:encoded><![CDATA[<p>"That’s why we’re here. Something broke."</p><p>Head to https://policygenius.com/crashcourse to get your free life insurance quotes and see how much you could save. <br /><br />In episode 2 of their journey through the history of the universe, Dr. Katie Mack and John Green discuss the fundamental forces of nature, the tiny ovens we know as particle colliders, and how we all can exist.</p>
+]]></content:encoded>
+      <enclosure length="42962733" type="audio/mpeg" url="https://prfx.byspotify.com/e/afp-8544.calisto.simplecastaudio.com/a8610b82-9fe9-4579-88e4-2fa530abbf60/episodes/6cbf5857-0dfd-42c4-b207-cb7a6d56d2d2/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=a8610b82-9fe9-4579-88e4-2fa530abbf60&amp;awEpisodeId=6cbf5857-0dfd-42c4-b207-cb7a6d56d2d2&amp;feed=ASAdCBih"/>
+      <itunes:title>Ep. 2: Why We Can Exist</itunes:title>
+      <itunes:author>Complexly</itunes:author>
+      <itunes:duration>00:44:23</itunes:duration>
+      <itunes:summary>Dr. Katie Mack and John Green discuss the fundamental forces of nature, the tiny ovens we know as particle colliders, and how we all can exist.</itunes:summary>
+      <itunes:subtitle>Dr. Katie Mack and John Green discuss the fundamental forces of nature, the tiny ovens we know as particle colliders, and how we all can exist.</itunes:subtitle>
+      <itunes:keywords>understanding the universe, astrophysicist, astrophysics, universe, perimeter institute, dftba, physics teaching, crash course podcast, the future of the universe, katie mack, education podcast, science communication, podcast, hank green, john green, education, complexly, crashcourse, green, crash course, science, cosmos, science podcast, vlogbrothers, secrets of the universe, physics, dark matter, john green podcast, timeline of the universe, dear hank and john, physics podcast</itunes:keywords>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>2</itunes:episode>
+      <itunes:season>1</itunes:season>
+    </item>
+    <item>
+      <guid isPermaLink="false">8bb2d77f-cd46-4f26-a17d-7912693fdf69</guid>
+      <title>Ep. 1: The First Fraction of a Second</title>
+      <description><![CDATA[<p>"Part of me was there?" <br /><br />Dr. Katie Mack teaches John Green about the beginning of the Universe - including that we are not just made of stardust; we are also made of Big Bang stuff, with pieces of us directly born in the vast, first cacophony.</p><p>Head to https://policygenius.com/crashcourse to get your free life insurance quotes and see how much you could save.<br /><br />This show is a production of Complexly. If you want to help keep Crash Course free for everyone, forever, you can join our community on Patreon at  http://www.patreon.com/crashcourse </p>
+]]></description>
+      <pubDate>Wed, 24 Apr 2024 07:00:00 +0000</pubDate>
+      <author>seth@complexly.com (Complexly)</author>
+      <link>https://crash-course-pods-the-universe.simplecast.com/episodes/episode-1-part-of-me-was-there-E0IjUeEt</link>
+      <content:encoded><![CDATA[<p>"Part of me was there?" <br /><br />Dr. Katie Mack teaches John Green about the beginning of the Universe - including that we are not just made of stardust; we are also made of Big Bang stuff, with pieces of us directly born in the vast, first cacophony.</p><p>Head to https://policygenius.com/crashcourse to get your free life insurance quotes and see how much you could save.<br /><br />This show is a production of Complexly. If you want to help keep Crash Course free for everyone, forever, you can join our community on Patreon at  http://www.patreon.com/crashcourse </p>
+]]></content:encoded>
+      <enclosure length="46893895" type="audio/mpeg" url="https://prfx.byspotify.com/e/afp-8544.calisto.simplecastaudio.com/a8610b82-9fe9-4579-88e4-2fa530abbf60/episodes/5966c1a0-d8df-48f7-8036-9c96b092b83d/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=a8610b82-9fe9-4579-88e4-2fa530abbf60&amp;awEpisodeId=5966c1a0-d8df-48f7-8036-9c96b092b83d&amp;feed=ASAdCBih"/>
+      <itunes:title>Ep. 1: The First Fraction of a Second</itunes:title>
+      <itunes:author>Complexly</itunes:author>
+      <itunes:duration>00:48:37</itunes:duration>
+      <itunes:summary>Dr. Katie Mack teaches John Green about the beginning of the Universe - including that we are not just made of stardust; we are also made of Big Bang stuff, with pieces of us directly born in the vast, first cacophony.</itunes:summary>
+      <itunes:subtitle>Dr. Katie Mack teaches John Green about the beginning of the Universe - including that we are not just made of stardust; we are also made of Big Bang stuff, with pieces of us directly born in the vast, first cacophony.</itunes:subtitle>
+      <itunes:keywords>understanding the universe, astrophysicist, astrophysics, universe, perimeter institute, dftba, physics teaching, crash course podcast, the future of the universe, katie mack, education podcast, science communication, podcast, hank green, john green, education, complexly, crashcourse, green, crash course, science, cosmos, science podcast, vlogbrothers, secrets of the universe, physics, dark matter, john green podcast, timeline of the universe, dear hank and john, physics podcast</itunes:keywords>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>1</itunes:episode>
+      <itunes:season>1</itunes:season>
+    </item>
+    <item>
+      <guid isPermaLink="false">07e4befe-2c4a-4bfd-85d1-1b490ee51b4f</guid>
+      <title>Trailer: The Universe with John Green and Dr. Katie Mack</title>
+      <description><![CDATA[Join Dr. Katie Mack, a theoretical astrophysicist, and #1 New York Times bestselling author John Green as they walk through the history of the entire universe - including the parts that haven’t been written yet. The Universe debuts on April 24th.
+]]></description>
+      <pubDate>Wed, 10 Apr 2024 15:37:02 +0000</pubDate>
+      <author>seth@complexly.com (Katie Mack, Crash Course, John Green)</author>
+      <link>https://crash-course-pods-the-universe.simplecast.com/episodes/trailer-the-universe-with-john-green-and-dr-katie-mack-6YvUe4ZN</link>
+      <media:thumbnail height="720" url="https://image.simplecastcdn.com/images/6eb21524-f059-4298-a94d-7263efd4932d/630c4a53-9a21-418b-87cc-c680d02d424f/ccpods-trailer-tn-01.jpg" width="1280"/>
+      <enclosure length="2184063" type="audio/mpeg" url="https://prfx.byspotify.com/e/afp-8544.calisto.simplecastaudio.com/a8610b82-9fe9-4579-88e4-2fa530abbf60/episodes/230e72c4-63dd-485b-8d5a-5309b3329268/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=a8610b82-9fe9-4579-88e4-2fa530abbf60&amp;awEpisodeId=230e72c4-63dd-485b-8d5a-5309b3329268&amp;feed=ASAdCBih"/>
+      <itunes:title>Trailer: The Universe with John Green and Dr. Katie Mack</itunes:title>
+      <itunes:author>Katie Mack, Crash Course, John Green</itunes:author>
+      <itunes:image href="https://image.simplecastcdn.com/images/6eb21524-f059-4298-a94d-7263efd4932d/e7feb8c5-64ce-423a-bcc7-81115b9a4b35/3000x3000/podlogotreatment4alt-1.jpg?aid=rss_feed"/>
+      <itunes:duration>00:02:13</itunes:duration>
+      <itunes:summary>Join Dr. Katie Mack, a theoretical astrophysicist, and #1 New York Times bestselling author John Green as they walk through the history of the entire universe - including the parts that haven’t been written yet. The Universe debuts on April 24th.</itunes:summary>
+      <itunes:subtitle>Join Dr. Katie Mack, a theoretical astrophysicist, and #1 New York Times bestselling author John Green as they walk through the history of the entire universe - including the parts that haven’t been written yet. The Universe debuts on April 24th.</itunes:subtitle>
+      <itunes:keywords>astrophysics, universe, katie mack, john green, complexly, crash course, cosmology</itunes:keywords>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>trailer</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+    </item>
+  </channel>
+</rss>

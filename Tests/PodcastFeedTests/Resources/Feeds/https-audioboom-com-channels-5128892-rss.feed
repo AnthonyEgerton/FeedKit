@@ -1,0 +1,1555 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="https://audioboom.com/feeds.xsl" media="screen" ?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:georss="http://www.georss.org/georss" xmlns:audioboom="https://audioboom.com/rss/1.0" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0" xml:base="https://audioboom.com/">
+<!--
+
+      ***************************************************************
+      * Hi! You're looking at an RSS feed. If you're not sure what  *
+      * to do here, you can visit our help center to find out more: *
+      *                https://support.audioboom.com                *
+      ***************************************************************
+
+-->
+<channel>
+<title>Words Unravelled with RobWords and Jess Zafarris</title>
+<description audioboom:html="1"><![CDATA[<div>Jess Zafarris and Rob Watts unravel the stories behind everyday words.<br>
+<br>
+Want to watch our episodes too? Subscribe to our YouTube channel: <a href="https://www.youtube.com/channel/UC8R3ZnESMdsuTevq4ib9CvA">https://www.youtube.com/channel/UC8R3ZnESMdsuTevq4ib9CvA</a>
+</div>
+]]></description>
+<link>https://www.youtube.com/channel/UC8R3ZnESMdsuTevq4ib9CvA</link>
+<generator>audioboom.com</generator>
+<atom:link href="https://audioboom.com/channels/5128892" rel="alternate" type="text/html" />
+<atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+<atom:link href="https://audioboom.com/channels/5128892.rss" rel="self" type="application/rss+xml" />
+<pubDate>Wed, 27 Aug 2025 05:00:00 +0000</pubDate>
+<language>en</language>
+<image>
+  <url>https://audioboom.com/i/41498897.png</url>
+  <title>Words Unravelled with RobWords and Jess Zafarris</title>
+  <link>https://www.youtube.com/channel/UC8R3ZnESMdsuTevq4ib9CvA</link>
+</image>
+<itunes:image href="https://audioboom.com/i/41498897.png" />
+<itunes:category text="Society &amp; Culture" />
+<itunes:category text="Education"><itunes:category text="Self-Improvement" /></itunes:category>
+<itunes:category text="History" />
+<itunes:explicit>false</itunes:explicit>
+<itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+<itunes:owner>
+  <itunes:name></itunes:name>
+  <itunes:email>robwattsnews@gmail.com</itunes:email>
+</itunes:owner>
+<podcast:guid>6d44061a-7d26-5b43-9fb0-db278edaaeaf</podcast:guid>
+<copyright>Rob Watts &amp; Jess Zafarris</copyright>
+<itunes:new-feed-url>https://audioboom.com/channels/5128892.rss</itunes:new-feed-url>
+<itunes:type>episodic</itunes:type>
+
+<item>
+  <title>Why is England called 'England'? | COUNTRY NAME ORIGINS</title>
+  <link>https://audioboom.com/posts/8767476</link>
+  <itunes:episode>56</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8767476.mp3?modified=1756108626&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>2571</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>We're taking a world tour of word origins. In this episode, Jess and Rob discuss how a multitude of countries got their names.<br>
+<br>
+🇺🇸 Where was the original "America"?<br>
+🇬🇧 Why is Britain called "Great"?<br>
+🇨🇦 What does "Canada" mean?<br>
+🇩🇪 Why do the Germans call themselves "Dutch"?<br>
+<br>
+These questions answered – and many more – in another worldly wise episode of Words Unravelled.<br>
+<br>
+🌐 LINKS 🌐<br>
+Rob's UK country names video: <a href="https://youtu.be/aXAjMlTO7Dc?si=DpZ8oZlH8h6iVX0O">https://youtu.be/aXAjMlTO7Dc?si=DpZ8oZlH8h6iVX0O</a><br>
+Rob's European countries video: <a href="https://youtu.be/2Pcv2ySMi40?si=4YQMmeUL4FcPBOn7">https://youtu.be/2Pcv2ySMi40?si=4YQMmeUL4FcPBOn7</a><br>
+<br>
+👕 OUR MERCH 👚<br>
+US SHOP: <a href="https://wordsunravelledshop.myspreadshop.com/">https://wordsunravelledshop.myspreadshop.com/</a><br>
+EU/UK SHOP: <a href="https://wordsunravelledshop.myspreadshop.net/">https://wordsunravelledshop.myspreadshop.net/</a><br>
+<br>
+WATCH THIS EPISODE: <a href="https://youtu.be/HJVrBYFf4Ps">https://youtu.be/HJVrBYFf4Ps</a>
+</div>
+]]></description>
+  <pubDate>Wed, 27 Aug 2025 05:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2025-08-25:/posts/8767476</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>Why do news anchors talk like that? | JOURNALESE</title>
+  <link>https://audioboom.com/posts/8764857</link>
+  <itunes:episode>55</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8764857.mp3?modified=1755587454&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>2743</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>BREAKING: Rob and Jess uncover news clichés and weird journalistic words. <br>
+<br>
+📺 Why do TV news anchors talk in that strange way?<br>
+🗞️ Why do newspaper journalists spell lead as "lede"?<br>
+🎤 Why do journalists use clichés like "on the rise"?<br>
+🐊 What is a "knobbly monster"?<br>
+<br>
+These questions answered – and many more – in another hot-off-the-press episode of Words Unravelled.<br>
+<br>
+👕 OUR MERCH 👚<br>
+US SHOP: <a href="https://wordsunravelledshop.myspreadshop.com/">https://wordsunravelledshop.myspreadshop.com/</a><br>
+EU/UK SHOP: <a href="https://wordsunravelledshop.myspreadshop.net/">https://wordsunravelledshop.myspreadshop.net/</a><br>
+<br>
+WATCH THIS EPISODE: <a href="https://youtu.be/Q_A1OtVd8RA">https://youtu.be/Q_A1OtVd8RA</a>
+</div>
+]]></description>
+  <pubDate>Wed, 20 Aug 2025 05:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2025-08-19:/posts/8764857</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>How could one man write a dictionary? | SAMUEL JOHNSON</title>
+  <link>https://audioboom.com/posts/8762181</link>
+  <itunes:episode>54</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8762181.mp3?modified=1755010581&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>2585</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>Samuel Johnson's 1755 dictionary was one heck of an achievement. But it is also far from perfect. In this episode, Jess and Rob discuss some of the more amusing entries within its pages, and even the words that landed dear Samuel in hot water. Enjoy this cover-to-cover exploration of English's most important dictionary and the extraordinary man who wrote it.<br>
+<br>
+👕 OUR MERCH 👚<br>
+US SHOP: <a href="https://wordsunravelledshop.myspreadshop.com/">https://wordsunravelledshop.myspreadshop.com/</a><br>
+EU/UK SHOP: <a href="https://wordsunravelledshop.myspreadshop.net/">https://wordsunravelledshop.myspreadshop.net/</a><br>
+<br>
+📘 JESS'S BOOK 📘<br>
+Bookshop . org: <a href="http://tinyurl.com/UselessEty">tinyurl.com/UselessEty</a><br>
+Amazon: <a href="http://tinyurl.com/UselessEtyAZ">tinyurl.com/UselessEtyAZ</a><br>
+B&amp;N: <a href="http://tinyurl.com/UselessEtyBN">tinyurl.com/UselessEtyBN</a><br>
+<br>
+WATCH THIS EPISODE: <a href="https://youtu.be/GW0em6wW15A">https://youtu.be/GW0em6wW15A</a>
+</div>
+]]></description>
+  <pubDate>Wed, 13 Aug 2025 05:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2025-08-12:/posts/8762181</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>Why do pilots sit in a 'cockpit'? | AVIATION WORDS</title>
+  <link>https://audioboom.com/posts/8758059</link>
+  <itunes:episode>53</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8758059.mp3?modified=1754306908&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>2843</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>Welcome aboard flight WU321 bound for Etymology Island. In this episode, Rob and Jess take to the skies and soar through the word origins of a multitude of aviation terms.<br>
+<br>
+✈️ Is it an 'airplane' or an 'aeroplane'?<br>
+🐓 Why do pilots sit in a 'cockpit'?<br>
+🛩️ Why is English the language of aviation?<br>
+🔠 How did the NATO alphabet come to be?<br>
+<br>
+These questions answered – and many more – in a high-flying episode of Words Unravelled charting the etymology of flight.<br>
+<br>
+🍾BECOME A MEMBER🍾<br>
+Click "join" here: <a href="https://www.youtube.com/@wordsunravelled">https://www.youtube.com/@wordsunravelled</a><br>
+<br>
+👕 OUR MERCH 👚<br>
+US SHOP: <a href="https://wordsunravelledshop.myspreadshop.com/">https://wordsunravelledshop.myspreadshop.com/</a><br>
+EU/UK SHOP: <a href="https://wordsunravelledshop.myspreadshop.net/">https://wordsunravelledshop.myspreadshop.net/</a><br>
+<br>
+🎥 WATCH THIS EPISODE: <a href="https://youtu.be/v2pWWECvdvc">https://youtu.be/v2pWWECvdvc</a>
+</div>
+]]></description>
+  <pubDate>Wed, 06 Aug 2025 05:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2025-08-04:/posts/8758059</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title> How did currencies get their names? | MONEY WORDS</title>
+  <link>https://audioboom.com/posts/8755846</link>
+  <itunes:episode>52</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8755846.mp3?modified=1753855699&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>3031</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>In for a penny, in for a pound: Rob and Jess discuss money word origins in this episode of Words Unravelled.<br>
+<br>
+💰 Where did the dollar sign come from?<br>
+💷 What is the British currency a pound of?<br>
+🤑 Which goddess is all money named after?<br>
+<br>
+These questions answered – and many more – in another financially sound episode of Words Unravelled.<br>
+<br>
+🏆 VOTE FOR US 🏆<br>
+The British Podcast Awards listeners' choice award: <a href="https://www.youtube.com/redirect?event=video_description&amp;redir_token=QUFFLUhqbTV6cmx2TVhXaDFxQlVqRWl0R2d6aWxaejhMQXxBQ3Jtc0trd21EUlVKRVR4Qk9OTW1zU1NEYy1pR2hYckRQaVp1eTAzaU12dlJxLXlOQUFWSmNCX2U5TDRBRGxLRndUdW9WSE1Gek1xZlJGeGJrRGlQUVoxY000ZFdoZlJLaGUyQXNDbGlfVUpMUFd1Sl9QNllsUQ&amp;q=https%3A%2F%2Fwww.britishpodcastawards.com%2Fvoting&amp;v=iUnj_TSLqgw">https://www.britishpodcastawards.com/...</a><br>
+<br>
+👕 OUR MERCH 👚<br>
+US SHOP: <a href="https://wordsunravelledshop.myspreadshop.com/">https://wordsunravelledshop.myspreads...</a><br>
+EU/UK SHOP: <a href="https://wordsunravelledshop.myspreadshop.net/">https://wordsunravelledshop.myspreads...</a><br>
+<br>
+🎥 WATCH THIS EPISODE: <a href="https://youtu.be/iUnj_TSLqgw">https://youtu.be/iUnj_TSLqgw</a> </div>
+]]></description>
+  <pubDate>Wed, 30 Jul 2025 05:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2025-07-29:/posts/8755846</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>Does English use the wrong word for clouds? | WEATHER WORDS</title>
+  <link>https://audioboom.com/posts/8751954</link>
+  <itunes:episode>51</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8751954.mp3?modified=1753167940&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>2590</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>Jess and Rob have got their heads in the clouds, exploring the origins of our words for weather.<br>
+<br>
+☄️ Why don't meteorologists deal with meteors?<br>
+☁️ How are we using the wrong word for 'cloud'?<br>
+☔️ What was the original 'raincheck'?<br>
+🤬 Why does Jess hate the word 'petrichor'?<br>
+<br>
+These questions answered, and many more, in this etymological meteorological episode of Words Unravelled.<br>
+<br>
+🌐 LINKS 🌐<br>
+Our games video (re: chess): <a href="https://youtu.be/vBa8CIltJ24?si=BxcDAYTk7yLYq5ja">https://youtu.be/vBa8CIltJ24?si=BxcDAYTk7yLYq5ja</a><br>
+Our Christmas video (re: reindeer): <a href="https://youtu.be/9A0hAxeFyo4?si=ECL0SFZJUcKUo50L">https://youtu.be/9A0hAxeFyo4?si=ECL0SFZJUcKUo50L</a><br>
+Rob's video about ugly and beautiful words: <a href="https://youtu.be/hh5yEKPNEtM?si=LMvCxuv7KvH4E23T">https://youtu.be/hh5yEKPNEtM?si=LMvCxuv7KvH4E23T</a><br>
+<br>
+👕 OUR MERCH 👚<br>
+US SHOP: <a href="https://wordsunravelledshop.myspreadshop.com/">https://wordsunravelledshop.myspreadshop.com/</a><br>
+EU/UK SHOP: <a href="https://wordsunravelledshop.myspreadshop.net/">https://wordsunravelledshop.myspreadshop.net/</a><br>
+<br>
+WATCH THIS EPISODE: <a href="https://youtu.be/JC79Go-MmaE">https://youtu.be/JC79Go-MmaE</a>
+</div>
+]]></description>
+  <pubDate>Wed, 23 Jul 2025 05:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2025-07-21:/posts/8751954</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>Exposing grammar myths and mistakes with Grammar Girl</title>
+  <link>https://audioboom.com/posts/8747922</link>
+  <itunes:episode>50</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8747922.mp3?modified=1752396120&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>2725</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>Is it "on accident" or "by accident"? Should "red, white, and blue" have that second comma? Is "10 items or less" okay? Jess and Rob are joined by the internet's Grammar Girl, Mignon Fogarty, to examine some common grammatical myths and mistakes.<br>
+<br>
+🥳 Is it wrong to use "fun" as an adjective?<br>
+🏎️ Is "drive SLOW" bad grammar? (or just a flat adverb?)<br>
+🥃 Why does "tonic and gin" sound weird?<br>
+<br>
+These questions answered, as well as many more, on Words Unravelled.<br>
+<br>
+Mignon's podcast: <a href="https://www.quickanddirtytips.com/grammar-girl/">https://www.quickanddirtytips.com/grammar-girl/</a><br>
+<br>
+👕 OUR MERCH 👚<br>
+US SHOP: <a href="https://wordsunravelledshop.myspreadshop.com/">https://wordsunravelledshop.myspreadshop.com/</a><br>
+EU/UK SHOP: <a href="https://wordsunravelledshop.myspreadshop.net/">https://wordsunravelledshop.myspreadshop.net/</a><br>
+<br>
+WATCH THIS EPISODE: <a href="https://youtu.be/9C9nvVUEuOI">https://youtu.be/9C9nvVUEuOI</a>
+</div>
+]]></description>
+  <pubDate>Wed, 16 Jul 2025 05:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2025-07-13:/posts/8747922</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>Why is English full of French words?</title>
+  <link>https://audioboom.com/posts/8739398</link>
+  <itunes:episode>49</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8739398.mp3?modified=1750747836&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>2926</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>Bienvenue dans cet épisode de "Mot Décortiqué"! Rob and Jess are exploring the enormous influence French has had on the English language. <br>
+📊What proportion of English words are French?<br>
+🥩Why do our meats have French names?<br>
+🇫🇷Which words have we borrowed from French twice?<br>
+These questions answered and many, many more in another merveilleux, fabuleux Words Unravelled.<br>
+<br>
+👕 OUR MERCH 👚<br>
+US SHOP: <a href="https://wordsunravelledshop.myspreadshop.com/">https://wordsunravelledshop.myspreadshop.com/</a><br>
+EU/UK SHOP: <a href="https://wordsunravelledshop.myspreadshop.net/">https://wordsunravelledshop.myspreadshop.net/</a><br>
+<br>
+WATCH THIS EPISODE: <a href="https://youtu.be/PfK6C7NASqQ">https://youtu.be/PfK6C7NASqQ</a>
+</div>
+]]></description>
+  <pubDate>Wed, 25 Jun 2025 05:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2025-06-24:/posts/8739398</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>Precisely how long is a 'moment'? | TIME WORDS</title>
+  <link>https://audioboom.com/posts/8735742</link>
+  <itunes:episode>48</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8735742.mp3?modified=1750079288&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>2486</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>Jess and Rob present a brief history of time words in an episode filled with chronological etymology.<br>
+<br>
+⌚️ How did "seconds" get their name?<br>
+🕰️ What does "clock" literally mean?<br>
+🇫🇷 How did France's decimal calendar work?<br>
+<br>
+These questions answered – and so many more – in this timely episode of Words Unravelled.<br>
+<br>
+Our mythology episode: <a href="https://youtu.be/b8s2uxWrMhQ?si=G--tQQwAj9mKHk-S">https://youtu.be/b8s2uxWrMhQ?si=G--tQQwAj9mKHk-S</a><br>
+<br>
+👕 OUR MERCH 👚<br>
+US SHOP: <a href="https://wordsunravelledshop.myspreadshop.com/">https://wordsunravelledshop.myspreadshop.com/</a><br>
+EU/UK SHOP: <a href="https://wordsunravelledshop.myspreadshop.net/">https://wordsunravelledshop.myspreadshop.net/</a><br>
+<br>
+<br>
+WATCH THIS EPISODE: <a href="https://youtu.be/-nhPlHrJDsQ">https://youtu.be/-nhPlHrJDsQ</a>
+</div>
+]]></description>
+  <pubDate>Wed, 18 Jun 2025 05:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2025-06-16:/posts/8735742</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>What was the original &quot;blockbuster&quot;? | MOVIE WORDS</title>
+  <link>https://audioboom.com/posts/8733009</link>
+  <itunes:episode>47</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8733009.mp3?modified=1749540718&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>2788</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>Lights, camera, action! Rob and Jess are discussing movie and TV terms in this filmic episode of Words Unravelled.<br>
+🎥 Why do Brits call movies "films"?<br>
+🤷🏼‍♂️ Why has Allen Smithee directed so many terrible movies?<br>
+🙀 Why is there a "dead cat" on every Hollywood set?<br>
+These questions answered, and many more, in this episode crammed with film and television etymology.<br>
+<br>
+👕 OUR MERCH 👚<br>
+US SHOP: <a href="https://wordsunravelledshop.myspreadshop.com">https://wordsunravelledshop.myspreads...</a><br>
+EU/UK SHOP: <a href="https://wordsunravelledshop.myspreadshop.net">https://wordsunravelledshop.myspreads...</a><br>
+<br>
+WATCH THIS EPISODE: <a href="https://youtu.be/wtOpyi_xjKw">https://youtu.be/wtOpyi_xjKw</a>
+</div>
+]]></description>
+  <pubDate>Wed, 11 Jun 2025 05:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2025-06-10:/posts/8733009</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>How can you tell a bug from a beetle? | ENTOMOLOGY ETYMOLOGY</title>
+  <link>https://audioboom.com/posts/8728854</link>
+  <itunes:episode>46</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8728854.mp3?modified=1748852807&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>2519</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>Time for some entomology etymology! Rob and Jess will have you in bits as they explore the literal meaning of "insect" and all manner of other term for creepy crawly.<br>
+<br>
+🕷️ Why do spiders spin "cobwebs"?<br>
+🦋 Was a butterfly ever a "flutterby"?<br>
+🐞 Which is older, "ladybug" or "ladybird"?<br>
+<br>
+These questions answered, and many more, a critter-crammed episode of Words Unravelled.<br>
+<br>
+👕 OUR MERCH 👚<br>
+US SHOP: <a href="https://wordsunravelledshop.myspreadshop.com/">https://wordsunravelledshop.myspreadshop.com/</a><br>
+EU/UK SHOP: <a href="https://wordsunravelledshop.myspreadshop.net/">https://wordsunravelledshop.myspreadshop.net/</a><br>
+<br>
+WATCH THIS EPISODE: <a href="https://youtu.be/Iw3nl9Xyjik">https://youtu.be/Iw3nl9Xyjik</a>
+</div>
+]]></description>
+  <pubDate>Wed, 04 Jun 2025 05:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2025-06-02:/posts/8728854</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>Why is the Pope &quot;the daddy&quot;? | HOLY WORDS</title>
+  <link>https://audioboom.com/posts/8725724</link>
+  <itunes:episode>45</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8725724.mp3?modified=1748288490&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>2392</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>Holy heck! Rob and Jess are back with an episode of biblical proportions. Join them as they get to the gospel truth about the origins of religious words.<br>
+⛪️ What was kept in the very first chapel?<br>
+🦛 Which animal was the original behemoth?<br>
+🗝️ Where does the word "conclave" come from?<br>
+These questions answered – and many more – in another Words Unravelled.<br>
+<br>
+👕 OUR MERCH 👚<br>
+US SHOP: <a href="https://wordsunravelledshop.myspreadshop.com/">https://wordsunravelledshop.myspreadshop.com/</a><br>
+EU/UK SHOP: <a href="https://wordsunravelledshop.myspreadshop.net/">https://wordsunravelledshop.myspreadshop.net/</a><br>
+<br>
+👀WATCH THIS EPISODE: <a href="https://youtu.be/Gvyn8XrBinU">https://youtu.be/Gvyn8XrBinU</a>
+</div>
+]]></description>
+  <pubDate>Wed, 28 May 2025 05:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2025-05-26:/posts/8725724</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>Why do Brits think 'pants' are underwear? | CLOTHING WORDS</title>
+  <link>https://audioboom.com/posts/8722150</link>
+  <itunes:episode>44</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8722150.mp3?modified=1747647890&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>2343</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>Jess and Rob are unravelling the origins of our words for fabric and clothing in this highly fashionable episode of Words Unravelled.<br>
+<br>
+🩲 Why do 'pants' mean different things in the UK and US?<br>
+👖 Which city are your jeans named after?<br>
+🪶 What's flappy about a 'flapper girl'?<br>
+✈️ Is 'nylon' really named after New York and London?<br>
+<br>
+These questions answered, and many more, in our most unravelly episode of Words Unravelled.<br>
+<br>
+👕 OUR MERCH 👚<br>
+US SHOP: <a href="https://wordsunravelledshop.myspreadshop.com/">https://wordsunravelledshop.myspreadshop.com/</a><br>
+EU/UK SHOP: <a href="https://wordsunravelledshop.myspreadshop.net/">https://wordsunravelledshop.myspreadshop.net/</a><br>
+<br>
+WATCH THIS EPISODE: <a href="https://youtu.be/s9B1o2ydCmg">https://youtu.be/s9B1o2ydCmg</a>
+</div>
+]]></description>
+  <pubDate>Wed, 21 May 2025 05:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2025-05-19:/posts/8722150</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title> Why is there an N in &quot;passenger&quot;? | TRANSPORTATION</title>
+  <link>https://audioboom.com/posts/8718519</link>
+  <itunes:episode>43</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8718519.mp3?modified=1746990564&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>2606</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>It's time to hit the road with Rob and Jess as they journey through the origins of words from road and rail.<br>
+🚃 Why do Brits say "transport" and Americans "transportation"?<br>
+🚊 What's the difference between a train and a locomotive?<br>
+🚙 How do you actually pronounce Hyundai?<br>
+These questions answered – and many more – in this transport[ation] special of Words Unravelled.<br>
+<br>
+👕 OUR MERCH 👚<br>
+US SHOP: <a href="https://wordsunravelledshop.myspreadshop.com/">https://wordsunravelledshop.myspreadshop.com/</a><br>
+EU/UK SHOP: <a href="https://wordsunravelledshop.myspreadshop.net/">https://wordsunravelledshop.myspreadshop.net/</a><br>
+<br>
+WATCH THIS EPISODE: <a href="https://youtu.be/kf81cdpXteA">https://youtu.be/kf81cdpXteA</a>
+</div>
+]]></description>
+  <pubDate>Wed, 14 May 2025 05:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2025-05-11:/posts/8718519</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>Why were hatters mad? | IDIOM ORIGINS</title>
+  <link>https://audioboom.com/posts/8713864</link>
+  <itunes:episode>42</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8713864.mp3?modified=1746103909&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>3001</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>Rob and Jess "pull out all the stops" in this episode explaining idiom origins. <br>
+✈️ Why do we say "balls to the wall" and "push the envelope"? <br>
+🐘 What's so useless about a "white elephant"? <br>
+👕 Where were the original "whole nine yards"?<br>
+These questions answered and many more in this common sayings special of Words Unravelled.<br>
+<br>
+Here's our other idioms episode: <a href="https://pod.fo/e/2a54ba">https://pod.fo/e/2a54ba</a><br>
+And the video version of this one: <a href="https://youtu.be/ca3lz3dXgW8">https://youtu.be/ca3lz3dXgW8</a><br>
+<br>
+👕 OUR MERCH 👚<br>
+US SHOP: <a href="https://wordsunravelledshop.myspreadshop.com/">https://wordsunravelledshop.myspreadshop.com/</a><br>
+EU/UK SHOP: <a href="https://wordsunravelledshop.myspreadshop.net/">https://wordsunravelledshop.myspreadshop.net/</a>
+</div>
+]]></description>
+  <pubDate>Wed, 07 May 2025 05:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2025-05-01:/posts/8713864</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>Is it a restroom or a loo? | UK v. US English</title>
+  <link>https://audioboom.com/posts/8711819</link>
+  <itunes:episode>41</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8711819.mp3?modified=1745764815&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>2871</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>Let's explore British English and American English. In another transatlantic war of words, Rob (a Brit) and Jess (an American) debate the differing words for the same things either side of the pond.<br>
+<br>
+For our new Channel Memberships click "Join" just below the video. <br>
+<br>
+Our previous 🇺🇸 vs. 🇬🇧 episode<br>
+📺 <a href="https://youtu.be/o6KlBd7TPFI?si=EHmBIMV3PatoSQi9">https://youtu.be/o6KlBd7TPFI?si=EHmBIMV3PatoSQi9</a><br>
+🔊 <a href="https://pod.fo/e/240f60">https://pod.fo/e/240f60</a><br>
+<br>
+👕 OUR MERCH 👚<br>
+US SHOP: <a href="https://wordsunravelledshop.myspreadshop.com/">https://wordsunravelledshop.myspreadshop.com/</a><br>
+EU/UK SHOP: <a href="https://wordsunravelledshop.myspreadshop.net/">https://wordsunravelledshop.myspreadshop.net/</a><br>
+<br>
+🎥 Watch this episode: <a href="https://youtu.be/kf6zkx3Zg_4">https://youtu.be/kf6zkx3Zg_4</a>
+</div>
+]]></description>
+  <pubDate>Wed, 30 Apr 2025 05:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2025-04-27:/posts/8711819</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>Did Shakespeare write all his plays? | THE BARD</title>
+  <link>https://audioboom.com/posts/8707929</link>
+  <itunes:episode>40</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8707929.mp3?modified=1745218785&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>2005</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>We're back for a new 🇬🇧series/🇺🇸season of Words Unravelled. In this episode, transatlantic word nerds Rob and Jess tackle the truth and lies surrounding Williams Shakespeare.<br>
+✍️ Did the Bard really invent 1,700 words?<br>
+🤬 Which insults did Willy give us?<br>
+🎭 Could he actually have written all of those plays?<br>
+These questions answered and many more, just As You Like It.<br>
+<br>
+👕 OUR MERCH 👚<br>
+US SHOP: <a href="https://wordsunravelledshop.myspreadshop.com/">https://wordsunravelledshop.myspreadshop.com/</a><br>
+EU/UK SHOP: <a href="https://wordsunravelledshop.myspreadshop.net/">https://wordsunravelledshop.myspreadshop.net/</a><br>
+<br>
+🎥 WATCH THIS EPISODE: <a href="https://youtu.be/91ZxuC2jLo4">https://youtu.be/91ZxuC2jLo4</a>
+</div>
+]]></description>
+  <pubDate>Wed, 23 Apr 2025 05:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2025-04-21:/posts/8707929</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>How do you pronounce lieutenant? | MILITARY WORDS</title>
+  <link>https://audioboom.com/posts/8697267</link>
+  <itunes:episode>39</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8697267.mp3?modified=1743450802&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>2467</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>There's fightin' talk in this episode of Words Unravelled, in which Jess and Rob discuss words of warcraft.<br>
+🔫 Which woman are all guns named after?<br>
+🪖 Where does the word "war" come from?<br>
+👮 Is lieutenant pronounced loo-tenant or lef-tenant?<br>
+These questions answered – and many more – in this military etymology special of Words Unravelled.<br>
+<br>
+👕 OUR MERCH 👚<br>
+US SHOP: <a href="https://wordsunravelledshop.myspreadshop.com/">https://wordsunravelledshop.myspreadshop.com/</a><br>
+EU/UK SHOP: <a href="https://wordsunravelledshop.myspreadshop.net/">https://wordsunravelledshop.myspreadshop.net/</a><br>
+<br>
+🎥 WATCH THIS EPISODE: <a href="https://youtu.be/4CJRYBxDdGg">https://youtu.be/4CJRYBxDdGg</a>
+</div>
+]]></description>
+  <pubDate>Wed, 02 Apr 2025 05:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2025-03-31:/posts/8697267</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>Why do we mind our Ps and Qs? | PRINTING TERMS</title>
+  <link>https://audioboom.com/posts/8694203</link>
+  <itunes:episode>38</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8694203.mp3?modified=1742886386&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>2429</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>In this printing special of Words Unravelled, Jess proves herself a font of knowledge on names for typefaces and Rob makes a bit impression with the history of the printing press.<br>
+<br>
+🆎 What's the difference between a font and a typeface?<br>
+😈 Who was the printer's devil?<br>
+📖 How did the printing press ruin English spelling?<br>
+<br>
+These questions answered — and many more — in this cliché-free episode of Words Unravelled.<br>
+<br>
+👕 OUR MERCH 👚<br>
+🇺🇸 US SHOP: <a href="https://wordsunravelledshop.myspreadshop.com/">https://wordsunravelledshop.myspreadshop.com/</a><br>
+🇬🇧 EU/UK SHOP: <a href="https://wordsunravelledshop.myspreadshop.net/">https://wordsunravelledshop.myspreadshop.net/</a><br>
+<br>
+👂WATCH THIS EPISODE: <a href="https://youtu.be/cd5iFbuNKv8">https://youtu.be/cd5iFbuNKv8</a>
+</div>
+]]></description>
+  <pubDate>Wed, 26 Mar 2025 06:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2025-03-25:/posts/8694203</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>Where the f*** do swear words come from?</title>
+  <link>https://audioboom.com/posts/8673701</link>
+  <itunes:episode>37</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8673701.mp3?modified=1742281344&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>3051</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>It's here: the much-requested swearing episode of Words Unravelled. Join Rob and Jess as they explore the origins of all manner of profanity.<br>
+<br>
+#️⃣ Where did the F word come from?<br>
+📍 Which place names originally contained swear words?<br>
+📺 What are the worst words you can say on TV?<br>
+<br>
+These questions answered, and many more, in this NSFW edition of Words Unravelled.<br>
+<br>
+👕WORDY NERDY MERCH👚<br>
+Our EU and US shops cover most of the world between them:<br>
+🇪🇺🇬🇧: <a href="https://wordsunravelledshop.myspreadshop.net/">https://wordsunravelledshop.myspreadshop.net/</a><br>
+🇺🇸 <a href="https://wordsunravelledshop.myspreadshop.com/">https://wordsunravelledshop.myspreadshop.com/</a><br>
+<br>
+WATCH THIS EPISODE<br>
+<a href="https://youtu.be/NqvT3gVz2aw">https://youtu.be/NqvT3gVz2aw</a>
+</div>
+]]></description>
+  <pubDate>Wed, 19 Mar 2025 06:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2025-03-18:/posts/8673701</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>Which flower makes you wet the bed? | FLOWER NAME ORIGINS</title>
+  <link>https://audioboom.com/posts/8666322</link>
+  <itunes:episode>36</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8666322.mp3?modified=1741555923&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>2659</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>Welcome to another bloomin' wonderful episode of Words Unravelled. This time, Rob and Jess are discussing the origins of all manner of flower name.<br>
+🌻Which flower makes you wet the bed?<br>
+👁️Which flower's name means "day's eye"?<br>
+🌹What is the origin of the word rose?<br>
+🥒What did Jess name her cucumber plant?<br>
+These questions answered - and many more - in this anthology of horticultural etymologies.<br>
+<br>
+🎥 Watch this episode: <a href="https://youtu.be/9Z2kjEJAscs">https://youtu.be/9Z2kjEJAscs</a><br>
+🤬 Merriam-Webster's flowers that sound like insults: <a href="https://www.merriam-webster.com/wordplay/plant-names-that-sound-like-insults">https://www.merriam-webster.com/wordplay/plant-names-that-sound-like-insults</a> </div>
+]]></description>
+  <pubDate>Wed, 12 Mar 2025 06:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2025-03-09:/posts/8666322</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>Is this a rhetorical question? | RHETORIC &amp; LITERARY DEVICES</title>
+  <link>https://audioboom.com/posts/8662894</link>
+  <itunes:episode>35</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8662894.mp3?modified=1740951842&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>2353</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>Who wants to learn how to talk pretty? In this episode, Rob and Jess explore the clever tricks used by poets, novelists and speechwriters to surprise, move and persuade us. Join them as they discuss rhetoric and literary devices.<br>
+<br>
+😉 What are the three types of irony?<br>
+❓Do you now an anaphora from an epistrophe?<br>
+🤷🏼‍♀️ Why is tmesis so un-flippin'-believable?<br>
+<br>
+These questions answered and many more in another Words Unravelled.<br>
+<br>
+WATCH THIS EPISODE: <a href="https://youtu.be/sKcuTYOT0yY">https://youtu.be/sKcuTYOT0yY</a>
+</div>
+]]></description>
+  <pubDate>Wed, 05 Mar 2025 06:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2025-03-02:/posts/8662894</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>How did our naughty bits get their names? | BODY ETYMOLOGY</title>
+  <link>https://audioboom.com/posts/8658459</link>
+  <itunes:episode>34</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8658459.mp3?modified=1740472291&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>2707</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>Let's discuss the etymology of the body from "head" to "toe". Join Rob and Jess on an adventure through anatomical word origins.<br>
+👅 Why is tongue spelt that way?<br>
+🍎 What did we originally call our Adam's apple?<br>
+🍆 How did our naughty bits get their names?<br>
+These questions answered and many more in a body-positive episode of Words Unravelled.<br>
+<br>
+👕 OUR NEW MERCH 👚<br>
+US SHOP: <a href="https://wordsunravelledshop.myspreadshop.com/">https://wordsunravelledshop.myspreadshop.com/</a><br>
+EU/UK SHOP: <a href="https://wordsunravelledshop.myspreadshop.net/">https://wordsunravelledshop.myspreadshop.net/</a><br>
+<br>
+WATCH THIS EPISODE: <a href="https://youtu.be/c1PM3kbeOYY">https://youtu.be/c1PM3kbeOYY</a>
+</div>
+]]></description>
+  <pubDate>Wed, 26 Feb 2025 06:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2025-02-24:/posts/8658459</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>What's the difference between a violin and a fiddle? | MUSIC WORDS</title>
+  <link>https://audioboom.com/posts/8654591</link>
+  <itunes:episode>33</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8654591.mp3?modified=1739721287&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>1768</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>Let this episode be music to your ears as Rob Watts and Jess Zafarris explore the melodic origins of all manner of musical words.<br>
+<br>
+👦 Which instrument used to be called a "ho boy"?<br>
+🎤 What does "karaoke" literally mean?<br>
+🎷 Who is the saxophone named after?<br>
+🎶 How good is Rob's theremin impression?<br>
+<br>
+These questions answered, and many more in another Words Unravelled.<br>
+<br>
+WATCH THIS EPISODE: <a href="https://youtu.be/Kbvsg8ZPstg">https://youtu.be/Kbvsg8ZPstg</a>
+</div>
+]]></description>
+  <pubDate>Wed, 19 Feb 2025 06:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2025-02-16:/posts/8654591</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>Who invented zero? | MATH &amp; NUMBERS</title>
+  <link>https://audioboom.com/posts/8649786</link>
+  <itunes:episode>32</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8649786.mp3?modified=1739351869&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>1966</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>Join Rob and Jess as they explore the origins of a myriad of mathematical terms and innumerable number words.<br>
+💯 What number was the original "hundred"?<br>
+♾️ What is the infinity symbol called?<br>
+🕚 Why does English have weird words for 11 and 12?<br>
+These questions answered - and numerous others - in an incalculably fun episode of Words Unravelled.<br>
+<br>
+WATCH THIS EPISODE: <a href="https://youtu.be/ey38pmqPBnM">https://youtu.be/ey38pmqPBnM</a>
+</div>
+]]></description>
+  <pubDate>Wed, 12 Feb 2025 06:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2025-02-06:/posts/8649786</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>Who was the original &quot;goodfella&quot;? | CRIME WORDS</title>
+  <link>https://audioboom.com/posts/8632885</link>
+  <itunes:episode>30</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8632885.mp3?modified=1736193936&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>2881</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>Rob and Jess are on the wrong side of the law in this criminal episode of Words Unravelled. Join them as they discuss the origins of all manner of words for felony, misdemeanour and malfeasance.<br>
+🏴‍☠️ What is so black about blackmail?<br>
+🏚️ What is the "burg" in burglary?<br>
+💰 What's the difference between "robbery" and "theft"? <br>
+🎩 What Victorian prison slang are we still using today?<br>
+Those questions answered and many more in this episode filled with criminal etymology.<br>
+<br>
+WATCH THIS EPISODE: <a href="https://youtu.be/KjQABENyZg0">https://youtu.be/KjQABENyZg0</a>
+</div>
+]]></description>
+  <pubDate>Wed, 05 Feb 2025 06:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2025-01-06:/posts/8632885</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>Who was the first to &quot;paint the town red&quot;? | IDIOM ORIGINS</title>
+  <link>https://audioboom.com/posts/8644155</link>
+  <itunes:episode>31</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8644155.mp3?modified=1738060843&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>2855</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>In this episode, Rob and Jess debunk some myths about the origins of common sayings, and prevent the even more fascinating true stories behind the idioms we use day-to-day.<br>
+🔴 Who was the first to "paint the town red"?<br>
+🌩️ How can someone's "thunder" be "stolen"?<br>
+🐕 What's the (horrible) origin of "to screw the pooch"?<br>
+🥃 Where did the phrase "on the wagon" come from?<br>
+These questions answered and many more in another Words Unravelled.<br>
+<br>
+WATCH THIS EPISODE: <a href="https://youtu.be/Fkf61-j8VmQ">https://youtu.be/Fkf61-j8VmQ</a>
+</div>
+]]></description>
+  <pubDate>Wed, 29 Jan 2025 06:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2025-01-28:/posts/8644155</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>Is he Santa Claus or Father Christmas? | FESTIVE ETYMOLOGY</title>
+  <link>https://audioboom.com/posts/8620716</link>
+  <itunes:episode>29</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8620716.mp3?modified=1733777572&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>2300</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>Join Rob and Jess for a festive feast of Christmas etymology.<br>
+<br>
+🎅🏼 Is Santa Claus an Americanism?<br>
+🎩 Who was Sir Christmas?<br>
+🦌 How did the Santa's reindeer get their names?<br>
+🎶 Is it "four calling birds" or "four colly birds"?<br>
+<br>
+These questions answered and many more as we deck the halls with linguistic intrigue in another episode of Words Unravelled.<br>
+<br>
+👀WATCH THIS EPISODE 👀 <a href="https://youtu.be/9A0hAxeFyo4">https://youtu.be/9A0hAxeFyo4</a>
+</div>
+]]></description>
+  <pubDate>Wed, 18 Dec 2024 06:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2024-12-08:/posts/8620716</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>What did a &quot;sin-eater&quot; do? | JOB ETYMOLOGY</title>
+  <link>https://audioboom.com/posts/8620700</link>
+  <itunes:episode>28</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8620700.mp3?modified=1733749231&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>2832</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>Let's explore our words for jobs, professions and trades.<br>
+<br>
+🪵What did carpenters originally make?<br>
+🐐Which animal did butchers originally butcher?<br>
+💩Where did a "gong farmer" actually farm?<br>
+🛒What is so gross about a grocer?<br>
+<br>
+These questions answered and many more in another Words Unravelled with RobWords and Jess Zafarris.<br>
+<br>
+👀WATCH THIS EPISODE👀 <a href="https://youtu.be/L8QXVs2DNFk">https://youtu.be/L8QXVs2DNFk</a>
+</div>
+]]></description>
+  <pubDate>Wed, 11 Dec 2024 06:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2024-12-08:/posts/8620700</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>Is it a 'full stop' or a 'period'? | PUNCTUATION</title>
+  <link>https://audioboom.com/posts/8616590</link>
+  <itunes:episode>27</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8616590.mp3?modified=1733082935&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>2587</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>Join Rob and Jess for a period as they get straight to the point about punctuation.<br>
+<br>
+🏛️ Which punctuation mark came first?<br>
+💀 How can you punctuate sarcasm?<br>
+❓ Why does a question mark look like that?<br>
+<br>
+These questions answered - and many more - in another punctilious episode of Words Unravelled.<br>
+<br>
+👀WATCH THIS EPISODE👀 <a href="https://youtu.be/DLBBiY5w8qM">https://youtu.be/DLBBiY5w8qM</a>
+</div>
+]]></description>
+  <pubDate>Wed, 04 Dec 2024 06:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2024-12-01:/posts/8616590</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>Is corporate jargon a synergistic value-add? | JARGON</title>
+  <link>https://audioboom.com/posts/8613998</link>
+  <itunes:episode>26</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8613998.mp3?modified=1732568928&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>2462</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>Time to bust some jargon in another Words Unravelled. In this episode, Rob and Jess wade their way through the sea of business speak and legalese.<br>
+<br>
+🦍Which joke created the "800-pound gorilla"<br>
+🪶Is all jargon a modern invention?<br>
+🏛️What do legal Latin phrases literally mean?<br>
+<br>
+These questions answered and many more in another wordy nerdy episode of Words Unravelled.<br>
+<br>
+🎥 WATCH THIS EPISODE 🎥 <a href="https://youtu.be/ZqBYXlunxds">https://youtu.be/ZqBYXlunxds</a> </div>
+]]></description>
+  <pubDate>Wed, 27 Nov 2024 06:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2024-11-25:/posts/8613998</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>Who is the Jack in a deck of cards? | GAME WORDS</title>
+  <link>https://audioboom.com/posts/8610347</link>
+  <itunes:episode>25</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8610347.mp3?modified=1731974787&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>2582</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>In this playful episode of Words Unravelled, Rob and Jess dive into the fascinating world of fun and games. Ever wondered why we call it "chess" or how "poker" got its name? From the origins of classic card games to the strategic world of board games, our hosts uncover the surprising stories behind the words we use for play.<br>
+♠️ Who is the Jack in a pack of cards?<br>
+♟️ What exactly is a pawn?<br>
+🌍 How did Jenga get its name?<br>
+🅾 What's the best possible Scrabble word?<br>
+These questions answered and more! ♖ Whether you’re a chess master or a card shark, this episode is your backstage pass to the etymology of entertainment.<br>
+<br>
+🎥WATCH THIS EPISODE🎥 <a href="https://youtu.be/vBa8CIltJ24">https://youtu.be/vBa8CIltJ24</a>  <br>
+<br>
+==LINKS==<br>
+Rob's YouTube channel: <a href="http://youtube.com/robwords">youtube.com/robwords</a><br>
+Jess' Useless Etymology blog: <a href="https://uselessetymology.com/">https://uselessetymology.com/</a><br>
+Rob on X: <a href="http://x.com/robwordsyt">x.com/robwordsyt</a><br>
+Jess on TikTok: <a href="http://tiktok.com/@jesszafarris">tiktok.com/@jesszafarris</a><br>
+<br>
+#etymology #wordorigins #chess</div>
+]]></description>
+  <pubDate>Wed, 20 Nov 2024 06:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2024-11-19:/posts/8610347</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>Which cocktail's name means &quot;moist little thing&quot;? | BOOZY WORDS</title>
+  <link>https://audioboom.com/posts/8606108</link>
+  <itunes:episode>24</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8606108.mp3?modified=1731311163&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>2645</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>❗️HEADS UP❗️ This episode includes much alcohol talk 🍻 Rob and Jess are getting a round in at the bar in this episode crammed with boozy etymology. Let's explore the origins of our words for beers, wines and spirits, and delve into the stories behind the names of cocktails.<br>
+<br>
+🍺 Where does the word "beer" come from?<br>
+🍹 How did the "negroni" get its name?<br>
+🥴 How many words for "drunk" to Brits actually have?<br>
+<br>
+Grab a nip of your favourite liquor, mix yourself a mocktail or pull yourself a pint, and enjoy another episode of Words Unravelled.<br>
+<br>
+👀WATCH THIS EPISODE👀 <a href="https://youtu.be/b5O7JqRT7u8">https://youtu.be/b5O7JqRT7u8</a>
+</div>
+]]></description>
+  <pubDate>Wed, 13 Nov 2024 06:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2024-11-11:/posts/8606108</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>How can &quot;tree&quot; and &quot;truth&quot; be related? | WOODLAND WORDS</title>
+  <link>https://audioboom.com/posts/8601916</link>
+  <itunes:episode>23</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8601916.mp3?modified=1730792546&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>3503</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>In this episode of Words Unravelled, Rob and Jess explore woodland words. Join us to to uncover the extraordinary origins of names for forest flora and fauna.<br>
+📕 Which trees are books named after?<br>
+🦔 Which animal is the "hedgehog of the sea"?<br>
+🦡 What does it actually mean to be "badgered"?<br>
+These questions answered, and many more, in another Words Unravelled.<br>
+<br>
+🎥 WATCH THIS EPISODE: <a href="https://youtu.be/gUlIcVkWj1I">https://youtu.be/gUlIcVkWj1I</a><br>
+<br>
+==LINKS==<br>
+Rob's YouTube channel: <a href="http://youtube.com/robwords">youtube.com/robwords</a><br>
+Jess' Useless Etymology blog: <a href="https://uselessetymology.com/">https://uselessetymology.com/</a><br>
+Rob on X: <a href="http://x.com/robwordsyt">x.com/robwordsyt</a><br>
+Jess on TikTok: <a href="http://tiktok.com/@jesszafarris">tiktok.com/@jesszafarris</a><br>
+<br>
+#etymology #wordfacts #English</div>
+]]></description>
+  <pubDate>Wed, 06 Nov 2024 06:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2024-11-05:/posts/8601916</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>What's the true meaning of 'happiness'? | EMOTION ETYMOLOGY</title>
+  <link>https://audioboom.com/posts/8598471</link>
+  <itunes:episode>22</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8598471.mp3?modified=1730246627&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>2925</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>🤔 Where do our emotions come from? In this episode of Words Unravelled, Rob and Jess dive deep into the fascinating origins of the words we use to express how we feel! From the familiar words like "sad," "mad," and "glad," to the more complex emotions of feeling "mortified" or "envious," we explore the linguistic history that shaped these terms and how their meanings evolved over time.<br>
+<br>
+Join us as we uncover the surprising roots and cultural influences that color our emotional vocabulary. Whether you're a language lover, a curious mind, or just along for the linguistic ride, you’re in for an engaging journey through the language of emotion.<br>
+<br>
+🎥WATCH THIS EPISODE: <a href="https://youtu.be/9xorsfTRRHM">https://youtu.be/9xorsfTRRHM</a><br>
+<br>
+#WordsUnravelled #etymology #wordfacts <br>
+<br>
+==LINKS==<br>
+ Rob's YouTube channel: <a href="http://youtube.com/robwords">youtube.com/robwords</a><br>
+ Jess' Useless Etymology blog: <a href="https://uselessetymology.com/">https://uselessetymology.com/</a><br>
+ Rob on X: <a href="http://x.com/robwordsyt">x.com/robwordsyt</a><br>
+ Jess on TikTok: <a href="http://tiktok.com/@jesszafarris">tiktok.com/@jesszafarris</a><br>
+<br>
+#etymology #wordfacts #English<br>
+<br>
+
+</div>
+]]></description>
+  <pubDate>Wed, 30 Oct 2024 06:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2024-10-29:/posts/8598471</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>What's the 'were' in werewolf? | SPOOKY ETYMOLOGY</title>
+  <link>https://audioboom.com/posts/8593490</link>
+  <itunes:episode>21</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8593490.mp3?modified=1729601534&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>3027</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>In this episode of Words Unravelled, Rob and Jess dig into the spooky origins of Halloween words. From 'ghosts' and 'ghouls' to 'warlocks' and 'witches', they uncover the hauntingly fascinating roots of supernatural lingo. <br>
+🐺 What is the 'were' in werewolf?<br>
+🧌 Why is there a 'monster' in 'demonstrate'?<br>
+🦇 What does 'vampire' literally mean?<br>
+These creepy questions answered and many more. Join us... if you dare 👻<br>
+<br>
+🎥 WATCH THIS EPISODE: <a href="https://youtu.be/hZK6kCAmwEQ">https://youtu.be/hZK6kCAmwEQ</a><br>
+📙 JESS'S BOOK 'WORDS FROM HELL': <a href="https://linktr.ee/JessZafarris">https://linktr.ee/JessZafarris</a><br>
+<br>
+==LINKS==<br>
+Rob's YouTube channel: <a href="http://youtube.com/robwords">youtube.com/robwords</a><br>
+Jess' Useless Etymology blog: <a href="https://uselessetymology.com/">https://uselessetymology.com/</a><br>
+Rob on X: <a href="http://x.com/robwordsyt">x.com/robwordsyt</a><br>
+Jess on TikTok: <a href="http://tiktok.com/@jesszafarris">tiktok.com/@jesszafarris</a>
+</div>
+]]></description>
+  <pubDate>Wed, 23 Oct 2024 05:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2024-10-22:/posts/8593490</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>Why does oxygen have the wrong name? | ELEMENTS</title>
+  <link>https://audioboom.com/posts/8572069</link>
+  <itunes:episode>20</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8572069.mp3?modified=1726571833&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>2817</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>In this episode of <em>Words Unravelled</em>, Rob and Jess explore the fascinating stories behind the names of the elements of the periodic table. From gods and mythological creatures to places and famous scientists, discover how history, language, and culture have shaped the names we use in chemistry today.<br>
+<br>
+💨Why does oxygen have the wrong name?<br>
+🧌Which element is named after a mischievous mythological figure?<br>
+🇸🇪Why has a small Swedish village inspired four element names?<br>
+<br>
+Tune in for an educational yet fun journey through the periodic table, and don’t forget to subscribe for more wordy wonders with <em>Words Unravelled</em>!<br>
+<br>
+🎥WATCH THIS EPISODE: <a href="https://youtu.be/EOfP8sTYJwo">https://youtu.be/EOfP8sTYJwo</a> <br>
+<br>
+==LINKS==<br>
+Rob's YouTube channel: <a href="https://youtube.com/robwords">https://youtube.com/robwords</a><br>
+Jess' Useless Etymology blog: <a href="https://www.youtube.com/redirect?event=video_description&amp;redir_token=QUFFLUhqbEpoRG1qS3pMTWR5T2JPUlBseVZieE5IdUtwUXxBQ3Jtc0tsM2p4ZHpvblJJdlY2X2stblVDZGM3YmJ4NXBmWTVEaTZlbTZXSnEwNFlxV2lxRVdnNXVkRExBMVpoWm1ib1A3azVYbFhncWJEdjZZQm5ITHBxZ2JWVlpEM3hzdE1semlVbzRsTlg5cHN2dV9kakJjRQ&amp;q=https%3A%2F%2Fuselessetymology.com%2F&amp;v=Sb-o50C0vXE">https://uselessetymology.com/</a><br>
+Rob on X: <a href="https://x.com/robwordsyt">x.com/robwordsyt</a><br>
+Jess on TikTok: <a href="https://tiktok.com/@jesszafarris">tiktok.com/@jesszafarris</a><br>
+<br>
+
+</div>
+]]></description>
+  <pubDate>Wed, 18 Sep 2024 05:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2024-09-17:/posts/8572069</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>What does antidisestablishmentarianism mean? | LONG WORDS</title>
+  <link>https://audioboom.com/posts/8568638</link>
+  <itunes:episode>19</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8568638.mp3?modified=1725978952&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>2375</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>In this pulchritudinous episode of Words Unravelled, Rob and Jess discuss the longest words in English and beyond: from antidisestablishmentarianism to opado­temacho­selacho­galeo­kranio­leipsano­drim­hypo­trimmato­silphio­karabo­melito­katakechy­meno­kichl­epi­kossypho­phatto­perister­alektryon­opte­kephallio­kigklo­peleio­lagoio­siraio­baphe­tragano­pterygon.<br>
+<br>
+❓What does floccinaucinihilipilification mean?<br>
+⛈️What sound does Bababadalgharaghtakamminarronnkonnbronntonnerronntuonnthunntrovarrhounawnskawntoohoohoordenenthurnuk represent?<br>
+😱Hippopotomonstrosesquippedaliophobia is the fear of what?<br>
+<br>
+These questions answered and many more in another Words Unravelled. <br>
+<br>
+▶️ WATCH THIS EPISODE: <a href="https://youtu.be/Sb-o50C0vXE">https://youtu.be/Sb-o50C0vXE</a><br>
+👕 ROB'S MERCH: <a href="https://robwords.myspreadshop.com/">https://robwords.myspreadshop.com/</a><br>
+🎥 JESS'S TIKTOK: <a href="https://tiktok.com/@jesszafarris">https://tiktok.com/@jesszafarris</a><br>
+<br>
+==LINKS==<br>
+Rob's YouTube channel: <a href="http://youtube.com/robwords">youtube.com/robwords</a><br>
+Jess' Useless Etymology blog: <a href="https://uselessetymology.com/">https://uselessetymology.com/</a><br>
+Rob on X: <a href="http://x.com/robwordsyt">x.com/robwordsyt</a><br>
+Jess on TikTok: <a href="http://tiktok.com/@jesszafarris">tiktok.com/@jesszafarris</a><br>
+<br>
+#etymology #antidisestablishmentarianism #WordsUnravelled</div>
+]]></description>
+  <pubDate>Wed, 11 Sep 2024 05:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2024-09-10:/posts/8568638</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>Why are you such a nincompoop? | INSULTS</title>
+  <link>https://audioboom.com/posts/8558883</link>
+  <itunes:episode>18</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8558883.mp3?modified=1724179644&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>2112</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>In this episode, Jess and Rob sling some mud as they explore the etymology of insults.<br>
+🐳 Does "dork" mean what people say it means?<br>
+🤬 Which was Shakespeare's rudest character?<br>
+🍆 What exactly is a "plonker"?<br>
+These dastardly questions answered - and many more - in another Words Unravelled!<br>
+<br>
+🎥WATCH THIS EPISODE: <a href="https://youtu.be/60VKgSd3wM0">https://youtu.be/60VKgSd3wM0</a><br>
+📕JESS'S BOOK: <a href="https://tr.ee/Ghw8DYkqBh">https://tr.ee/Ghw8DYkqBh</a><br>
+👕 ROB'S MERCH: <a href="https://robwords.myspreadshop.com/">https://robwords.myspreadshop.com/</a><br>
+<br>
+==LINKS==<br>
+Rob's YouTube channel: <a href="http://youtube.com/robwords">youtube.com/robwords</a><br>
+Jess' Useless Etymology blog: <a href="https://uselessetymology.com/">https://uselessetymology.com/</a><br>
+Rob on X: <a href="http://x.com/robwordsyt">x.com/robwordsyt</a><br>
+Jess on TikTok: <a href="http://tiktok.com/@jesszafarris">tiktok.com/@jesszafarris</a><br>
+<br>
+#etymology #wordfacts #Insults</div>
+]]></description>
+  <pubDate>Wed, 04 Sep 2024 05:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2024-08-20:/posts/8558883</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>Do geese see god? | PALINDROMES</title>
+  <link>https://audioboom.com/posts/8558361</link>
+  <itunes:episode>17</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8558361.mp3?modified=1724097344&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>1711</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>In this episode, Rob and Jess dive headfirst into the topsy-turvy world of palindromes: words, phrases, and numbers that read the same backward and forward. From the humble "wow" to a mind-boggling 1,300-word monster, we've got the subject covered from top to bottom (and back to front).<br>
+<br>
+🔁 What's the longest known palindrome?<br>
+🔁 What's the oldest we've ever found?<br>
+🔁 Who were the winners at this year's palindrom awards (The Symmsys)?<br>
+<br>
+These questions answered and more in another Words Unravelled.<br>
+<br>
+🎥 WATCH THIS EPISODE: <a href="https://youtu.be/b0yMF00Pcew">https://youtu.be/b0yMF00Pcew</a><br>
+<br>
+📚Anthony Etherin's poems: <a href="https://x.com/Anthony_Etherin">https://x.com/Anthony_Etherin</a><br>
+📹 Write Words Make Magic ambigrams: <a href="https://www.youtube.com/@WriteWordsMakeMagic/videos">https://www.youtube.com/@WriteWordsMakeMagic/videos</a><br>
+🏆 The Symmys 2024: <a href="https://tcampbell.substack.com/p/symmys-2024">https://tcampbell.substack.com/p/symmys-2024</a><br>
+<br>
+==LINKS==<br>
+Rob's YouTube channel: <a href="http://youtube.com/robwords">youtube.com/robwords</a><br>
+Jess' Useless Etymology blog: <a href="https://uselessetymology.com/">https://uselessetymology.com/</a><br>
+Rob on X: <a href="http://x.com/robwordsyt">x.com/robwordsyt</a><br>
+Jess on TikTok: <a href="http://tiktok.com/@jesszafarris">tiktok.com/@jesszafarris</a><br>
+<br>
+#etymology #palindromes #wordsunravelled</div>
+]]></description>
+  <pubDate>Wed, 28 Aug 2024 05:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2024-08-19:/posts/8558361</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>Why is the word &quot;dog&quot; such a mystery? | ANIMAL WORDS</title>
+  <link>https://audioboom.com/posts/8557968</link>
+  <itunes:episode>16</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8557968.mp3?modified=1724021849&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>2859</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>Take a walk on the wild side with Rob and Jess as they explore animal etymologies.<br>
+🐻Why were we too scared to give bears a proper name?<br>
+🐶Why don't we know where the word "dog" came from?<br>
+👻Which animal is the "ghost" of the jungle?<br>
+These questions answered - and many more - in another Words Unravelled.<br>
+<br>
+THANKS to Martyn Williams for editing this episode.<br>
+<br>
+🎥 WATCH THIS EPISODE: <a href="https://youtu.be/_iAT5Z5cwJY">https://youtu.be/_iAT5Z5cwJY</a><br>
+<br>
+==LINKS==<br>
+Rob's YouTube channel: <a href="http://youtube.com/robwords">youtube.com/robwords</a><br>
+Jess' Useless Etymology blog: <a href="https://uselessetymology.com/">https://uselessetymology.com/</a><br>
+Rob on X: <a href="http://x.com/robwordsyt">x.com/robwordsyt</a><br>
+Jess on TikTok: <a href="http://tiktok.com/@jesszafarris">tiktok.com/@jesszafarris</a>
+</div>
+]]></description>
+  <pubDate>Wed, 21 Aug 2024 05:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2024-08-18:/posts/8557968</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>What mystery did the original &quot;clue&quot; solve? | MYTHOLOGY WORDS</title>
+  <link>https://audioboom.com/posts/8555430</link>
+  <itunes:episode>15</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8555430.mp3?modified=1723563599&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>1801</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>In this episode of Words Unravelled, hosts Rob and Jess dive into the fascinating world of etymology, uncovering the surprising origins of everyday words rooted in ancient mythology.<br>
+<br>
+🔍 Where did the first "clue" lead?<br>
+⚡ Which god literally inspires "panic"?<br>
+🎭 And what is the tragic tale behind "echo"?<br>
+<br>
+From the tales of Greek gods to Norse legends, discover how these mythical stories have shaped the language we use today. Don't forget to like, subscribe, and hit the bell icon to unravel more word mysteries with us every week! #Etymology #Mythology #WordsUnravelled<br>
+<br>
+👂WATCH THIS EPISODE: <a href="https://youtu.be/b8s2uxWrMhQ">https://youtu.be/b8s2uxWrMhQ</a><br>
+<br>
+📕JESS'S BOOK: <a href="https://tr.ee/UlxtrBzwht">https://tr.ee/UlxtrBzwht</a><br>
+☕️ ROB'S MERCH: <a href="https://robwords.myspreadshop.com/">https://robwords.myspreadshop.com/</a><br>
+<br>
+==LINKS==<br>
+Rob's YouTube channel: <a href="http://youtube.com/robwords">youtube.com/robwords</a><br>
+Jess' Useless Etymology blog: <a href="https://uselessetymology.com/">https://uselessetymology.com/</a><br>
+Rob on X: <a href="http://x.com/robwordsyt">x.com/robwordsyt</a><br>
+Jess on TikTok: <a href="http://tiktok.com/@jesszafarris">tiktok.com/@jesszafarris</a>
+</div>
+]]></description>
+  <pubDate>Wed, 14 Aug 2024 05:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2024-08-13:/posts/8555430</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>Can a word be its own opposite? | CONTRONYMS</title>
+  <link>https://audioboom.com/posts/8551739</link>
+  <itunes:episode>14</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8551739.mp3?modified=1722871866&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>2919</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>How can "cleave" mean both to separate AND to join together? Find out in this episode about contronyms and all manner of other -onyms! Jess and Rob delve into demonyms, retronyms, allonyms, eponyms, aptonyms and caconyms. They explain what they are and why on earth they all exist.<br>
+<br>
+🇬🇧 Why are some Londoners also called Cockneys?<br>
+🧔🏼‍♂️ Are sideburns really named after a man called Burnside?<br>
+🍔 Why did Robin Mahfood have the worst possible job?<br>
+<br>
+These questions answered and many more in another Words Unravelled!<br>
+<br>
+🎥 WATCH THIS EPISODE: <a href="https://youtu.be/Lwj_xBTNJ4I">https://youtu.be/Lwj_xBTNJ4I</a><br>
+<br>
+👕ROB'S MERCH: <a href="https://robwords.com/shop">https://robwords.com/shop</a><br>
+<br>
+==LINKS==<br>
+Rob's YouTube channel: <a href="http://youtube.com/robwords">youtube.com/robwords</a><br>
+Jess' Useless Etymology blog: <a href="https://uselessetymology.com/">https://uselessetymology.com/</a><br>
+Rob on X: <a href="http://x.com/robwordsyt">x.com/robwordsyt</a><br>
+Jess on TikTok: <a href="http://tiktok.com/@jesszafarris">tiktok.com/@jesszafarris</a><br>
+<br>
+#etymology #contronyms #demonyms</div>
+]]></description>
+  <pubDate>Wed, 07 Aug 2024 05:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2024-08-05:/posts/8551739</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>Do &quot;vegetables&quot; technically exist? | FOOD WORDS</title>
+  <link>https://audioboom.com/posts/8549306</link>
+  <itunes:episode>13</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8549306.mp3?modified=1722399672&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>2165</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>In this episode of Words Unravelled, Rob and Jess explore the delicious origins of our words for foods. They delve into the etymology of "dinner", "lunch" and all manner of mealtime, and ask whether "vegetables" technically even exist. As usual, there are one or two saucy stories to be told too (wait 'til you hear what "vanilla" actually means...).<br>
+<br>
+🎥 WATCH THIS EPISODE: <a href="https://youtu.be/cpbX99gYP4M">https://youtu.be/cpbX99gYP4M</a><br>
+<br>
+==LINKS==<br>
+Rob's YouTube channel: <a href="http://youtube.com/robwords">youtube.com/robwords</a><br>
+Jess' Useless Etymology blog: <a href="https://uselessetymology.com/">https://uselessetymology.com/</a><br>
+Rob on X: <a href="http://x.com/robwordsyt">x.com/robwordsyt</a><br>
+Jess on TikTok: <a href="http://tiktok.com/@jesszafarris">tiktok.com/@jesszafarris</a>
+</div>
+]]></description>
+  <pubDate>Wed, 31 Jul 2024 05:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2024-07-31:/posts/8549306</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>What exactly is a &quot;petard&quot; anyway? | FOSSIL WORDS</title>
+  <link>https://audioboom.com/posts/8545785</link>
+  <itunes:episode>12</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8545785.mp3?modified=1721761183&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>1950</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>Discover the fascinating world of "fossil words" with Rob and Jess on Words Unravelled! 🌍📚 In this episode, our hosts delve into the history and evolution of words that have stood the test of time but are no longer in common use. <br>
+❓What is a "petard" and how can you be "hoist" by yours?<br>
+❓What does the shrift in "give short shrift" mean?<br>
+❓Who were the first people to "run amok"?<br>
+Learn about their origins, meanings, and the intriguing stories behind these linguistic relics.<br>
+<br>
+🎥WATCH THIS EPISODE: <a href="https://youtu.be/HEk4hJZfo6Q">https://youtu.be/HEk4hJZfo6Q</a><br>
+<br>
+==LINKS==<br>
+Rob's YouTube channel: <a href="http://youtube.com/robwords">youtube.com/robwords</a><br>
+Jess' Useless Etymology blog: <a href="https://uselessetymology.com/">https://uselessetymology.com/</a><br>
+Rob on X: <a href="http://x.com/robwordsyt">x.com/robwordsyt</a><br>
+Jess on TikTok: <a href="http://tiktok.com/@jesszafarris">tiktok.com/@jesszafarris</a><br>
+<br>
+#etymology #fossilwords #wordfacts</div>
+]]></description>
+  <pubDate>Wed, 24 Jul 2024 05:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2024-07-23:/posts/8545785</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>Have you ever had the mulligrubs? | LOST WORDS</title>
+  <link>https://audioboom.com/posts/8542207</link>
+  <itunes:episode>11</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8542207.mp3?modified=1721130359&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>2296</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>In this edition of Words Unravelled, Rob and Jess resurrect some long lost words. We promise not to leave you gremed, overmirthed, nor cursed with the mulligrubs as we explore a hubble-shubble of archaic and obsolete vocabulary from centuries past.<br>
+<br>
+🎥 WATCH EPISODE: <a href="https://youtu.be/_tW9pfCqIgY">https://youtu.be/_tW9pfCqIgY</a><br>
+<br>
+==LINKS==<br>
+Rob's YouTube channel: <a href="http://youtube.com/robwords">youtube.com/robwords</a><br>
+Jess' Useless Etymology blog: <a href="https://uselessetymology.com/">https://uselessetymology.com/</a><br>
+Rob on X: <a href="http://x.com/robwordsyt">x.com/robwordsyt</a><br>
+Jess on TikTok: <a href="http://tiktok.com/@jesszafarris">tiktok.com/@jesszafarris</a>
+</div>
+]]></description>
+  <pubDate>Wed, 17 Jul 2024 05:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2024-07-16:/posts/8542207</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>How did the planets get their names? | SPACE WORDS</title>
+  <link>https://audioboom.com/posts/8521977</link>
+  <itunes:episode>10</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8521977.mp3?modified=1718148822&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>2205</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>This episode of Words Unravelled is out of this world! Blast off with Rob and Jess as they explore the cosmic origins of space terms. 🌌 Where did the planets get their names? And how do you actually pronounce Uranus? What’s the difference between a meteor, a comet and an asteroid? And what’s so milky about the Milky Way? 🌠 From constellations that twinkle with mythology to the everyday words than fell to us from space, let’s dive deep into the linguistic black hole! 🚀<br>
+<br>
+WATCH THIS EPISODE: <a href="https://youtu.be/NO7mNlZhEiM">https://youtu.be/NO7mNlZhEiM</a>
+</div>
+]]></description>
+  <pubDate>Wed, 12 Jun 2024 05:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2024-06-11:/posts/8521977</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>Did the Greeks have a word for blue? COLOR WORDS</title>
+  <link>https://audioboom.com/posts/8517967</link>
+  <itunes:episode>9</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8517967.mp3?modified=1717603073&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>2016</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>Chase the blues away and be tickled pink by another episode of Words Unravelled. In this edition Rob and Jess explore the origins of a whole spectrum of color words (or as Rob calls them, "colour words").<br>
+🌸Does pink really exist?<br>
+💙Did the Greeks have no word for blue?<br>
+⚫️Can black actually mean white?<br>
+🐘Which spelling of grey/gray is correct?<br>
+These questions answered and many more in Words Unravelled 🌈<br>
+<br>
+Watch this episode here: <a href="https://youtu.be/DKCsWcnzWVU">https://youtu.be/DKCsWcnzWVU</a>
+</div>
+]]></description>
+  <pubDate>Wed, 05 Jun 2024 05:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2024-06-04:/posts/8517967</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>American vs. British English: A transatlantic war of words</title>
+  <link>https://audioboom.com/posts/8512221</link>
+  <itunes:episode>8</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8512221.mp3?modified=1716880173&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>2194</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>For centuries, British English and American English have been locked in a battle for supremacy. In this edition of Words Unravelled, Rob and Jess expose the linguistic differences either side of 'the pond' and try to understand why they exist.<br>
+<br>
+Watch this episode here: <a href="https://youtu.be/o6KlBd7TPFI">https://youtu.be/o6KlBd7TPFI</a>
+</div>
+]]></description>
+  <pubDate>Wed, 29 May 2024 05:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2024-05-28:/posts/8512221</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>Was an orange ever a &quot;norange&quot;? | WORD MASH-UPS</title>
+  <link>https://audioboom.com/posts/8508624</link>
+  <itunes:episode>7</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8508624.mp3?modified=1716280481&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>2161</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>Hello and welcome (or should that be hellcome?) to another Words Unravelled. In this episode, Rob and Jess discuss word mash-ups.<br>
+- 🍊Was an orange ever a norange?<br>
+- 🍔 Why do cheeseburgers make no sense?<br>
+- ❓Is it okay to "aks" instead of "ask"?<br>
+These questions answered and many more as we explore portmanteaus, rebracketing and metathesis.<br>
+<br>
+WATCH this episode here: <a href="https://youtu.be/L3Qepv4F5Yc">https://youtu.be/L3Qepv4F5Yc</a>
+</div>
+]]></description>
+  <pubDate>Wed, 22 May 2024 05:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2024-05-21:/posts/8508624</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>What's poopy about a poop deck? | NAUTICAL ETYMOLOGY</title>
+  <link>https://audioboom.com/posts/8504921</link>
+  <itunes:episode>6</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8504921.mp3?modified=1715694348&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>2018</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>Welcome, me hearties, to another episode of Words Unravelled. In this edition, Rob and Jess discuss nautical terms and pirate slang.<br>
+<br>
+💩 What's so poopy about a poop deck?<br>
+🏴‍☠️ What does it mean to "shiver" someone's timbers?<br>
+⚓️ Which English idioms come from the high seas?<br>
+<br>
+Find out in Words Unravelled!<br>
+<br>
+Watch this episode here: <a href="https://youtu.be/QPcOx29fVPA">https://youtu.be/QPcOx29fVPA</a>
+</div>
+]]></description>
+  <pubDate>Wed, 15 May 2024 05:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2024-05-14:/posts/8504921</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>Can you be gormful, wistless or ert? | UNPAIRED WORDS</title>
+  <link>https://audioboom.com/posts/8501346</link>
+  <itunes:episode>5</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8501346.mp3?modified=1715062523&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>1617</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>Join word nerds Jess and Rob as they uncover English's lost positives and orphaned negatives. Why can you be "nonchalant" but not "chalant"? If something perfect is "immaculate", what does it mean to be "maculate"? And if you're no longer "exasperated" are you therefore "asperated"? Find out in this edition of Words Unravelled.<br>
+<br>
+Watch this episode here: <a href="https://youtu.be/6EnIqXnW5Kw">https://youtu.be/6EnIqXnW5Kw</a>
+</div>
+]]></description>
+  <pubDate>Wed, 08 May 2024 05:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2024-05-07:/posts/8501346</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>Why is it a &quot;murder&quot; of crows? | COLLECTIVE NOUNS</title>
+  <link>https://audioboom.com/posts/8497580</link>
+  <itunes:episode>4</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8497580.mp3?modified=1714401648&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>1760</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>Join Jess and Rob to collectively explore the weird world of collective nouns.<br>
+<br>
+Watch this episode here: <a href="https://youtu.be/K2MaE9tn1rk">https://youtu.be/K2MaE9tn1rk</a><br>
+Read the Book of St Albans here: <a href="https://www.google.co.uk/books/edition/The_Boke_of_Saint_Albans/855KAQAAMAAJ?hl=en&amp;gbpv=1&amp;pg=PP130&amp;printsec=frontcover&amp;dq=sleuth">https://www.google.co.uk/books/edition/The_Boke_of_Saint_Albans/855KAQAAMAAJ?hl=en&amp;gbpv=1&amp;pg=PP130&amp;printsec=frontcover&amp;dq=sleuth</a>
+</div>
+]]></description>
+  <pubDate>Wed, 01 May 2024 05:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2024-04-29:/posts/8497580</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>Is &quot;posh&quot; really an acronym? | WORD MYTHS</title>
+  <link>https://audioboom.com/posts/8493959</link>
+  <itunes:episode>3</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8493959.mp3?modified=1713778429&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>2180</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>Jess Zafarris and Rob Watts (aka RobWords) bust some etymology myths:<br>
+💰 Does "tip" mean To Insure Promptness?<br>
+🤬 Is the F word an acronym?<br>
+🦋 Was a butterfly ever a "flutterby"?<br>
+<br>
+Find out in Words Unravelled.<br>
+<br>
+WATCH THIS EPISODE: <a href="https://youtu.be/FcP3Orn_rjs">https://youtu.be/FcP3Orn_rjs</a>
+</div>
+]]></description>
+  <pubDate>Wed, 24 Apr 2024 05:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2024-04-22:/posts/8493959</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>Are you getting these wrong too? | EGGCORNS</title>
+  <link>https://audioboom.com/posts/8491309</link>
+  <itunes:episode>2</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8491309.mp3?modified=1713276923&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>1838</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>Join word nerds Jess Zafarris and Rob Watts (aka RobWords) as they discuss the amusing mis-heard phrases known as "eggcorns".<br>
+<br>
+Watch this episode on YouTube here: <a href="https://youtu.be/Sucad437VDA">https://youtu.be/Sucad437VDA</a><br>
+<br>
+Find us on X: <a href="https://twitter.com/jesszafarris">Jess</a> <a href="https://twitter.com/robwordsyt">Rob</a>
+</div>
+]]></description>
+  <pubDate>Wed, 17 Apr 2024 05:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2024-04-16:/posts/8491309</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>Why do we say &quot;hello&quot;? | GREETINGS</title>
+  <link>https://audioboom.com/posts/8488218</link>
+  <itunes:episode>1</itunes:episode>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8488218.mp3?modified=1712701329&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>1777</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>full</itunes:episodeType>
+  <description><![CDATA[<div>Word nerds RobWords and Jess Zafarris welcome you to the first ever edition of Words Unravelled with an episode all about greetings:<br>
+<br>
+👋Where does the word "hello" come from?<br>
+🇮🇹What's the surprising original meaning of "Ciao!"?<br>
+🇹🇭Why did Thailand officially change its national greeting?<br>
+🇫🇷What are the yucky origins of Ça va in French?<br>
+<br>
+These questions answered, and many more, in the first episode of Words Unravelled.<br>
+<br>
+Watch this episode here: <a href="https://youtu.be/ThxUBOUnRLM">https://youtu.be/ThxUBOUnRLM</a>
+</div>
+]]></description>
+  <pubDate>Wed, 10 Apr 2024 05:00:00 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2024-04-09:/posts/8488218</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+<item>
+  <title>Introducing Words Unravelled with RobWords and Jess Zafarris</title>
+  <link>https://audioboom.com/posts/8478300</link>
+  <enclosure url="https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8478300.mp3?modified=1711358537&amp;sid=5128892&amp;source=rss" length="0" type="audio/mpeg" />
+  <itunes:duration>99</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:episodeType>trailer</itunes:episodeType>
+  <description><![CDATA[<div>Introducing Words Unravelled: a podcast by two of the internet's biggest word nerds. In each episode Rob Watts (aka RobWords) and Jess Zafarris unravel the stories behind everyday terms.</div>
+]]></description>
+  <pubDate>Mon, 25 Mar 2024 09:22:12 +0000</pubDate>
+  <guid isPermaLink="false">tag:audioboom.com,2024-03-25:/posts/8478300</guid>
+  <itunes:author>Words Unravelled with RobWords and Jess Zafarris</itunes:author>
+  <dc:creator>Words Unravelled with RobWords and Jess Zafarris</dc:creator>
+</item>
+</channel>
+</rss>

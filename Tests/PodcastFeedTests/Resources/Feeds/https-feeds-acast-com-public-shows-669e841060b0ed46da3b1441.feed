@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/xsl" href="/global/feed/rss.xslt" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:media="http://search.yahoo.com/mrss/" xmlns:podaccess="https://access.acast.com/schema/1.0/" xmlns:acast="https://schema.acast.com/1.0/">
+    <channel>
+		<ttl>60</ttl>
+		<generator>acast.com</generator>
+		<title>The Insanely Profitable Tech Podcast</title>
+		<link>https://shows.acast.com/insanely-profitable-tech-podcast</link>
+		<atom:link href="https://feeds.acast.com/public/shows/669e841060b0ed46da3b1441" rel="self" type="application/rss+xml"/>
+		<language>en</language>
+		<copyright>Douglas Squirrel</copyright>
+		<itunes:keywords/>
+		<itunes:author>Douglas Squirrel</itunes:author>
+		<itunes:subtitle/>
+		<itunes:summary><![CDATA[<p>Software is infinitely reproducible, and it doesn't cost you anything to distribute. So why aren't you making an insane profit from yours? Join me, Douglas Squirrel, for Insanely Profitable Tech, a brand new podcast that's designed for you if you're a busy executive, and you just want to know what's going on with artificial intelligence, augmented reality, and why the heck the website doesn't just work.&nbsp;</p><br><p>We're recording live with a series of insightful, provocative guests from around the world who use technology with astonishing creativity.&nbsp;Subscribe now to join us!</p><hr><p style='color:grey; font-size:0.75em;'> Hosted on Acast. See <a style='color:grey;' target='_blank' rel='noopener noreferrer' href='https://acast.com/privacy'>acast.com/privacy</a> for more information.</p>]]></itunes:summary>
+		<description><![CDATA[<p>Software is infinitely reproducible, and it doesn't cost you anything to distribute. So why aren't you making an insane profit from yours? Join me, Douglas Squirrel, for Insanely Profitable Tech, a brand new podcast that's designed for you if you're a busy executive, and you just want to know what's going on with artificial intelligence, augmented reality, and why the heck the website doesn't just work.&nbsp;</p><br><p>We're recording live with a series of insightful, provocative guests from around the world who use technology with astonishing creativity.&nbsp;Subscribe now to join us!</p><hr><p style='color:grey; font-size:0.75em;'> Hosted on Acast. See <a style='color:grey;' target='_blank' rel='noopener noreferrer' href='https://acast.com/privacy'>acast.com/privacy</a> for more information.</p>]]></description>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:owner>
+			<itunes:name>Douglas Squirrel</itunes:name>
+			<itunes:email>info+669e841060b0ed46da3b1441@mg-eu.acast.com</itunes:email>
+		</itunes:owner>
+		<acast:showId>669e841060b0ed46da3b1441</acast:showId>
+		<acast:showUrl>insanely-profitable-tech-podcast</acast:showUrl>
+		<acast:signature key="EXAMPLE" algorithm="aes-256-cbc"><![CDATA[wbG1Z7+6h9QOi+CR1Dv0uQ==]]></acast:signature>
+		<acast:settings><![CDATA[FYjHyZbXWHZ7gmX8Pp1rmTHg2/BXqPr07kkpFZ5JfhvEZqggcpunI6E1w81XpUaBscFc3skEQ0jWG4GCmQYJ66w6pH6P/aGd3DnpJN6h/CD4icd8kZVl4HZn12KicA2k]]></acast:settings>
+		<itunes:type>episodic</itunes:type>
+			<itunes:image href="https://assets.pippa.io/shows/cover/1721664401883-2d42caf04846ab88a346531ef6b39d8d.jpeg"/>
+			<image>
+				<url>https://assets.pippa.io/shows/cover/1721664401883-2d42caf04846ab88a346531ef6b39d8d.jpeg</url>
+				<link>https://shows.acast.com/insanely-profitable-tech-podcast</link>
+				<title>The Insanely Profitable Tech Podcast</title>
+			</image>
+		<item>
+			<title>Alan Weiss: Building Dynamic Communities Part 2</title>
+			<itunes:title>Alan Weiss: Building Dynamic Communities Part 2</itunes:title>
+			<pubDate>Fri, 25 Oct 2024 08:00:49 GMT</pubDate>
+			<itunes:duration>23:22</itunes:duration>
+			<enclosure url="https://sphinx.acast.com/p/open/s/669e841060b0ed46da3b1441/e/670952c1011dc7d6445ae084/media.mp3" length="56105851" type="audio/mpeg"/>
+			<guid isPermaLink="false">670952c1011dc7d6445ae084</guid>
+			<itunes:explicit>false</itunes:explicit>
+			<link>https://squirrelsquadron.com/</link>
+			<acast:episodeId>670952c1011dc7d6445ae084</acast:episodeId>
+			<acast:showId>669e841060b0ed46da3b1441</acast:showId>
+			<acast:episodeUrl>alan-weiss-building-dynamic-communities-part-2</acast:episodeUrl>
+			<acast:settings><![CDATA[FYjHyZbXWHZ7gmX8Pp1rmbKbhgrQiwYShz70Q9/ffXZMTtedvdcRQbP4eiLMjXzCKLPjEYLpGj+NMVKa+5C8pL4u/EOj1Vw4h5MMJYp0lCcFAe0fnxBJy/1ju4Qxy1fh8gO4DvlGA40yms2g0/hOkcrfHIopjTygHFqGwwOPKFIai4SuTvs86Lx3UYCyl6ZsVGbxc8qGfCpbTcPY1PLKmoKMsIz/IMbfuz4tt9T66F+/rd4XmaFtwoA7mXbjYK+fIkkF64VonWBkG4gfC2k84xWN2s1RR5cmjrE6A6XJ7SdiQx05hoWeryJ140PEuA6R]]></acast:settings>
+			<itunes:subtitle>The Insanely Profitable Tech Podcast</itunes:subtitle>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:season>1</itunes:season>
+			<itunes:episode>4</itunes:episode>
+			<itunes:image href="https://assets.pippa.io/shows/cover/1721664401883-2d42caf04846ab88a346531ef6b39d8d.jpeg"/>
+			<description><![CDATA[<p>In the latest episode of the Insanely Profitable Tech Podcast, Alan Weiss, known as the Rock Star of Consulting, joins me to discuss his expertise in creating thriving business communities and shares insights from his new book, 'Building Dynamic Business Communities.'</p><br><p>Alan talks about the concept of community leadership, using historical figures like St. Paul as examples, and provides strategies for engaging and sustaining community interest in the modern age.&nbsp;</p><br><p>We discussed the importance of high-touch interactions in a high-tech world, the essence of community glue, and how to avoid pitfalls that lead to a community's decline. Alan emphasises what you need to keep your community engaged: original content creation, controversial yet thought-provoking discussions, and strategic empathy for fostering deep connections.&nbsp;</p><br><p>00:00 Introduction and Guest Welcome</p><p>00:56 St. Paul: The First Viral Marketer</p><p>02:15 Building a Community: Alan's Journey</p><p>04:07 Zoom Meetings: Tips and Tricks</p><p>07:08 The Importance of Live Events</p><p>08:26 Cutting Through the Noise</p><p>11:40 Controversy and Engagement</p><p>14:09 Signs of a Healthy Community</p><p>18:41 Steps to Building a Community</p><p>20:33 Maintaining Human Connection in a Digital Age</p><p>22:10 Conclusion and Book Promotion</p><br><p>Find me online here: https://squirrelsquadron.com/</p><p>And Alan here: https://alanweiss.com/</p><hr><p style='color:grey; font-size:0.75em;'> Hosted on Acast. See <a style='color:grey;' target='_blank' rel='noopener noreferrer' href='https://acast.com/privacy'>acast.com/privacy</a> for more information.</p>]]></description>
+			<itunes:summary><![CDATA[<p>In the latest episode of the Insanely Profitable Tech Podcast, Alan Weiss, known as the Rock Star of Consulting, joins me to discuss his expertise in creating thriving business communities and shares insights from his new book, 'Building Dynamic Business Communities.'</p><br><p>Alan talks about the concept of community leadership, using historical figures like St. Paul as examples, and provides strategies for engaging and sustaining community interest in the modern age.&nbsp;</p><br><p>We discussed the importance of high-touch interactions in a high-tech world, the essence of community glue, and how to avoid pitfalls that lead to a community's decline. Alan emphasises what you need to keep your community engaged: original content creation, controversial yet thought-provoking discussions, and strategic empathy for fostering deep connections.&nbsp;</p><br><p>00:00 Introduction and Guest Welcome</p><p>00:56 St. Paul: The First Viral Marketer</p><p>02:15 Building a Community: Alan's Journey</p><p>04:07 Zoom Meetings: Tips and Tricks</p><p>07:08 The Importance of Live Events</p><p>08:26 Cutting Through the Noise</p><p>11:40 Controversy and Engagement</p><p>14:09 Signs of a Healthy Community</p><p>18:41 Steps to Building a Community</p><p>20:33 Maintaining Human Connection in a Digital Age</p><p>22:10 Conclusion and Book Promotion</p><br><p>Find me online here: https://squirrelsquadron.com/</p><p>And Alan here: https://alanweiss.com/</p><hr><p style='color:grey; font-size:0.75em;'> Hosted on Acast. See <a style='color:grey;' target='_blank' rel='noopener noreferrer' href='https://acast.com/privacy'>acast.com/privacy</a> for more information.</p>]]></itunes:summary>
+		</item>
+		<item>
+			<title>Alan Weiss: Building Dynamic Communities Part 1</title>
+			<itunes:title>Alan Weiss: Building Dynamic Communities Part 1</itunes:title>
+			<pubDate>Fri, 11 Oct 2024 08:00:19 GMT</pubDate>
+			<itunes:duration>26:45</itunes:duration>
+			<enclosure url="https://sphinx.acast.com/p/open/s/669e841060b0ed46da3b1441/e/670935cf63ba2934782afd53/media.mp3" length="64211614" type="audio/mpeg"/>
+			<guid isPermaLink="false">670935cf63ba2934782afd53</guid>
+			<itunes:explicit>false</itunes:explicit>
+			<link>https://squirrelsquadron.com/</link>
+			<acast:episodeId>670935cf63ba2934782afd53</acast:episodeId>
+			<acast:showId>669e841060b0ed46da3b1441</acast:showId>
+			<acast:episodeUrl>alan-weiss-building-dynamic-communities-part-1</acast:episodeUrl>
+			<acast:settings><![CDATA[FYjHyZbXWHZ7gmX8Pp1rmbKbhgrQiwYShz70Q9/ffXZMTtedvdcRQbP4eiLMjXzCKLPjEYLpGj+NMVKa+5C8pL4u/EOj1Vw4h5MMJYp0lCcFAe0fnxBJy/1ju4Qxy1fh8gO4DvlGA40yms2g0/hOkcrfHIopjTygHFqGwwOPKFIai4SuTvs86Lx3UYCyl6ZsVGbxc8qGfCpbTcPY1PLKmoKMsIz/IMbfuz4tt9T66F8mc7c7mMMnBVTZI6rMAZXnzvKVaExDCy4S6WcK56dj09JW8naqYRCT34uUEQkiioDGhDIuBXhKMXTVwMiiwQR4]]></acast:settings>
+			<itunes:subtitle>The Insanely Profitable Tech Podcast</itunes:subtitle>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:season>1</itunes:season>
+			<itunes:episode>3</itunes:episode>
+			<itunes:image href="https://assets.pippa.io/shows/cover/1721664401883-2d42caf04846ab88a346531ef6b39d8d.jpeg"/>
+			<description><![CDATA[<p>Welcome to the latest version of the Insanely Profitable Tech Podcast. This time around I welcome special guest Alan Weiss, renowned consultant and author of 'Million Dollar Consulting'. We discuss the power of building communities in the tech space, strategies for fostering engagement, and the importance of multimedia platforms. </p><br><p>Alan shares insights from his upcoming book, 'Building Dynamic Business Communities', and emphasises the need for a diverse, inclusive community ecosystem. </p><br><p>We talk about the integration of technology, the importance of leadership within communities, and how to attract members while maintaining active participation. Alan also shares his perspective on effectively utilising AI and customer chatbots. We answer your questions about attracting senior executives, and the nuances of starting and maintaining a community. The importance of strategic planning over tactical decisions is highlighted as we explore sustainable community building.</p><br><p>00:00 Welcome to the Insanely Profitable Tech Podcast</p><p>01:53 Introducing Our Special Guest: Alan Weiss</p><p>03:37 Alan Weiss on Building a Thriving Community</p><p>06:13 The Importance of Multimedia in Community Building</p><p>07:11 Engaging and Sustaining Community Members</p><p>19:56 Critical Mass and Starting a Community</p><p>22:58 Q&amp;A Session: Insights and Advice</p><p>25:32 Conclusion and Upcoming Episodes</p><br><p>Find me online here: https://squirrelsquadron.com/</p><p>And Alan here: https://alanweiss.com/</p><hr><p style='color:grey; font-size:0.75em;'> Hosted on Acast. See <a style='color:grey;' target='_blank' rel='noopener noreferrer' href='https://acast.com/privacy'>acast.com/privacy</a> for more information.</p>]]></description>
+			<itunes:summary><![CDATA[<p>Welcome to the latest version of the Insanely Profitable Tech Podcast. This time around I welcome special guest Alan Weiss, renowned consultant and author of 'Million Dollar Consulting'. We discuss the power of building communities in the tech space, strategies for fostering engagement, and the importance of multimedia platforms. </p><br><p>Alan shares insights from his upcoming book, 'Building Dynamic Business Communities', and emphasises the need for a diverse, inclusive community ecosystem. </p><br><p>We talk about the integration of technology, the importance of leadership within communities, and how to attract members while maintaining active participation. Alan also shares his perspective on effectively utilising AI and customer chatbots. We answer your questions about attracting senior executives, and the nuances of starting and maintaining a community. The importance of strategic planning over tactical decisions is highlighted as we explore sustainable community building.</p><br><p>00:00 Welcome to the Insanely Profitable Tech Podcast</p><p>01:53 Introducing Our Special Guest: Alan Weiss</p><p>03:37 Alan Weiss on Building a Thriving Community</p><p>06:13 The Importance of Multimedia in Community Building</p><p>07:11 Engaging and Sustaining Community Members</p><p>19:56 Critical Mass and Starting a Community</p><p>22:58 Q&amp;A Session: Insights and Advice</p><p>25:32 Conclusion and Upcoming Episodes</p><br><p>Find me online here: https://squirrelsquadron.com/</p><p>And Alan here: https://alanweiss.com/</p><hr><p style='color:grey; font-size:0.75em;'> Hosted on Acast. See <a style='color:grey;' target='_blank' rel='noopener noreferrer' href='https://acast.com/privacy'>acast.com/privacy</a> for more information.</p>]]></itunes:summary>
+		</item>
+		<item>
+			<title> Johanna Rothman: Get Budget for Anything! Part II</title>
+			<itunes:title> Johanna Rothman: Get Budget for Anything! Part II</itunes:title>
+			<pubDate>Fri, 13 Sep 2024 05:00:27 GMT</pubDate>
+			<itunes:duration>26:49</itunes:duration>
+			<enclosure url="https://sphinx.acast.com/p/open/s/669e841060b0ed46da3b1441/e/66c4fedec297ce076df88624/media.mp3" length="64380726" type="audio/mpeg"/>
+			<guid isPermaLink="false">66c4fedec297ce076df88624</guid>
+			<itunes:explicit>false</itunes:explicit>
+			<link>https://squirrelsquadron.com/</link>
+			<acast:episodeId>66c4fedec297ce076df88624</acast:episodeId>
+			<acast:showId>669e841060b0ed46da3b1441</acast:showId>
+			<acast:episodeUrl>johanna-rothman-get-budget-for-anything-part-2</acast:episodeUrl>
+			<acast:settings><![CDATA[FYjHyZbXWHZ7gmX8Pp1rmbKbhgrQiwYShz70Q9/ffXZMTtedvdcRQbP4eiLMjXzCKLPjEYLpGj+NMVKa+5C8pL4u/EOj1Vw4h5MMJYp0lCcFAe0fnxBJy/1ju4Qxy1fh8gO4DvlGA40yms2g0/hOkcrfHIopjTygHFqGwwOPKFIai4SuTvs86Lx3UYCyl6ZsVGbxc8qGfCpbTcPY1PLKmoKMsIz/IMbfuz4tt9T66F88AXqA6cvGKUjG2Bpk0xFSpDBFZIv9FIDhocJGN8xwW5rTJXVOyHRxM2+A/PV8Yi84tlk8o0vQgczJWxOGe/kS]]></acast:settings>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:season>1</itunes:season>
+			<itunes:episode>2</itunes:episode>
+			<itunes:image href="https://assets.pippa.io/shows/669e841060b0ed46da3b1441/1725048449472-c98d9559-9c11-4ac3-b551-bee270838ff9.jpeg"/>
+			<description><![CDATA[<p>Never try to convince anyone to give you budget for a project--tell them a compelling, business-meaningful story instead. This and many other surprising insights from my fantastic guest: management guru and prolific author Johanna Rothman!</p><br><p>Check out these resources we mentioned during our conversation--</p><p>Everything Johanna:&nbsp;<a href="https://www.jrothman.com/" rel="noopener noreferrer" target="_blank">https://www.jrothman.com/</a></p><p>Toyota Kata:&nbsp;<a href="https://soundcloud.com/troubleshootingagile/toyota-kata-part-i" rel="noopener noreferrer" target="_blank">https://soundcloud.com/troubleshootingagile/toyota-kata-part-i</a></p><p>The Poppendiecks on bonuses:&nbsp;<a href="http://www.poppendieck.com/pdfs/Compensation.pdf" rel="noopener noreferrer" target="_blank">http://www.poppendieck.com/pdfs/Compensation.pdf</a></p><p>Modern&nbsp;Management Made Easy:&nbsp;<a href="https://www.jrothman.com/books/modern-management-made-easy-a-three-volume-set/" rel="noopener noreferrer" target="_blank">https://www.jrothman.com/books/modern-management-made-easy-a-three-volume-set/</a></p><hr><p style='color:grey; font-size:0.75em;'> Hosted on Acast. See <a style='color:grey;' target='_blank' rel='noopener noreferrer' href='https://acast.com/privacy'>acast.com/privacy</a> for more information.</p>]]></description>
+			<itunes:summary><![CDATA[<p>Never try to convince anyone to give you budget for a project--tell them a compelling, business-meaningful story instead. This and many other surprising insights from my fantastic guest: management guru and prolific author Johanna Rothman!</p><br><p>Check out these resources we mentioned during our conversation--</p><p>Everything Johanna:&nbsp;<a href="https://www.jrothman.com/" rel="noopener noreferrer" target="_blank">https://www.jrothman.com/</a></p><p>Toyota Kata:&nbsp;<a href="https://soundcloud.com/troubleshootingagile/toyota-kata-part-i" rel="noopener noreferrer" target="_blank">https://soundcloud.com/troubleshootingagile/toyota-kata-part-i</a></p><p>The Poppendiecks on bonuses:&nbsp;<a href="http://www.poppendieck.com/pdfs/Compensation.pdf" rel="noopener noreferrer" target="_blank">http://www.poppendieck.com/pdfs/Compensation.pdf</a></p><p>Modern&nbsp;Management Made Easy:&nbsp;<a href="https://www.jrothman.com/books/modern-management-made-easy-a-three-volume-set/" rel="noopener noreferrer" target="_blank">https://www.jrothman.com/books/modern-management-made-easy-a-three-volume-set/</a></p><hr><p style='color:grey; font-size:0.75em;'> Hosted on Acast. See <a style='color:grey;' target='_blank' rel='noopener noreferrer' href='https://acast.com/privacy'>acast.com/privacy</a> for more information.</p>]]></itunes:summary>
+		</item>
+		<item>
+			<title>Johanna Rothman: Get Budget for Anything! Part I</title>
+			<itunes:title>Johanna Rothman: Get Budget for Anything! Part I</itunes:title>
+			<pubDate>Fri, 30 Aug 2024 20:12:20 GMT</pubDate>
+			<itunes:duration>30:13</itunes:duration>
+			<enclosure url="https://sphinx.acast.com/p/open/s/669e841060b0ed46da3b1441/e/66c4fe834bc29b343209e39f/media.mp3" length="72566011" type="audio/mpeg"/>
+			<guid isPermaLink="false">66c4fe834bc29b343209e39f</guid>
+			<itunes:explicit>false</itunes:explicit>
+			<link>https://squirrelsquadron.com/</link>
+			<acast:episodeId>66c4fe834bc29b343209e39f</acast:episodeId>
+			<acast:showId>669e841060b0ed46da3b1441</acast:showId>
+			<acast:episodeUrl>johanna-rothman-get-budget-for-anything-part-1</acast:episodeUrl>
+			<acast:settings><![CDATA[FYjHyZbXWHZ7gmX8Pp1rmbKbhgrQiwYShz70Q9/ffXZMTtedvdcRQbP4eiLMjXzCKLPjEYLpGj+NMVKa+5C8pL4u/EOj1Vw4h5MMJYp0lCcFAe0fnxBJy/1ju4Qxy1fh8gO4DvlGA40yms2g0/hOkcrfHIopjTygHFqGwwOPKFIai4SuTvs86Lx3UYCyl6ZsVGbxc8qGfCpbTcPY1PLKmoKMsIz/IMbfuz4tt9T66F+kY36DOSUpNNmmkAxhtTRrVIjs0utERsQIPvvM0zs8lPSC8XS49dojsAmNhUtAkoGUCYhlH9yoBgPN87WT4B6y]]></acast:settings>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:season>1</itunes:season>
+			<itunes:episode>1</itunes:episode>
+			<itunes:image href="https://assets.pippa.io/shows/669e841060b0ed46da3b1441/1725048158122-af8ae249-dc7d-462e-9dcb-dd938a288291.jpeg"/>
+			<description><![CDATA[<p>Never try to convince anyone to give you budget for a project--tell them a compelling, business-meaningful story instead. This and many other surprising insights from my fantastic guest: management guru and prolific author Johanna Rothman!</p><br><p>Check out these resources we mentioned during our conversation--</p><p>Everything Johanna:&nbsp;<a href="https://www.jrothman.com/" rel="noopener noreferrer" target="_blank">https://www.jrothman.com/</a></p><p>Toyota Kata:&nbsp;<a href="https://soundcloud.com/troubleshootingagile/toyota-kata-part-i" rel="noopener noreferrer" target="_blank">https://soundcloud.com/troubleshootingagile/toyota-kata-part-i</a></p><p>The Poppendiecks on bonuses:&nbsp;<a href="http://www.poppendieck.com/pdfs/Compensation.pdf" rel="noopener noreferrer" target="_blank">http://www.poppendieck.com/pdfs/Compensation.pdf</a></p><p>Modern&nbsp;Management Made Easy:&nbsp;<a href="https://www.jrothman.com/books/modern-management-made-easy-a-three-volume-set/" rel="noopener noreferrer" target="_blank">https://www.jrothman.com/books/modern-management-made-easy-a-three-volume-set/</a></p><hr><p style='color:grey; font-size:0.75em;'> Hosted on Acast. See <a style='color:grey;' target='_blank' rel='noopener noreferrer' href='https://acast.com/privacy'>acast.com/privacy</a> for more information.</p>]]></description>
+			<itunes:summary><![CDATA[<p>Never try to convince anyone to give you budget for a project--tell them a compelling, business-meaningful story instead. This and many other surprising insights from my fantastic guest: management guru and prolific author Johanna Rothman!</p><br><p>Check out these resources we mentioned during our conversation--</p><p>Everything Johanna:&nbsp;<a href="https://www.jrothman.com/" rel="noopener noreferrer" target="_blank">https://www.jrothman.com/</a></p><p>Toyota Kata:&nbsp;<a href="https://soundcloud.com/troubleshootingagile/toyota-kata-part-i" rel="noopener noreferrer" target="_blank">https://soundcloud.com/troubleshootingagile/toyota-kata-part-i</a></p><p>The Poppendiecks on bonuses:&nbsp;<a href="http://www.poppendieck.com/pdfs/Compensation.pdf" rel="noopener noreferrer" target="_blank">http://www.poppendieck.com/pdfs/Compensation.pdf</a></p><p>Modern&nbsp;Management Made Easy:&nbsp;<a href="https://www.jrothman.com/books/modern-management-made-easy-a-three-volume-set/" rel="noopener noreferrer" target="_blank">https://www.jrothman.com/books/modern-management-made-easy-a-three-volume-set/</a></p><hr><p style='color:grey; font-size:0.75em;'> Hosted on Acast. See <a style='color:grey;' target='_blank' rel='noopener noreferrer' href='https://acast.com/privacy'>acast.com/privacy</a> for more information.</p>]]></itunes:summary>
+		</item>
+		<item>
+			<title>Trailer - Join me on the Insanely Profitable Tech Podcast</title>
+			<itunes:title>Trailer - Join me on the Insanely Profitable Tech Podcast</itunes:title>
+			<pubDate>Mon, 22 Jul 2024 16:11:07 GMT</pubDate>
+			<itunes:duration>0:42</itunes:duration>
+			<enclosure url="https://sphinx.acast.com/p/open/s/669e841060b0ed46da3b1441/e/669e849bd81afc560a19661c/media.mp3" length="672605" type="audio/mpeg"/>
+			<guid isPermaLink="false">669e849bd81afc560a19661c</guid>
+			<itunes:explicit>false</itunes:explicit>
+			<link>https://squirrelsquadron.com/</link>
+			<acast:episodeId>669e849bd81afc560a19661c</acast:episodeId>
+			<acast:showId>669e841060b0ed46da3b1441</acast:showId>
+			<acast:episodeUrl>trailer-join-me-on-the-insanely-profitable-tech-podcast</acast:episodeUrl>
+			<acast:settings><![CDATA[FYjHyZbXWHZ7gmX8Pp1rmbKbhgrQiwYShz70Q9/ffXZMTtedvdcRQbP4eiLMjXzCKLPjEYLpGj+NMVKa+5C8pL4u/EOj1Vw4h5MMJYp0lCcFAe0fnxBJy/1ju4Qxy1fh8gO4DvlGA40yms2g0/hOkcrfHIopjTygHFqGwwOPKFIai4SuTvs86Lx3UYCyl6ZsVGbxc8qGfCpbTcPY1PLKmoKMsIz/IMbfuz4tt9T66F8CduU9W5nEFhoPoPUuwAbWzojPzFEC7CYiAkKHlf6sTxwhp3GEOzHDQvP2cqjm5vjX+1fm/6rEV2aVzLMkf9kd]]></acast:settings>
+			<itunes:subtitle>The Insanely Profitable Tech Podcast</itunes:subtitle>
+			<itunes:episodeType>trailer</itunes:episodeType>
+			<itunes:image href="https://assets.pippa.io/shows/cover/1721664401883-2d42caf04846ab88a346531ef6b39d8d.jpeg"/>
+			<description><![CDATA[Join me for the Insanely Profitable Tech Podcast. Subscribe now to get episodes as they are released, wherever you get your podcasts. <hr><p style='color:grey; font-size:0.75em;'> Hosted on Acast. See <a style='color:grey;' target='_blank' rel='noopener noreferrer' href='https://acast.com/privacy'>acast.com/privacy</a> for more information.</p>]]></description>
+			<itunes:summary><![CDATA[Join me for the Insanely Profitable Tech Podcast. Subscribe now to get episodes as they are released, wherever you get your podcasts. <hr><p style='color:grey; font-size:0.75em;'> Hosted on Acast. See <a style='color:grey;' target='_blank' rel='noopener noreferrer' href='https://acast.com/privacy'>acast.com/privacy</a> for more information.</p>]]></itunes:summary>
+		</item>
+    	<itunes:category text="Business"/>
+    	<itunes:category text="Technology"/>
+    </channel>
+</rss>

@@ -1,0 +1,1019 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet href="/xsl/rss.xsl" type="text/xsl"?>
+<rss version="2.0" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:wfw="http://wellformedweb.org/CommentAPI/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Indie Dev Podcast</title>
+    <link>https://www.podomatic.com/podcasts/indiedevpodcast</link>
+    <description>
+      <![CDATA[Each episode I interview and profile various independent game developers, so that we can get a peek behind the curtain and see how the magic is made.]]>
+    </description>
+    <language>en-us</language>
+    <generator>Podomatic RSS Generator</generator>
+    <pubDate>Tue, 07 Feb 2023 22:24:18 +0000</pubDate>
+    <itunes:keywords>interviews, ,games, ,indie, ,programming, ,development, ,developer, </itunes:keywords>
+    <copyright>Copyright 2023 Dave Voyles</copyright>
+    <itunes:subtitle>The story behind for favorite developers</itunes:subtitle>
+    <itunes:owner>
+      <itunes:name>Dave Voyles</itunes:name>
+      <itunes:email>dnvoyles@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>no</itunes:block>
+    <itunes:image href="https://assets.podomatic.net/ts/ba/0b/e9/startingline13/1400x1400_11561814.jpg"/>
+    <image>
+      <url>https://assets.podomatic.net/ts/ba/0b/e9/startingline13/1400x1400_11561814.jpg</url>
+      <title>Indie Dev Podcast</title>
+      <link>https://www.podomatic.com/podcasts/indiedevpodcast</link>
+    </image>
+    <itunes:author>Dave Voyles</itunes:author>
+    <itunes:summary>Each episode I interview and profile various independent game developers, so that we can get a peek behind the curtain and see how the magic is made.</itunes:summary>
+    <itunes:category text="Leisure">
+      <itunes:category text="Video Games"/>
+    </itunes:category>
+    <atom:link href="https://indiedevpodcast.podomatic.com/rss2.xml" rel="self" title="Indie Dev Podcast" type="application/rss+xml"/>
+    <item>
+      <title>Ep 39 - Amanda Lange, Microsoft</title>
+      <description>
+        <![CDATA[Amanda Lange and were peers at Microsoft before we took different roles last year. She now works as Technical Evangelist on the academic team, where she partners with the premier institutions across the United States and Canada to host hackathons, design curriculum, and enable students to enter the workforce and immediately make an impact.
+
+Before this however, Amanda was involved in academia as a professor, but also as a game developer. She worked at Schell Games in Pittsburgh, where she was a community manager. In the last several years Amanda has been building games and workshops with Unity, Hololens, and Xbox. 
+]]>
+      </description>
+      <guid isPermaLink="true">https://indiedevpodcast.podomatic.com/entry/2018-01-29T12_12_27-08_00</guid>
+      <comments>https://www.podomatic.com/podcasts/indiedevpodcast/episodes/2018-01-29T12_12_27-08_00</comments>
+      <pubDate>Mon, 29 Jan 2018 20:12:27 +0000</pubDate>
+      <dcterms:modified>2018-01-29</dcterms:modified>
+      <dcterms:created>2018-01-29</dcterms:created>
+      <link>https://www.podomatic.com/podcasts/indiedevpodcast/episodes/2018-01-29T12_12_27-08_00</link>
+      <dc:creator>Dave Voyles</dc:creator>
+      <itunes:keywords></itunes:keywords>
+      <enclosure url="https://indiedevpodcast.podomatic.com/enclosure/2018-01-29T12_12_27-08_00.mp3?_=1517256800.12607329" length="113737560" type="audio/mpeg"/>
+      <itunes:duration>3554</itunes:duration>
+      <itunes:image href="https://assets.podomatic.net/ts/ba/0b/e9/startingline13/1400x1400_12607330.jpg"/>
+      <itunes:summary>Amanda Lange and were peers at Microsoft before we took different roles last year. She now works as Technical Evangelist on the academic team, where she partners with the premier institutions across the United States and Canada to host hackathons, design curriculum, and enable students to enter the workforce and immediately make an impact.
+
+Before this however, Amanda was involved in academia as a professor, but also as a game developer. She worked at Schell Games in Pittsburgh, where she was a community manager. In the last several years Amanda has been building games and workshops with Unity, Hololens, and Xbox. 
+</itunes:summary>
+      <itunes:subtitle>Amanda Lange and were peers at Microsoft before we took different roles last year. She now works ...</itunes:subtitle>
+    </item>
+    <item>
+      <title>Ep 36 - Kenny Roy, Acronyx</title>
+      <description>
+        <![CDATA[Since 2007, Arc onyx provided animation and visual effects service to the TV and film industries. Recently, Arc onyx made the transition to indie game development to pursue projects with philanthropic goals. When we started planning the game to create this year, we came across many wonderful organizations (like GameChangerCharity.org) that use games to help kids cope with the trauma and hardship that stems from having life-threatening illnesses. We are entirely focused on bringing uplifting gaming experiences to those who need it the most.
+
+We discuss the animation industry, visually pleasing films from the 90s, and the success and failures of game studios over the last several years. We also dive into VR and talk about the potential future of that industry, and the feasibility of   unique experiences.]]>
+      </description>
+      <guid isPermaLink="true">https://indiedevpodcast.podomatic.com/entry/2017-04-10T15_00_00-07_00</guid>
+      <comments>https://www.podomatic.com/podcasts/indiedevpodcast/episodes/2017-04-10T15_00_00-07_00</comments>
+      <pubDate>Mon, 10 Apr 2017 22:00:00 +0000</pubDate>
+      <dcterms:modified>2017-04-10</dcterms:modified>
+      <dcterms:created>2017-04-10</dcterms:created>
+      <link>https://www.podomatic.com/podcasts/indiedevpodcast/episodes/2017-04-10T15_00_00-07_00</link>
+      <dc:creator>Dave Voyles</dc:creator>
+      <itunes:keywords></itunes:keywords>
+      <enclosure url="https://indiedevpodcast.podomatic.com/enclosure/2017-04-10T15_00_00-07_00.mp3?_=1491861621.12079764" length="48119077" type="audio/mpeg"/>
+      <itunes:duration>3007</itunes:duration>
+      <itunes:image href="https://assets.podomatic.net/ts/ba/0b/e9/startingline13/1400x1400_12079766.jpg"/>
+      <itunes:summary>Since 2007, Arc onyx provided animation and visual effects service to the TV and film industries. Recently, Arc onyx made the transition to indie game development to pursue projects with philanthropic goals. When we started planning the game to create this year, we came across many wonderful organizations (like GameChangerCharity.org) that use games to help kids cope with the trauma and hardship that stems from having life-threatening illnesses. We are entirely focused on bringing uplifting gaming experiences to those who need it the most.
+
+We discuss the animation industry, visually pleasing films from the 90s, and the success and failures of game studios over the last several years. We also dive into VR and talk about the potential future of that industry, and the feasibility of   unique experiences.</itunes:summary>
+      <itunes:subtitle>Since 2007, Arc onyx provided animation and visual effects service to the TV and film industries....</itunes:subtitle>
+    </item>
+    <item>
+      <title>Episode 35 - Shawn Woods, Alpha Dog Games</title>
+      <description>
+        <![CDATA[Shawn Woods is a gaming veteran of 18 years. His background spans everything from interactive CD-ROMS and TV commercials in the late 90’s to creating Orcs and UI for Dawn of War, Company of Heroes, and Homeworld 2,  art direction at Microsoft, and finally co-founding Alpha Dog Games focusing on mobile games.
+
+Alpha Dog Games was founded in 2012 in Halifax, Canada. Their original game, Wraithborne, was created by 3 full time people and 3 contractors in 6 months. It was featured by Touch Arcade as most anticipated game, and featured by Apple on Launch. It was originally a premium product but has since changed to a lite F2P game due to the market change. Without any ad spend, it has over 1.5 million installs.
+
+Their second game, MonstroCity: Rampage was in development for over 2 years as the team was slowly built up over time. The backend technology was built from scratch and engine/framework was integrated into Unreal Engine 3. The studio is focused on building mobile-first original IP with mass appeal.]]>
+      </description>
+      <guid isPermaLink="true">https://indiedevpodcast.podomatic.com/entry/2017-03-30T16_21_36-07_00</guid>
+      <comments>https://www.podomatic.com/podcasts/indiedevpodcast/episodes/2017-03-30T16_21_36-07_00</comments>
+      <pubDate>Thu, 30 Mar 2017 23:21:36 +0000</pubDate>
+      <dcterms:modified>2017-03-30</dcterms:modified>
+      <dcterms:created>2017-03-30</dcterms:created>
+      <link>https://www.podomatic.com/podcasts/indiedevpodcast/episodes/2017-03-30T16_21_36-07_00</link>
+      <dc:creator>Dave Voyles</dc:creator>
+      <itunes:keywords></itunes:keywords>
+      <enclosure url="https://indiedevpodcast.podomatic.com/enclosure/2017-03-30T16_21_36-07_00.mp3?_=1490916107.12057461" length="43186766" type="audio/mpeg"/>
+      <itunes:duration>2699</itunes:duration>
+      <itunes:image href="https://assets.podomatic.net/ts/ba/0b/e9/startingline13/1400x1400_12057464.jpg"/>
+      <itunes:summary>Shawn Woods is a gaming veteran of 18 years. His background spans everything from interactive CD-ROMS and TV commercials in the late 90&#8217;s to creating Orcs and UI for Dawn of War, Company of Heroes, and Homeworld 2,  art direction at Microsoft, and finally co-founding Alpha Dog Games focusing on mobile games.
+
+Alpha Dog Games was founded in 2012 in Halifax, Canada. Their original game, Wraithborne, was created by 3 full time people and 3 contractors in 6 months. It was featured by Touch Arcade as most anticipated game, and featured by Apple on Launch. It was originally a premium product but has since changed to a lite F2P game due to the market change. Without any ad spend, it has over 1.5 million installs.
+
+Their second game, MonstroCity: Rampage was in development for over 2 years as the team was slowly built up over time. The backend technology was built from scratch and engine/framework was integrated into Unreal Engine 3. The studio is focused on building mobile-first original IP with mass appeal.</itunes:summary>
+      <itunes:subtitle>Shawn Woods is a gaming veteran of 18 years. His background spans everything from interactive CD-...</itunes:subtitle>
+    </item>
+    <item>
+      <title>Ep 33 - Andrew Peterson, N3S on the Hololens</title>
+      <description>
+        <![CDATA[Andrew Peterson is a software engineer who has spent much of his timing building the N3S, a NES emulator which works on Microsoft's Hololens. Best of all, the current games on display are not only holographic images presented in world space, but , but are also 3D objects in the form of voxels. Although the project hasn't had an official release, you can still compile the source and get a feel for it yourself, if you have a hololens. A voxel editor is currently in the works as well. 
+
+
+
+Links
+	• The source code can be found on GitHub
+	• Follow the project on Twitter or Facebook
+	• Videos can be found on the N3S Youtube channel
+	• Explanation of how the project works
+	• @and0p
+	• @pjdecarlo
+
+
+Video
+	• Super Mario Bros.
+	• HoloLens Showcase
+
+Topics discussed
+
+2D degree in graphic design
+
+	• The C Programming book
+	• Andrew explains how he got started in programming
+	• Biting off more than you can chew &amp; scaling back
+	• Not having to write much Assembly code for the project
+	• RetroArch - Libretro emulator for the browser 
+	• Object Attribute Memroy
+	• Dolphin Emulator for GameCube and Wii
+	• 3D NES - Ars Technica
+	• Kyle Orland -- awesome journalist
+	• It was extremely easy to get the NES ported to Hololens
+	• Hololens documentation
+	• Technical analysis of Batman: Return of the Joker on the NES
+]]>
+      </description>
+      <guid isPermaLink="true">https://indiedevpodcast.podomatic.com/entry/2016-09-22T05_24_11-07_00</guid>
+      <comments>https://www.podomatic.com/podcasts/indiedevpodcast/episodes/2016-09-22T05_24_11-07_00</comments>
+      <pubDate>Thu, 22 Sep 2016 12:24:11 +0000</pubDate>
+      <dcterms:modified>2016-09-22</dcterms:modified>
+      <dcterms:created>2016-09-22</dcterms:created>
+      <link>https://www.podomatic.com/podcasts/indiedevpodcast/episodes/2016-09-22T05_24_11-07_00</link>
+      <dc:creator>Dave Voyles</dc:creator>
+      <itunes:keywords></itunes:keywords>
+      <enclosure url="https://indiedevpodcast.podomatic.com/enclosure/2016-09-22T05_24_11-07_00.mp3?_=1474547069.11628027" length="111840974" type="audio/mpeg"/>
+      <itunes:duration>2795</itunes:duration>
+      <itunes:image href="https://assets.podomatic.net/ts/ba/0b/e9/startingline13/1400x1400_11684820.jpg"/>
+      <itunes:summary>Andrew Peterson is a software engineer who has spent much of his timing building the N3S, a NES emulator which works on Microsoft's Hololens. Best of all, the current games on display are not only holographic images presented in world space, but , but are also 3D objects in the form of voxels. **Although the project hasn't had an official release, you can still compile the source and get a feel for it yourself, if you have a hololens. A voxel editor is currently in the works as well. 
+
+
+
+Links
+	&#8226; The source code can be found on&#160;GitHub
+	&#8226; Follow the project on&#160;Twitter&#160;or&#160;Facebook
+	&#8226; Videos can be found on the&#160;N3S Youtube channel
+	&#8226; Explanation of how the project works
+	&#8226; @and0p
+	&#8226; @pjdecarlo
+
+
+Video
+	&#8226; Super Mario Bros.
+	&#8226; HoloLens Showcase
+*
+Topics discussed
+
+2D degree in graphic design
+
+	&#8226; The C Programming book
+	&#8226; Andrew explains how he got started in programming
+	&#8226; Biting off more than you can chew &amp; scaling back
+	&#8226; Not having to write much Assembly code for the project
+	&#8226; RetroArch - Libretro emulator for the browser 
+	&#8226; Object Attribute Memroy
+	&#8226; Dolphin Emulator for GameCube and Wii
+	&#8226; 3D NES - Ars Technica
+	&#8226; Kyle Orland -- awesome journalist
+	&#8226; It was extremely easy to get the NES ported to Hololens
+	&#8226; Hololens documentation
+	&#8226; Technical analysis of Batman: Return of the Joker on the NES
+</itunes:summary>
+      <itunes:subtitle>Andrew Peterson is a software engineer who has spent much of his timing building the N3S, a NES e...</itunes:subtitle>
+    </item>
+    <item>
+      <title>Samantha Kalman, Timbre Interactive (Rebroadcast)</title>
+      <description>
+        <![CDATA[On the first episode of the Indie Dev Podcast, I interview Samantha Kalaman of Timbre Interactive. Follow along as she illustrates how she got her start by working with Unity in Denmark, before returning to her hometown of Seattle to take a job at Amazon. All the while she kept her dream project alive, and has finally brought Sentris to Kickstarter.
+
+Kickstarter – Sentris
+Timbre Interactive
+ http://samanthakalman.com
+@samanthazero
+http://sentrisgame.com
+http://facebook.com/SentrisGame]]>
+      </description>
+      <guid isPermaLink="true">https://indiedevpodcast.podomatic.com/entry/2016-07-08T13_21_47-07_00</guid>
+      <comments>https://www.podomatic.com/podcasts/indiedevpodcast/episodes/2016-07-08T13_21_47-07_00</comments>
+      <pubDate>Fri, 08 Jul 2016 20:21:47 +0000</pubDate>
+      <dcterms:modified>2016-07-08</dcterms:modified>
+      <dcterms:created>2016-07-08</dcterms:created>
+      <link>https://www.podomatic.com/podcasts/indiedevpodcast/episodes/2016-07-08T13_21_47-07_00</link>
+      <dc:creator>Dave Voyles</dc:creator>
+      <itunes:keywords></itunes:keywords>
+      <enclosure url="https://indiedevpodcast.podomatic.com/enclosure/2016-07-08T13_21_47-07_00.mp3?_=1468009313.11537649" length="19329377" type="audio/mpeg"/>
+      <itunes:duration>1610</itunes:duration>
+      <itunes:image href="https://assets.podomatic.net/ts/ba/0b/e9/startingline13/1400x1400_11537650.jpg"/>
+      <itunes:summary>On the first episode of the Indie Dev Podcast, I interview Samantha Kalaman of Timbre Interactive. Follow along as she illustrates how she got her start by working with Unity in Denmark, before returning to her hometown of Seattle to take a job at Amazon. All the while she kept her dream project alive, and has finally brought Sentris to Kickstarter.
+
+Kickstarter &#8211; Sentris
+Timbre Interactive
+ http://samanthakalman.com
+@samanthazero
+http://sentrisgame.com
+http://facebook.com/SentrisGame</itunes:summary>
+      <itunes:subtitle>On the first episode of the Indie Dev Podcast, I interview Samantha Kalaman of Timbre Interactive...</itunes:subtitle>
+    </item>
+    <item>
+      <title>Episode 31 - Pek Pongpaet and Daniel Pesina, Mortal Kombat</title>
+      <description>
+        <![CDATA[ This week is a bit different. I've got my co-worker in DC, Shahed Chowdhuri on the show, along with Pek Pongpaet (pong-pat) and Daniel Pesina. Shahed and Pek grew up together, and Pek met Daniel while studying at his Wushu.  Daniel played Johnny Cage and ninjas Sub-Zero, Scorpion, Reptile, Smoke, and Noob Saibot in several Mortal Kombat games, and Pek has worked on 6 MK games spanning 10 years.
+ 
+Master Pesina is perhaps most famous for his work as Johnny Cage and the ninjas in the first two Mortal Kombat games. He has also worked on films such as Teenage Mutant Ninja Turtles II: Secret of the Ooze, Book of Swords, Press Start, and Mortal Kombat Fates Beginning, winner of the 2015 Urban Action Showcase Best MK Film award.
+ 
+Pesina appeared as one of Shredder's foot soldiers in the 1991 film Teenage Mutant Ninja Turtles II: The Secret of the Ooze.
+ 
+Pongpaet’s expertise ranges from product design and development, and martial arts. Prior to Pinstagram, Pongpaet was VP of Product at Spoton, a loyalty and social media company. He's worked at Accenture Technology Labs in the research department coming up with next generation user interfaces.
+ 
+He was introduced to  Chinese martial arts (Wushu) late in life when he met Master Daniel Pesina in 1998. He opened Pek to a new world of skill, discipline, artistry and mastery that would come to consume and permeate all of his life. His martial arts experience has led to motion capture roles in 6 Mortal Kombat games over the next 10 years.
+ 
+[T3:00] Where did the idea of Mortal Kombat come from?
+[T5:30] Studying martial arts
+[T7:45] Trying out for mo-cap in MK5[T9:20] Van Dam was planned to be the original Johnny Cage
+[T13:30] Can independent developers utilize motion capture today?
+[T15:45] How car has mo-cap come? The early days of Mortal Kombat
+[T20:45] Lost Mortal Kombat footage and digitized sprites
+[T25:00] What keeps these two busy today?
+[T28:45] What are the benefits of martial arts?
+[T32:00] Studying Wushu
+[T34:45] Question of the week]]>
+      </description>
+      <guid isPermaLink="true">https://indiedevpodcast.podomatic.com/entry/2016-06-16T14_19_04-07_00</guid>
+      <comments>https://www.podomatic.com/podcasts/indiedevpodcast/episodes/2016-06-16T14_19_04-07_00</comments>
+      <pubDate>Thu, 16 Jun 2016 21:19:04 +0000</pubDate>
+      <dcterms:modified>2016-06-17</dcterms:modified>
+      <dcterms:created>2016-06-16</dcterms:created>
+      <link>https://www.podomatic.com/podcasts/indiedevpodcast/episodes/2016-06-16T14_19_04-07_00</link>
+      <dc:creator>Dave Voyles</dc:creator>
+      <itunes:keywords>gaming,game,dev,development,gamer,mortal,kombat,programming,tutorial,interview</itunes:keywords>
+      <enclosure url="https://indiedevpodcast.podomatic.com/enclosure/2016-06-16T14_19_04-07_00.mp3?_=1466113543.11495304" length="59269179" type="audio/mpeg"/>
+      <itunes:duration>2469</itunes:duration>
+      <itunes:image href="https://assets.podomatic.net/ts/ba/0b/e9/startingline13/1400x1400_11495245.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:summary> This week is a bit different. I've got my co-worker in DC, Shahed Chowdhuri on the show, along with Pek Pongpaet (pong-pat) and Daniel Pesina. Shahed and Pek grew up together, and Pek met Daniel while studying at his Wushu.&amp;nbsp; Daniel played Johnny Cage and ninjas Sub-Zero, Scorpion, Reptile, Smoke, and Noob Saibot in several Mortal Kombat games, and Pek has worked on 6 MK games spanning 10 years.
+&amp;nbsp;
+Master Pesina is perhaps most famous for his work as Johnny Cage and the ninjas in the first two Mortal Kombat games. He has also worked on films such as Teenage Mutant Ninja Turtles II: Secret of the Ooze, Book of Swords, Press Start, and Mortal Kombat Fates Beginning, winner of the 2015 Urban Action Showcase Best MK Film award.
+&amp;nbsp;
+Pesina appeared as one of&amp;nbsp;Shredder's&amp;nbsp;foot soldiers&amp;nbsp;in the 1991 film&amp;nbsp;Teenage Mutant Ninja Turtles II: The Secret of the Ooze.
+&amp;nbsp;
+Pongpaet&amp;rsquo;s expertise ranges from product design and development, and martial arts. Prior to Pinstagram, Pongpaet was VP of Product at Spoton, a loyalty and social media company. He's worked at Accenture Technology Labs in the research department coming up with next generation user interfaces.
+&amp;nbsp;
+He was introduced to&amp;nbsp; Chinese martial arts (Wushu) late in life when he met Master Daniel Pesina in 1998. He opened Pek to a new world of skill, discipline, artistry and mastery that would come to consume and permeate all of his life. His martial arts experience has led to&amp;nbsp;motion capture roles in 6 Mortal Kombat games over the next 10 years.
+&amp;nbsp;
+[T3:00] Where did the idea of Mortal Kombat come from?
+[T5:30] Studying martial arts
+[T7:45] Trying out for mo-cap in MK5[T9:20] Van Dam was planned to be the original Johnny Cage
+[T13:30] Can independent developers utilize motion capture today?
+[T15:45] How car has mo-cap come? The early days of Mortal Kombat
+[T20:45] Lost Mortal Kombat footage and digitized sprites
+[T25:00] What keeps these two busy today?
+[T28:45] What are the benefits of martial arts?
+[T32:00] Studying Wushu
+[T34:45] Question of the week</itunes:summary>
+      <itunes:subtitle> This week is a bit different. I've got my co-worker in DC, Shahed Chowdhuri on the show, along w...</itunes:subtitle>
+    </item>
+    <item>
+      <title>Ep 30 - Anthony Swinnich, Neon Deity Games</title>
+      <description>
+        <![CDATA[@DaveVoyles 
+
+Developed by Neon Deity Games, Shutshimi: Seriously Swole is a randomized shoot'em up about a muscle-bound fish with memory problems defending the seven seas. But there's a catch (there's always a catch): you've been cursed with an incredibly short attention span. Combat waves and upgrade cycles only last 10 seconds a piece.
+
+Listen to the podcast
+
+Download the .mp3
+
+Subscribe via iTunes
+
+
+
+Topics Discussed
+
+[T1:30] Armless Octopus
+
+[T4:10] Getting started in games with a game jam
+
+[T7:02] Gameplay footage
+
+[T9:10] Composing the soundtrack with Famitracker
+
+[T11;13] Game development engine used
+
+[T17:00] Accessibility
+
+[T23:30] Their next game (footage!)
+
+[T31:50] Question of the week
+
+[T34:40] The new Mighty No 9 trailer looks terrible
+
+
+Where to find them
+
+@HangOnGetReady
+http://neondeity.com/
+@Shutshimi
+All music is courtesy of Benjamin Briggs
+
+Benjamin Briggs
+
+Intro / Outro: Diddy Kong Racing – Hi There! (Lobby)
+http://benjaminbriggs.bandcamp.com/
+https://www.facebook.com/bbriggsmusic]]>
+      </description>
+      <guid isPermaLink="true">https://indiedevpodcast.podomatic.com/entry/2016-05-27T07_42_45-07_00</guid>
+      <comments>https://www.podomatic.com/podcasts/indiedevpodcast/episodes/2016-05-27T07_42_45-07_00</comments>
+      <pubDate>Fri, 27 May 2016 14:42:45 +0000</pubDate>
+      <dcterms:modified>2016-05-27</dcterms:modified>
+      <dcterms:created>2016-05-27</dcterms:created>
+      <link>https://www.podomatic.com/podcasts/indiedevpodcast/episodes/2016-05-27T07_42_45-07_00</link>
+      <dc:creator>Dave Voyles</dc:creator>
+      <itunes:keywords></itunes:keywords>
+      <enclosure url="https://indiedevpodcast.podomatic.com/enclosure/2016-05-27T07_42_45-07_00.mp3?_=1464360193.11452770" length="21261583" type="audio/mpeg"/>
+      <itunes:duration>1328</itunes:duration>
+      <itunes:image href="https://assets.podomatic.net/ts/ba/0b/e9/startingline13/1400x1400_11452775.jpg"/>
+      <itunes:summary>@DaveVoyles 
+
+Developed by Neon Deity Games, Shutshimi: Seriously Swole is a randomized shoot'em up about a muscle-bound fish with memory problems defending the seven seas. But there's a catch (there's always a catch): you've been cursed with an incredibly short attention span. Combat waves and upgrade cycles only last 10 seconds a piece.
+
+Listen to the podcast
+
+Download the .mp3
+
+Subscribe via iTunes
+
+
+
+Topics Discussed
+
+[T1:30] Armless Octopus
+
+[T4:10] Getting started in games with a game jam
+
+[T7:02] Gameplay footage
+
+[T9:10] Composing the soundtrack with Famitracker
+
+[T11;13] Game development engine used
+
+[T17:00] Accessibility
+
+[T23:30] Their next game (footage!)
+
+[T31:50] Question of the week
+
+[T34:40] The new Mighty No 9 trailer looks terrible
+
+
+Where to find them
+
+@HangOnGetReady
+http://neondeity.com/
+@Shutshimi
+All music is courtesy of Benjamin Briggs
+
+Benjamin Briggs
+
+Intro / Outro: Diddy Kong Racing &#8211; Hi There! (Lobby)
+http://benjaminbriggs.bandcamp.com/
+https://www.facebook.com/bbriggsmusic</itunes:summary>
+      <itunes:subtitle>@DaveVoyles 
+
+Developed by Neon Deity Games, Shutshimi: Seriously Swole is a randomized shoot'e...</itunes:subtitle>
+    </item>
+    <item>
+      <title>Episode 28 - Nick Robalik, PixelMetal</title>
+      <description>
+        <![CDATA[Nick Robalik is an independent Game Designer &amp; Developer who started the NYC-based game studio PixelMetal in 2012. His goal is to make fun, entertaining games for people of all backgrounds and ages. His professional career spans over 15 years of Art &amp; Creative Direction in the advertising and marketing industries, including work for Audi, Coca-Cola, Google, M&amp;M’s and Samsung. Nick also spent time as a professor at both Drexel and Temple Universities in the fields of interactive design and computer animation, and has been published on the topics of computer animation and digital audio production.
+ 
+
+Nick’s newest game project, Sombrero, marks his return to commercial game development after 10 years. Advertising work is paying for the development. Please don’t hold that against him.]]>
+      </description>
+      <guid isPermaLink="true">https://indiedevpodcast.podomatic.com/entry/2016-03-10T13_35_32-08_00</guid>
+      <comments>https://www.podomatic.com/podcasts/indiedevpodcast/episodes/2016-03-10T13_35_32-08_00</comments>
+      <pubDate>Thu, 10 Mar 2016 21:35:32 +0000</pubDate>
+      <dcterms:modified>2016-03-10</dcterms:modified>
+      <dcterms:created>2016-03-10</dcterms:created>
+      <link>https://www.podomatic.com/podcasts/indiedevpodcast/episodes/2016-03-10T13_35_32-08_00</link>
+      <dc:creator>Dave Voyles</dc:creator>
+      <itunes:keywords></itunes:keywords>
+      <enclosure url="https://indiedevpodcast.podomatic.com/enclosure/2016-03-10T13_35_32-08_00.mp3?_=1457645746.11285210" length="44372077" type="audio/mpeg"/>
+      <itunes:duration>2773</itunes:duration>
+      <itunes:image href="https://assets.podomatic.net/ts/ba/0b/e9/startingline13/1400x1400_11285213.jpg"/>
+      <itunes:summary>Nick Robalik is an independent Game Designer &amp; Developer who started the NYC-based game studio PixelMetal in 2012. His goal is to make fun, entertaining games for people of all backgrounds and ages. His professional career spans over 15 years of Art &amp; Creative Direction in the advertising and marketing industries, including work for Audi, Coca-Cola, Google, M&amp;M&#8217;s and Samsung. Nick also spent time as a professor at both Drexel and Temple Universities in the fields of interactive design and computer animation, and has been published on the topics of computer animation and digital audio production.
+ 
+
+Nick&#8217;s newest game project, Sombrero, marks his return to commercial game development after 10 years. Advertising work is paying for the development. Please don&#8217;t hold that against him.</itunes:summary>
+      <itunes:subtitle>Nick Robalik is an independent Game Designer &amp; Developer who started the NYC-based game studio Pi...</itunes:subtitle>
+    </item>
+    <item>
+      <title>Ep 26 - Howard Dortch, Shawnee State University</title>
+      <description>
+        <![CDATA[Howard is an industry veteran who now works in academia at Shawnee State University's game development program in Ohio. Before working in education, Howard had roles at AMD, as well as Sony, specifically at Verant in San Diego, where he worked on Everquest.
+
+As someone who has spent a large amount of time playing this game during my middle and high-school years, I'm a huge fan. We discuss his time building lasers for the Department of Defense, writing assembly code to optimize Everquest, as well as finding work on BBS boards in the mid-90s. 
+
+This is our longest episode yet, and perhaps the most technical one (or at least on par with the FNA episode!) 
+HyperKat.com
+Shawnee State Gaming &amp; Simulation program
+Topics discussed:
+
+http://www.theverge.com/2015/1/15/7551365/playstation-cpu-powers-new-horizons-pluto-probe
+https://www.wikiwand.com/en/Altair_8800
+http://www.shawnee.edu/academics/gaming-simulation/
+http://shawnee.edu/game-conference/index.aspx
+https://www.wikiwand.com/en/Ultima_Online
+https://channel9.msdn.com/Series/codenamegoa/Writing-a-GDD-Game-Design-Document
+Benjamin Briggs
+
+All music is courtesy of Benjamin Briggs.
+
+Intro / Outro: Diddy Kong Racing – Hi There! (Lobby)
+http://benjaminbriggs.bandcamp.com/
+https://www.facebook.com/bbriggsmusic]]>
+      </description>
+      <guid isPermaLink="true">https://indiedevpodcast.podomatic.com/entry/2016-01-25T08_06_40-08_00</guid>
+      <comments>https://www.podomatic.com/podcasts/indiedevpodcast/episodes/2016-01-25T08_06_40-08_00</comments>
+      <pubDate>Mon, 25 Jan 2016 16:06:40 +0000</pubDate>
+      <dcterms:modified>2016-01-25</dcterms:modified>
+      <dcterms:created>2016-01-25</dcterms:created>
+      <link>https://www.podomatic.com/podcasts/indiedevpodcast/episodes/2016-01-25T08_06_40-08_00</link>
+      <dc:creator>Dave Voyles</dc:creator>
+      <itunes:keywords></itunes:keywords>
+      <enclosure url="https://indiedevpodcast.podomatic.com/enclosure/2016-01-25T08_06_40-08_00.mp3?_=1453738016.11183736" length="87507588" type="audio/mpeg"/>
+      <itunes:duration>5469</itunes:duration>
+      <itunes:image href="https://assets.podomatic.net/ts/ba/0b/e9/startingline13/1400x1400_11183734.jpg"/>
+      <itunes:summary>Howard is an industry veteran who now works in academia at Shawnee State University's game development program in Ohio. Before working in education, Howard had roles at AMD, as well as Sony, specifically at Verant in San Diego, where he worked on Everquest.
+
+As someone who has spent a large amount of time playing this game during my middle and high-school years, I'm a huge fan. We discuss his time building lasers for the Department of Defense, writing assembly code to optimize Everquest, as well as finding work on BBS boards in the mid-90s. 
+
+This is our longest episode yet, and perhaps the most technical one (or at least on par with the FNA episode!) 
+HyperKat.com
+Shawnee State Gaming &amp; Simulation program
+Topics discussed:
+
+http://www.theverge.com/2015/1/15/7551365/playstation-cpu-powers-new-horizons-pluto-probe
+https://www.wikiwand.com/en/Altair_8800
+http://www.shawnee.edu/academics/gaming-simulation/
+http://shawnee.edu/game-conference/index.aspx
+https://www.wikiwand.com/en/Ultima_Online
+https://channel9.msdn.com/Series/codenamegoa/Writing-a-GDD-Game-Design-Document
+Benjamin Briggs
+
+All music is courtesy of Benjamin Briggs.
+
+Intro / Outro: Diddy Kong Racing &#8211; Hi There! (Lobby)
+http://benjaminbriggs.bandcamp.com/
+https://www.facebook.com/bbriggsmusic</itunes:summary>
+      <itunes:subtitle>Howard is an industry veteran who now works in academia at Shawnee State University's game develo...</itunes:subtitle>
+    </item>
+    <item>
+      <title>Episode 25 - Ethan Lee, FNA</title>
+      <description>
+        <![CDATA[Ethan Lee is a software engineer based out of Georgia, who has a history of working on what previously XNA, but is now his own open source fork of the project. Along the way, he has ported a countless number of titles for independent developers across a broad spectrum of platforms including PC, Mac, and Linux. 
+
+This is the longest and by far the most technical episode that we've had yet. Don't let that intimdate you though, as there is a lot to learn here. It's inspiring to see a young person learn so quickly (he only started coding 4 years ago!), and have such deep technical knowledge.
+
+On this episode we discuss speedporting, or the process of moving games to new platforms in the shortest period of time, as well as many of the 36 ports he has done since he got started.  If software engineering or graphics programming is your thing, then this episode is perfect for you. 
+
+https://fna-xna.github.io/
+https://github.com/FNA-XNA/FNA/
+@flibitijibibo
+
+
+All music is courtesy of Benjamin Briggs.
+
+Intro / Outro: Diddy Kong Racing – Hi There! (Lobby)
+http://benjaminbriggs.bandcamp.com/
+https://www.facebook.com/bbriggsmusic]]>
+      </description>
+      <guid isPermaLink="true">https://indiedevpodcast.podomatic.com/entry/2016-01-21T07_31_42-08_00</guid>
+      <comments>https://www.podomatic.com/podcasts/indiedevpodcast/episodes/2016-01-21T07_31_42-08_00</comments>
+      <pubDate>Thu, 21 Jan 2016 15:31:42 +0000</pubDate>
+      <dcterms:modified>2016-01-21</dcterms:modified>
+      <dcterms:created>2016-01-21</dcterms:created>
+      <link>https://www.podomatic.com/podcasts/indiedevpodcast/episodes/2016-01-21T07_31_42-08_00</link>
+      <dc:creator>Dave Voyles</dc:creator>
+      <itunes:keywords></itunes:keywords>
+      <enclosure url="https://indiedevpodcast.podomatic.com/enclosure/2016-01-21T07_31_42-08_00.mp3?_=1453390332.11174394" length="67712569" type="audio/mpeg"/>
+      <itunes:duration>4231</itunes:duration>
+      <itunes:image href="https://assets.podomatic.net/ts/ba/0b/e9/startingline13/1400x1400_11174397.jpg"/>
+      <itunes:summary>Ethan Lee is a software engineer based out of Georgia, who has a history of working on what previously XNA, but is now his own open source fork of the project. Along the way, he has ported a countless number of titles for independent developers across a broad spectrum of platforms including PC, Mac, and Linux. 
+
+This is the longest and by far the most technical episode that we've had yet. Don't let that intimdate you though, as there is a lot to learn here. It's inspiring to see a young person learn so quickly (he only started coding 4 years ago!), and have such deep technical knowledge.
+
+On this episode we discuss speedporting, or the process of moving games to new platforms in the shortest period of time, as well as many of the 36 ports he has done since he got started.  If software engineering or graphics programming is your thing, then this episode is perfect for you. 
+
+https://fna-xna.github.io/
+https://github.com/FNA-XNA/FNA/
+@flibitijibibo
+
+
+All music is courtesy of Benjamin Briggs.
+
+Intro / Outro: Diddy Kong Racing &#8211; Hi There! (Lobby)
+http://benjaminbriggs.bandcamp.com/
+https://www.facebook.com/bbriggsmusic</itunes:summary>
+      <itunes:subtitle>Ethan Lee is a software engineer based out of Georgia, who has a history of working on what previ...</itunes:subtitle>
+    </item>
+    <item>
+      <title>Episode 24 - Kevin Gigu&#232;re, Dragon Slumber</title>
+      <description>
+        <![CDATA[Kevin Giguère is a  programmer in his thirties from Quebec, Canada, and the man behind Dragon Slumber, an isometric RPG created with XNA.  Previously, Kevin worked on a JRPG, Arelite Core, which went through Steam Greenlight. Originally started as a dream project to create his own game from scratch, Kevin has done everything himself.]]>
+      </description>
+      <guid isPermaLink="true">https://indiedevpodcast.podomatic.com/entry/2016-01-15T12_42_19-08_00</guid>
+      <comments>https://www.podomatic.com/podcasts/indiedevpodcast/episodes/2016-01-15T12_42_19-08_00</comments>
+      <pubDate>Fri, 15 Jan 2016 20:42:19 +0000</pubDate>
+      <dcterms:modified>2016-01-15</dcterms:modified>
+      <dcterms:created>2016-01-15</dcterms:created>
+      <link>https://www.podomatic.com/podcasts/indiedevpodcast/episodes/2016-01-15T12_42_19-08_00</link>
+      <dc:creator>Dave Voyles</dc:creator>
+      <itunes:keywords></itunes:keywords>
+      <enclosure url="https://indiedevpodcast.podomatic.com/enclosure/2016-01-15T12_42_19-08_00.mp3?_=1452890547.11162301" length="33691152" type="audio/mpeg"/>
+      <itunes:duration>2105</itunes:duration>
+      <itunes:image href="https://assets.podomatic.net/ts/ba/0b/e9/startingline13/1400x1400_11162316.jpg"/>
+      <itunes:summary>Kevin Gigu&#232;re is a  programmer in his thirties from Quebec, Canada, and the man behind Dragon Slumber, an isometric RPG created with XNA.  Previously, Kevin worked on a JRPG, Arelite Core, which went through Steam Greenlight. Originally started as a dream project to create his own game from scratch, Kevin has done everything himself.</itunes:summary>
+      <itunes:subtitle>Kevin Gigu&#232;re is a  programmer in his thirties from Quebec, Canada, and the man behind Dragon Slu...</itunes:subtitle>
+    </item>
+    <item>
+      <title>Ep 23 - Sean Colombo, Blueline Games</title>
+      <description>
+        <![CDATA[Sean Colombo has been making games for 15 years. After quitting college to run web-startup "LyricWiki", he sold the site to Wikia in 2009. A couple years later he founded BlueLine Games to focus on making digital versions of award-winning board games. BlueLine's flagship games "Hive" and "Khet 2.0" are currently the top two rated board games* among the 80 that are on Steam.
+
+Currently, BlueLine is working on the Steam version of a famous Euro-game and updating all four of it's Steam titles which includes the free-to-play Simply Chess.
+
+@SeanColombo
+@BlueLineGames
+BlueLineGameStudios.com]]>
+      </description>
+      <guid isPermaLink="true">https://indiedevpodcast.podomatic.com/entry/2016-01-12T14_33_52-08_00</guid>
+      <comments>https://www.podomatic.com/podcasts/indiedevpodcast/episodes/2016-01-12T14_33_52-08_00</comments>
+      <pubDate>Tue, 12 Jan 2016 22:33:52 +0000</pubDate>
+      <dcterms:modified>2016-01-12</dcterms:modified>
+      <dcterms:created>2016-01-12</dcterms:created>
+      <link>https://www.podomatic.com/podcasts/indiedevpodcast/episodes/2016-01-12T14_33_52-08_00</link>
+      <dc:creator>Dave Voyles</dc:creator>
+      <itunes:keywords></itunes:keywords>
+      <enclosure url="https://indiedevpodcast.podomatic.com/enclosure/2016-01-12T14_33_52-08_00.mp3?_=1452638174.11155822" length="45773275" type="audio/mpeg"/>
+      <itunes:duration>2860</itunes:duration>
+      <itunes:image href="https://assets.podomatic.net/ts/ba/0b/e9/startingline13/1400x1400_11155834.jpg"/>
+      <itunes:summary>Sean Colombo has been making games for 15 years. After quitting college to run web-startup &quot;LyricWiki&quot;, he sold the site to Wikia in 2009. A couple years later he founded BlueLine Games to focus on making digital versions of award-winning board games. BlueLine's flagship games &quot;Hive&quot; and &quot;Khet 2.0&quot; are currently the top two rated board games* among the 80 that are on Steam.
+
+Currently, BlueLine is working on the Steam version of a famous Euro-game and updating all four of it's Steam titles which includes the free-to-play Simply Chess.
+
+@SeanColombo
+@BlueLineGames
+BlueLineGameStudios.com</itunes:summary>
+      <itunes:subtitle>Sean Colombo has been making games for 15 years. After quitting college to run web-startup &quot;Lyric...</itunes:subtitle>
+    </item>
+    <item>
+      <title>Episode 22 - David Catuhe, Babyon JS</title>
+      <description>
+        <![CDATA[David Catuhe is a Principal Program Manager on Microsoft's TED team in Redmond. He is also one of the master minds behind the open source WebGL framework, BabylonJS.
+WebGL has grown leaps and bounds in recent years, and Babylon continues to iterate with it. As mobile browsers continue to add support for WebGL, we will see more developers go from writing native applications to hybrid web-apps.
+Join us as we talk about the current state of WebGL, in addition to his thoughts on asm.js and of c]]>
+      </description>
+      <guid isPermaLink="true">https://indiedevpodcast.podomatic.com/entry/2015-08-20T10_54_22-07_00</guid>
+      <comments>https://www.podomatic.com/podcasts/indiedevpodcast/episodes/2015-08-20T10_54_22-07_00</comments>
+      <pubDate>Thu, 20 Aug 2015 17:54:22 +0000</pubDate>
+      <dcterms:modified>2015-08-20</dcterms:modified>
+      <dcterms:created>2015-08-20</dcterms:created>
+      <link>https://www.podomatic.com/podcasts/indiedevpodcast/episodes/2015-08-20T10_54_22-07_00</link>
+      <dc:creator>Dave Voyles</dc:creator>
+      <itunes:keywords></itunes:keywords>
+      <enclosure url="https://indiedevpodcast.podomatic.com/enclosure/2015-08-20T10_54_22-07_00.mp3?_=1440093271.10834518" length="27314968" type="audio/mpeg"/>
+      <itunes:duration>1707</itunes:duration>
+      <itunes:image href="https://assets.podomatic.net/ts/ba/0b/e9/startingline13/1400x1400_9357595.jpg"/>
+      <itunes:summary>David Catuhe is a Principal Program Manager on Microsoft's TED team in Redmond. He is also one of the master minds behind the open source WebGL framework, BabylonJS.
+WebGL has grown leaps and bounds in recent years, and Babylon continues to iterate with it. As mobile browsers continue to add support for WebGL, we will see more developers go from writing native applications to hybrid web-apps.
+Join us as we talk about the current state of WebGL, in addition to his thoughts on asm.js and of c</itunes:summary>
+      <itunes:subtitle>David Catuhe is a Principal Program Manager on Microsoft's TED team in Redmond. He is also one of...</itunes:subtitle>
+    </item>
+    <item>
+      <title>Ep 21 Michael Gnade, Indie Game Stand </title>
+      <description>
+        <![CDATA[This week I'm joined Mike Gnade, from Indie  Game Stand, a site to discover a new indie game every few days. Developers can upload their wares while consumers can purchase the latest and greatest indie games at an affordable price.Unlike many competitions, this platforms offer a monthly subscription service which gets consumers 20% off the price of the title, and includes 7 games each month.]]>
+      </description>
+      <guid isPermaLink="true">https://indiedevpodcast.podomatic.com/entry/2015-06-08T10_40_57-07_00</guid>
+      <comments>https://www.podomatic.com/podcasts/indiedevpodcast/episodes/2015-06-08T10_40_57-07_00</comments>
+      <pubDate>Mon, 08 Jun 2015 17:40:57 +0000</pubDate>
+      <dcterms:modified>2015-06-08</dcterms:modified>
+      <dcterms:created>2015-06-08</dcterms:created>
+      <link>https://www.podomatic.com/podcasts/indiedevpodcast/episodes/2015-06-08T10_40_57-07_00</link>
+      <dc:creator>Dave Voyles</dc:creator>
+      <itunes:keywords></itunes:keywords>
+      <enclosure url="https://indiedevpodcast.podomatic.com/enclosure/2015-06-08T10_40_57-07_00.mp3?_=1433785275.10669733" length="84099957" type="audio/mpeg"/>
+      <itunes:duration>2102</itunes:duration>
+      <itunes:image href="https://assets.podomatic.net/ts/ba/0b/e9/startingline13/1400x1400_10669730.jpg"/>
+      <itunes:summary>This week I'm joined Mike Gnade, from Indie  Game Stand, a site to discover a new indie game every few days. Developers can upload their wares while consumers can purchase the latest and greatest indie games at an affordable price.Unlike many competitions, this platforms offer a monthly subscription service which gets consumers 20% off the price of the title, and includes 7 games each month.</itunes:summary>
+      <itunes:subtitle>This week I'm joined Mike Gnade, from Indie  Game Stand, a site to discover a new indie game ever...</itunes:subtitle>
+    </item>
+    <item>
+      <title>Ep 21 Michael Gnade, Indie Game Stand</title>
+      <description>
+        <![CDATA[This week I'm joined Mike Gnade, from Indie  Game Stand, a site to discover a new indie game every few days. Developers can upload their wares while consumers can purchase the latest and greatest indie games at an affordable price.Unlike many competitions, this platforms offer a monthly subscription service which gets consumers 20% off the price of the title, and includes 7 games each month.]]>
+      </description>
+      <guid isPermaLink="true">https://indiedevpodcast.podomatic.com/entry/2015-06-08T10_40_13-07_00</guid>
+      <comments>https://www.podomatic.com/podcasts/indiedevpodcast/episodes/2015-06-08T10_40_13-07_00</comments>
+      <pubDate>Mon, 08 Jun 2015 17:40:13 +0000</pubDate>
+      <dcterms:modified>2015-06-08</dcterms:modified>
+      <dcterms:created>2015-06-08</dcterms:created>
+      <link>https://www.podomatic.com/podcasts/indiedevpodcast/episodes/2015-06-08T10_40_13-07_00</link>
+      <dc:creator>Dave Voyles</dc:creator>
+      <itunes:keywords></itunes:keywords>
+      <enclosure url="https://indiedevpodcast.podomatic.com/enclosure/2015-06-08T10_40_13-07_00.mp3?_=1433785234.10669733" length="84099957" type="audio/mpeg"/>
+      <itunes:duration>2102</itunes:duration>
+      <itunes:image href="https://assets.podomatic.net/ts/ba/0b/e9/startingline13/1400x1400_10669730.jpg"/>
+      <itunes:summary>This week I'm joined Mike Gnade, from Indie  Game Stand, a site to discover a new indie game every few days. Developers can upload their wares while consumers can purchase the latest and greatest indie games at an affordable price.Unlike many competitions, this platforms offer a monthly subscription service which gets consumers 20% off the price of the title, and includes 7 games each month.</itunes:summary>
+      <itunes:subtitle>This week I'm joined Mike Gnade, from Indie  Game Stand, a site to discover a new indie game ever...</itunes:subtitle>
+    </item>
+    <item>
+      <title>Ep 20 Daniel Parente</title>
+      <description>
+        <![CDATA[Tonight I am joined by Daniel Parente, CEO and Game Director of Hydra Interactive Entertainment, a young indie development studio based out of Madrid, Spain.
+
+He's previously worked on a number of titles, including Alien Spidy, History Legends of War: Patton, and Aliens in the Attic. The current title that his team is working on is Upside-Down Dimensions, an action adventure game of love and war, in a colorful paper crafted world, inspired by Japanese folklore and Origami.
+
+We talk about how to properly scope a title that you're developing,  in addition to understanding the role that publishers play in today's game development landscape.]]>
+      </description>
+      <guid isPermaLink="true">https://indiedevpodcast.podomatic.com/entry/2015-05-27T05_19_34-07_00</guid>
+      <comments>https://www.podomatic.com/podcasts/indiedevpodcast/episodes/2015-05-27T05_19_34-07_00</comments>
+      <pubDate>Wed, 27 May 2015 12:19:34 +0000</pubDate>
+      <dcterms:modified>2015-05-27</dcterms:modified>
+      <dcterms:created>2015-05-27</dcterms:created>
+      <link>https://www.podomatic.com/podcasts/indiedevpodcast/episodes/2015-05-27T05_19_34-07_00</link>
+      <dc:creator>Dave Voyles</dc:creator>
+      <itunes:keywords></itunes:keywords>
+      <enclosure url="https://indiedevpodcast.podomatic.com/enclosure/2015-05-27T05_19_34-07_00.mp3?_=1432729186.10638521" length="38747668" type="audio/mpeg"/>
+      <itunes:duration>2421</itunes:duration>
+      <itunes:image href="https://assets.podomatic.net/ts/ba/0b/e9/startingline13/1400x1400_10638522.jpg"/>
+      <itunes:summary>Tonight I am joined by Daniel Parente, CEO and Game Director of Hydra Interactive Entertainment, a young indie development studio based out of Madrid, Spain.
+
+He's previously worked on a number of titles, including Alien Spidy, History Legends of War: Patton, and Aliens in the Attic. The current title that his team is working on is Upside-Down Dimensions, an action adventure game of love and war, in a colorful paper crafted world, inspired by Japanese folklore and Origami.
+
+We talk about how to properly scope a title that you're developing,  in addition to understanding the role that publishers play in today's game development landscape.</itunes:summary>
+      <itunes:subtitle>Tonight I am joined by Daniel Parente, CEO and Game Director of Hydra Interactive Entertainment, ...</itunes:subtitle>
+    </item>
+    <item>
+      <title>Ep 19 Michael Hicks pt 2</title>
+      <description>
+        <![CDATA[In this follow up to episode 15, Michael gives a brief postmortem about releasing his first Playstation 4 title.
+
+We discuss the process for getting approved through the ESRB as well as Europe's PEGI system, in addition to  how to prevent burnout and fatigue from working on one project for too long.
+
+Sony's fatastic services for independent developers are highlighted as well,  and I inquire about Michael's decision to stick with MonoGame for his current and future titles.
+
+All music is courtesy of Benjamin Briggs.
+
+Intro / Outro: Diddy Kong Racing – Hi There! (Lobby)
+http://benjaminbriggs.bandcamp.com/
+https://www.facebook.com/bbriggsmusic]]>
+      </description>
+      <guid isPermaLink="true">https://indiedevpodcast.podomatic.com/entry/2015-04-04T11_39_52-07_00</guid>
+      <comments>https://www.podomatic.com/podcasts/indiedevpodcast/episodes/2015-04-04T11_39_52-07_00</comments>
+      <pubDate>Sat, 04 Apr 2015 18:39:52 +0000</pubDate>
+      <dcterms:modified>2015-04-04</dcterms:modified>
+      <dcterms:created>2015-04-04</dcterms:created>
+      <link>https://www.podomatic.com/podcasts/indiedevpodcast/episodes/2015-04-04T11_39_52-07_00</link>
+      <dc:creator>Dave Voyles</dc:creator>
+      <itunes:keywords></itunes:keywords>
+      <enclosure url="https://indiedevpodcast.podomatic.com/enclosure/2015-04-04T11_39_52-07_00.mp3?_=1428172799.10493564" length="31888033" type="audio/mpeg"/>
+      <itunes:duration>1992</itunes:duration>
+      <itunes:image href="https://assets.podomatic.net/ts/ba/0b/e9/startingline13/1400x1400_10103195.jpg"/>
+      <itunes:summary>In this follow up to episode 15, Michael gives a brief postmortem about releasing his first Playstation 4 title.
+
+We discuss the process for getting approved through the ESRB as well as Europe's PEGI system, in addition to  how to prevent burnout and fatigue from working on one project for too long.
+
+Sony's fatastic services for independent developers are highlighted as well,  and I inquire about Michael's decision to stick with MonoGame for his current and future titles.
+
+All music is courtesy of Benjamin Briggs.
+
+Intro / Outro: Diddy Kong Racing &#8211; Hi There! (Lobby)
+http://benjaminbriggs.bandcamp.com/
+https://www.facebook.com/bbriggsmusic</itunes:summary>
+      <itunes:subtitle>In this follow up to episode 15, Michael gives a brief postmortem about releasing his first Plays...</itunes:subtitle>
+    </item>
+    <item>
+      <title>Episode 18 - Livid Interactive</title>
+      <description>
+        <![CDATA[Joining me today are Game Designer / Leader Developer Jacob Pennock, and Executive Producer Mike Schaiman, and Art Director Melissa Pennock of Livid Interactive. 
+ 
+We talk diversifying a studio, making money in the middleware marketplace, how to stay afloat as an indie, and how they use Intel's RealSense technology and Unity to create their gesture based first person combat game, Head of the Order.
+
+In 2010, the husband/wife team of Jacob and Melissa Pennock founded a small studio in North Carolina called Unicorn Forest Games. Unicorn Forest was mainly focused on providing outsourcing services, for games on facebook and mobile devices.
+
+Soon after arriving in California, Jacob was introduced to Mike Schaiman, and joined the team at Helios Interactive. Helios uses a variety of technologies to build interactive experiences for consumers in retail and at large events. 
+In 2013, Head of the Order, a tech demo,  was entered into Intel's Perceptual Computing Challenge, and took the first place prize in the games category.
+
+Early in 2014, Helios took notice of the potential of the game, and the saw an opportunity for the company to open a new games division. So Livid Interactive was created, under the wing of its parent company, Helios. Their latest title, Head of the Order, is a magical fantasy game played entirely with gestural spell casts. It's format is similar to a tournament style fighting game but with magic instead of martial arts.]]>
+      </description>
+      <guid isPermaLink="true">https://indiedevpodcast.podomatic.com/entry/2015-01-14T05_42_55-08_00</guid>
+      <comments>https://www.podomatic.com/podcasts/indiedevpodcast/episodes/2015-01-14T05_42_55-08_00</comments>
+      <pubDate>Wed, 14 Jan 2015 13:42:55 +0000</pubDate>
+      <dcterms:modified>2015-01-14</dcterms:modified>
+      <dcterms:created>2015-01-14</dcterms:created>
+      <link>https://www.podomatic.com/podcasts/indiedevpodcast/episodes/2015-01-14T05_42_55-08_00</link>
+      <dc:creator>Dave Voyles</dc:creator>
+      <itunes:keywords></itunes:keywords>
+      <enclosure url="https://indiedevpodcast.podomatic.com/enclosure/2015-01-14T05_42_55-08_00.mp3?_=1421242988.10261018" length="44754939" type="audio/mpeg"/>
+      <itunes:duration>2797</itunes:duration>
+      <itunes:image href="https://assets.podomatic.net/ts/ba/0b/e9/startingline13/1400x1400-299x299+7+0_10261017.gif"/>
+      <itunes:summary>Joining me today are Game Designer / Leader Developer Jacob Pennock, and Executive Producer Mike Schaiman, and Art Director Melissa Pennock of Livid Interactive. 
+ 
+We talk diversifying a studio, making money in the middleware marketplace, how to stay afloat as an indie, and how they use Intel's RealSense technology and Unity to create their gesture based first person combat game, Head of the Order.
+
+In 2010, the husband/wife team of Jacob and Melissa Pennock founded a small studio in North Carolina called Unicorn Forest Games. Unicorn Forest was mainly focused on providing outsourcing services, for games on facebook and mobile devices.
+
+Soon after arriving in California, Jacob was introduced to Mike Schaiman, and joined the team at Helios Interactive. Helios uses a variety of technologies to build interactive experiences for consumers in retail and at large events. 
+In 2013, Head of the Order, a tech demo,  was entered into Intel's Perceptual Computing Challenge, and took the first place prize in the games category.
+
+Early in 2014, Helios took notice of the potential of the game, and the saw an opportunity for the company to open a new games division. So Livid Interactive was created, under the wing of its parent company, Helios. Their latest title, Head of the Order, is a magical fantasy game played entirely with gestural spell casts. It's format is similar to a tournament style fighting game but with magic instead of martial arts.</itunes:summary>
+      <itunes:subtitle>Joining me today are Game Designer / Leader Developer Jacob Pennock, and Executive Producer Mike ...</itunes:subtitle>
+    </item>
+    <item>
+      <title>Episode 17 - Illyriad Games</title>
+      <description>
+        <![CDATA[Illyriad-Games
+Listen to the podcast.
+
+Illyriad (ih-lih-re-ad) Games is an independent studio based across three continents. Realizing that WebGL isn't just a pipe dream, they've built their latest game on it. Their lcurrent title, Age of Ascent, is built on a custom WebGL engine, and is using Azure as a backend, with the ability to scale to 50k+ concurrent users.
+Joining me tonight are CTO, Ben Adams, and CEO, James Niesewand. We discuss what it's like to manage a small team of developers across 3 continents, the importance of managing every last bit of processing power, when it comes to a game that scales to this size, and performance implications across browsers.
+ageofascent.com
+@Ben_A_Adams
+@Jniesewand
+Technical Whitepaper from Microsoft 
+ 
+
+Benjamin Briggs
+
+All music is courtesy of Benjamin Briggs.
+
+Intro / Outro: Diddy Kong Racing – Hi There! (Lobby)
+http://benjaminbriggs.bandcamp.com/
+https://www.facebook.com/bbriggsmusic]]>
+      </description>
+      <guid isPermaLink="true">https://indiedevpodcast.podomatic.com/entry/2014-12-14T10_34_26-08_00</guid>
+      <comments>https://www.podomatic.com/podcasts/indiedevpodcast/episodes/2014-12-14T10_34_26-08_00</comments>
+      <pubDate>Sun, 14 Dec 2014 18:34:26 +0000</pubDate>
+      <dcterms:modified>2014-12-14</dcterms:modified>
+      <dcterms:created>2014-12-14</dcterms:created>
+      <link>https://www.podomatic.com/podcasts/indiedevpodcast/episodes/2014-12-14T10_34_26-08_00</link>
+      <dc:creator>Dave Voyles</dc:creator>
+      <itunes:keywords></itunes:keywords>
+      <enclosure url="https://indiedevpodcast.podomatic.com/enclosure/2014-12-14T10_34_26-08_00.mp3?_=1418582081.10185207" length="55722598" type="audio/mpeg"/>
+      <itunes:duration>3482</itunes:duration>
+      <itunes:image href="https://assets.podomatic.net/ts/ba/0b/e9/startingline13/1400x1400_10185206.gif"/>
+      <itunes:summary>Illyriad-Games
+Listen to the podcast.
+
+Illyriad (ih-lih-re-ad) Games is an independent studio based across three continents. Realizing that WebGL isn't just a pipe dream, they've built their latest game on it. Their lcurrent title, Age of Ascent, is built on a custom WebGL engine, and is using Azure as a backend, with the ability to scale to 50k+ concurrent users.
+Joining me tonight are CTO, Ben Adams, and CEO, James Niesewand. We discuss what it's like to manage a small team of developers across 3 continents, the importance of managing every last bit of processing power, when it comes to a game that scales to this size, and performance implications across browsers.
+ageofascent.com
+@Ben_A_Adams
+@Jniesewand
+Technical Whitepaper from Microsoft 
+ 
+
+Benjamin Briggs
+
+All music is courtesy of Benjamin Briggs.
+
+Intro / Outro: Diddy Kong Racing &#8211; Hi There! (Lobby)
+http://benjaminbriggs.bandcamp.com/
+https://www.facebook.com/bbriggsmusic</itunes:summary>
+      <itunes:subtitle>Illyriad-Games
+Listen to the podcast.
+
+Illyriad (ih-lih-re-ad) Games is an independent studio ...</itunes:subtitle>
+    </item>
+    <item>
+      <title>Ep 16 Wimbus Studios </title>
+      <description>
+        <![CDATA[Founded in 2011, and based out of Wilmington DE, Wimbus Studios is the culmination of a few friends wanting to get together and make video games! Fueled by the passion to make awesome games that they would love to play themselves, Wimbus Studios is dedicated to making games that don’t suck! Their first title, The Island of Eternal Struggle, is a turn based RPG adventure.
+
+Joining me today is Steve Sefchick,  and Mike Williams. Becky Mount is also part of the team, but not able to make it on that evening. Join us as we talk about how they got started, why game development can often take so long, and their decision to stick with XNA and MonoGame at this time.
+
+wimbusstudios.com
+@WimbusStudios]]>
+      </description>
+      <guid isPermaLink="true">https://indiedevpodcast.podomatic.com/entry/2014-11-30T16_02_55-08_00</guid>
+      <comments>https://www.podomatic.com/podcasts/indiedevpodcast/episodes/2014-11-30T16_02_55-08_00</comments>
+      <pubDate>Mon, 01 Dec 2014 00:02:55 +0000</pubDate>
+      <dcterms:modified>2014-12-01</dcterms:modified>
+      <dcterms:created>2014-12-01</dcterms:created>
+      <link>https://www.podomatic.com/podcasts/indiedevpodcast/episodes/2014-11-30T16_02_55-08_00</link>
+      <dc:creator>Dave Voyles</dc:creator>
+      <itunes:keywords></itunes:keywords>
+      <enclosure url="https://indiedevpodcast.podomatic.com/enclosure/2014-11-30T16_02_55-08_00.mp3?_=1417392185.10148776" length="35181164" type="audio/mpeg"/>
+      <itunes:duration>2198</itunes:duration>
+      <itunes:image href="https://assets.podomatic.net/ts/ba/0b/e9/startingline13/1400x1400_10148781.jpg"/>
+      <itunes:summary>Founded in 2011, and based out of Wilmington DE, Wimbus Studios is the culmination of a few friends wanting to get together and make video games! Fueled by the passion to make awesome games that they would love to play themselves, Wimbus Studios is dedicated to making games that don&#8217;t suck! Their first title, The Island of Eternal Struggle, is a turn based RPG adventure.
+
+Joining me today is Steve Sefchick,  and Mike Williams. Becky Mount is also part of the team, but not able to make it on that evening. Join us as we talk about how they got started, why game development can often take so long, and their decision to stick with XNA and MonoGame at this time.
+
+wimbusstudios.com
+@WimbusStudios</itunes:summary>
+      <itunes:subtitle>Founded in 2011, and based out of Wilmington DE, Wimbus Studios is the culmination of a few frien...</itunes:subtitle>
+    </item>
+    <item>
+      <title>Ep 15 Michael Hicks</title>
+      <description>
+        <![CDATA[Ep 15 Michael Hicks]]>
+      </description>
+      <guid isPermaLink="true">https://indiedevpodcast.podomatic.com/entry/2014-11-13T10_04_33-08_00</guid>
+      <comments>https://www.podomatic.com/podcasts/indiedevpodcast/episodes/2014-11-13T10_04_33-08_00</comments>
+      <pubDate>Thu, 13 Nov 2014 18:04:33 +0000</pubDate>
+      <dcterms:modified>2014-11-13</dcterms:modified>
+      <dcterms:created>2014-11-13</dcterms:created>
+      <link>https://www.podomatic.com/podcasts/indiedevpodcast/episodes/2014-11-13T10_04_33-08_00</link>
+      <dc:creator>Dave Voyles</dc:creator>
+      <itunes:keywords></itunes:keywords>
+      <enclosure url="https://indiedevpodcast.podomatic.com/enclosure/2014-11-13T10_04_33-08_00.mp3?_=1415901938.10103204" length="23451483" type="audio/mpeg"/>
+      <itunes:duration>1954</itunes:duration>
+      <itunes:image href="https://assets.podomatic.net/ts/ba/0b/e9/startingline13/1400x1400_10103195.jpg"/>
+      <itunes:summary>Ep 15 Michael Hicks</itunes:summary>
+      <itunes:subtitle>Ep 15 Michael Hicks</itunes:subtitle>
+    </item>
+    <item>
+      <title>Ep 14 Erik Umenhofer</title>
+      <description>
+        <![CDATA[erik umenhofer
+Listen to the podcast here.
+
+.NET Developer by day, and game dev by night, Bay Area resident Erik Umenhofer has been quietly working on games for several years, from the comfort of his own home. First he started with XNA, before making the transition to Construct 2, and has finally settled on Unity.
+
+Listen in as we talk about the good old days of the Commodore 64, solving problems through technology, and the way Construct 2 handles wrapping games for each platform. Going by the studio name Firebellys, their upcoming release, Temporus, a 2D sci-fi sidescrolling platformer is aiming for a release in 2015.
+
+Kickstarter [successfully funded]
+@firebellys
+http://www.firebelly.net
+www.tempor.us
+https://www.facebook.com/profile.php?id=100004821035951
+ 
+Subscribe via iTunes
+Download the .mp3 here
+
+All music is courtesy of Benjamin Briggs.
+
+Intro / Outro: Diddy Kong Racing - Hi There! (Lobby)
+http://benjaminbriggs.bandcamp.com/
+https://www.facebook.com/bbriggsmusic]]>
+      </description>
+      <guid isPermaLink="true">https://indiedevpodcast.podomatic.com/entry/2014-10-24T08_29_53-07_00</guid>
+      <comments>https://www.podomatic.com/podcasts/indiedevpodcast/episodes/2014-10-24T08_29_53-07_00</comments>
+      <pubDate>Fri, 24 Oct 2014 15:29:53 +0000</pubDate>
+      <dcterms:modified>2014-10-27</dcterms:modified>
+      <dcterms:created>2014-10-27</dcterms:created>
+      <link>https://www.podomatic.com/podcasts/indiedevpodcast/episodes/2014-10-24T08_29_53-07_00</link>
+      <dc:creator>Dave Voyles</dc:creator>
+      <itunes:keywords>video,games,steam,xbox,pc,interview</itunes:keywords>
+      <enclosure url="https://indiedevpodcast.podomatic.com/enclosure/2014-10-24T08_29_53-07_00.mp3?_=1414418684.10050253" length="61195079" type="audio/mpeg"/>
+      <itunes:duration>2549</itunes:duration>
+      <itunes:image href="https://assets.podomatic.net/ts/ba/0b/e9/startingline13/1400x1400_9622287.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:summary>erik umenhofer
+Listen to the podcast here.
+
+.NET Developer by day, and game dev by night, Bay Area resident Erik Umenhofer has been quietly working on games for several years, from the comfort of his own home. First he started with XNA, before making the transition to Construct 2, and has finally settled on Unity.
+
+Listen in as we talk about the good old days of the Commodore 64, solving problems through technology, and the way Construct 2 handles wrapping games for each platform. Going by the studio name Firebellys, their upcoming release, Temporus, a 2D sci-fi sidescrolling platformer is aiming for a release in 2015.
+
+Kickstarter [successfully funded]
+@firebellys
+http://www.firebelly.net
+www.tempor.us
+https://www.facebook.com/profile.php?id=100004821035951
+ 
+Subscribe via iTunes
+Download the .mp3 here
+
+All music is courtesy of Benjamin Briggs.
+
+Intro / Outro: Diddy Kong Racing - Hi There! (Lobby)
+http://benjaminbriggs.bandcamp.com/
+https://www.facebook.com/bbriggsmusic</itunes:summary>
+      <itunes:subtitle>erik umenhofer
+Listen to the podcast here.
+
+.NET Developer by day, and game dev by night, Bay ...</itunes:subtitle>
+    </item>
+    <item>
+      <title>Episode 14</title>
+      <description>
+        <![CDATA[
+ 
+Total Monkery is an independent game development company and family business with a healthy fixation on mockery, puns and primates. Created in 2012 by game development veteran Richard Weeks (LucasArts, Psygnosis), Total Monkery aims not only to produce high-quality products, but also to foster new talents, collaborate with passionate indies and contribute value to the industry we love.
+We talk the FM Towns Marty, his experiences at Psygnosis and LucasArts, and the necessary skills for establishing and maintaining a studio of his own. Furthermore, we conclude the discussion with the importance of keeping in touch with your audience during development, either by use of Twitch.TV, blogging, and attending industry events.
+
+TotalMonkery.com
+@TotalMonkery
+Facebook.com/totalmonkery
+
+Subscribe via iTunesDownload the .mp3 here
+All music is courtesy of Benjamin Briggs.
+
+Intro / Outro: Diddy Kong Racing - Hi There! (Lobby)
+http://benjaminbriggs.bandcamp.com/
+https://www.facebook.com/bbriggsmusic
+]]>
+      </description>
+      <guid isPermaLink="true">https://indiedevpodcast.podomatic.com/entry/2014-05-28T14_30_27-07_00</guid>
+      <comments>https://www.podomatic.com/podcasts/indiedevpodcast/episodes/2014-05-28T14_30_27-07_00</comments>
+      <pubDate>Wed, 28 May 2014 21:30:27 +0000</pubDate>
+      <dcterms:modified>2014-05-28</dcterms:modified>
+      <dcterms:created>2014-05-28</dcterms:created>
+      <link>https://www.podomatic.com/podcasts/indiedevpodcast/episodes/2014-05-28T14_30_27-07_00</link>
+      <dc:creator>Dave Voyles</dc:creator>
+      <itunes:keywords>games,indie,interviewing,video</itunes:keywords>
+      <enclosure url="https://indiedevpodcast.podomatic.com/enclosure/2014-05-28T14_30_27-07_00.mp3?_=1401314106.9622356" length="77157581" type="audio/mpeg"/>
+      <itunes:duration>3214</itunes:duration>
+      <itunes:image href="https://assets.podomatic.net/ts/ba/0b/e9/startingline13/1400x1400_9622287.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:summary>
+&amp;nbsp;
+Total Monkery is an independent game development company and family business with a healthy fixation on mockery, puns and primates. Created in 2012 by game development veteran Richard Weeks (LucasArts, Psygnosis),&amp;nbsp;Total Monkery&amp;nbsp;aims not only to produce high-quality products, but also to foster new talents, collaborate with passionate indies and contribute value to the industry we love.
+We talk the FM Towns Marty, his experiences at Psygnosis and LucasArts, and the necessary skills for establishing and maintaining a studio of his own. Furthermore, we conclude the discussion with the importance of keeping in touch with your audience during development, either by use of Twitch.TV, blogging, and attending industry events.
+
+TotalMonkery.com
+@TotalMonkery
+Facebook.com/totalmonkery
+
+Subscribe via iTunesDownload the .mp3 here
+All music is courtesy of Benjamin Briggs.
+
+Intro / Outro:&amp;nbsp;Diddy Kong Racing - Hi There! (Lobby)
+http://benjaminbriggs.bandcamp.com/
+https://www.facebook.com/bbriggsmusic
+</itunes:summary>
+      <itunes:subtitle>
+&amp;nbsp;
+Total Monkery is an independent game development company and family business with a hea...</itunes:subtitle>
+    </item>
+    <item>
+      <title>Episode 12 - Russ Clarke, West London Games</title>
+      <description>
+        <![CDATA[ 
+West London Games is a British independent game studio founded by Russ Clarke to develop the ultimate exploration and combat game, TerraTech.  Russ has previously worked at London’s Ideaworks mobile studio until 2012. He developed the first prototype for TerraTech by himself shortly afterwards, pulling in his experience from working on beloved franchises like Metal Gear, Call of Duty, Resident Evil, Tomb Raider and Fable. After spending some time working as a consultant he returned to the TerraTech prototype to turn his vision into a full blown indie project.
+Join us as we discuss the radical growth of "Let's Plays" and how they can be beneficial to the developer. Moreover, we start with his first machine, the BBC Micro, and how the experiences for gamers in the UK contrasted those of gamers in the US in the 80s and early 90s.
+
+TerraTechGame.com
+Facebook/TerraTechGame
+@TerratTechGame
+@_higuken
+BBC Micro Exile game
+Metal Gear Solid Mobile (N-Gage)
+
+Subscribe via iTunesDownload the .mp3 here
+All music is courtesy of Benjamin Briggs.
+
+Intro / Outro: Diddy Kong Racing - Hi There! (Lobby)
+http://benjaminbriggs.bandcamp.com/
+https://www.facebook.com/bbriggsmusic
+]]>
+      </description>
+      <guid isPermaLink="true">https://indiedevpodcast.podomatic.com/entry/2014-04-30T09_43_51-07_00</guid>
+      <comments>https://www.podomatic.com/podcasts/indiedevpodcast/episodes/2014-04-30T09_43_51-07_00</comments>
+      <pubDate>Wed, 30 Apr 2014 16:43:51 +0000</pubDate>
+      <dcterms:modified>2014-04-30</dcterms:modified>
+      <dcterms:created>2014-04-30</dcterms:created>
+      <link>https://www.podomatic.com/podcasts/indiedevpodcast/episodes/2014-04-30T09_43_51-07_00</link>
+      <dc:creator>Dave Voyles</dc:creator>
+      <itunes:keywords>game,devs,indie,interviewing,video,games</itunes:keywords>
+      <enclosure url="https://indiedevpodcast.podomatic.com/enclosure/2014-04-30T09_43_51-07_00.mp3?_=1398878105.9528771" length="58862254" type="audio/mpeg"/>
+      <itunes:duration>2452</itunes:duration>
+      <itunes:image href="https://assets.podomatic.net/ts/ba/0b/e9/startingline13/1400x1400_9528817.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:summary>&amp;nbsp;
+West London Games is a British independent game studio founded by Russ Clarke to develop the ultimate exploration and combat game,&amp;nbsp;TerraTech.&amp;nbsp;&amp;nbsp;Russ has previously worked at&amp;nbsp;London&amp;rsquo;s Ideaworks mobile studio until 2012. He developed the first prototype for&amp;nbsp;TerraTech&amp;nbsp;by himself shortly afterwards, pulling in his experience from working on beloved franchises like&amp;nbsp;Metal Gear,&amp;nbsp;Call of Duty, Resident Evil, Tomb Raider&amp;nbsp;and&amp;nbsp;Fable.&amp;nbsp;After spending some time working as a consultant he returned to the&amp;nbsp;TerraTech&amp;nbsp;prototype to turn his vision into a full blown indie project.
+Join us as we discuss the radical growth of &quot;Let's Plays&quot; and how they can be beneficial to the developer. Moreover, we start with his first machine, the BBC Micro, and how the experiences for gamers in the UK contrasted those of gamers in the US in the 80s and early 90s.
+
+TerraTechGame.com
+Facebook/TerraTechGame
+@TerratTechGame
+@_higuken
+BBC Micro Exile game
+Metal Gear Solid Mobile (N-Gage)
+
+Subscribe via iTunesDownload the .mp3 here
+All music is courtesy of Benjamin Briggs.
+
+Intro / Outro:&amp;nbsp;Diddy Kong Racing - Hi There! (Lobby)
+http://benjaminbriggs.bandcamp.com/
+https://www.facebook.com/bbriggsmusic
+</itunes:summary>
+      <itunes:subtitle>&amp;nbsp;
+West London Games is a British independent game studio founded by Russ Clarke to develop ...</itunes:subtitle>
+    </item>
+  </channel>
+</rss>

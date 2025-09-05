@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/xsl" href="/global/feed/rss.xslt" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:media="http://search.yahoo.com/mrss/" xmlns:podaccess="https://access.acast.com/schema/1.0/" xmlns:acast="https://schema.acast.com/1.0/">
+    <channel>
+		<ttl>60</ttl>
+		<generator>acast.com</generator>
+		<title>Only Wrong Answers.</title>
+		<link>https://play.acast.com/s/no-wrong-answers</link>
+		<atom:link href="https://feeds.acast.com/public/shows/58639c0c-e4ca-4c22-8097-fc8eabee4bf9" rel="self" type="application/rss+xml"/>
+		<language>en</language>
+		<copyright>Kate Mclennan</copyright>
+		<itunes:keywords/>
+		<itunes:author>Kate Mclennan</itunes:author>
+		<itunes:subtitle>A podcast by the stars of The Katering Show and Get Krack!n’. Join Kate McCartney and Kate McLennan as they crack open a can of wine and attempt to solve their listener’s problems. Warning: adult swears, climate change, long silences.</itunes:subtitle>
+		<itunes:summary><![CDATA[A podcast by the stars of The Katering Show and Get Krack!n’. Join Kate McCartney and Kate McLennan as they crack open a can of wine and attempt to solve their listener’s problems. Warning: adult swears, climate change, long silences.<hr><p style='color:grey; font-size:0.75em;'> Hosted on Acast. See <a style='color:grey;' target='_blank' rel='noopener noreferrer' href='https://acast.com/privacy'>acast.com/privacy</a> for more information.</p>]]></itunes:summary>
+		<description><![CDATA[A podcast by the stars of The Katering Show and Get Krack!n’. Join Kate McCartney and Kate McLennan as they crack open a can of wine and attempt to solve their listener’s problems. Warning: adult swears, climate change, long silences.<hr><p style='color:grey; font-size:0.75em;'> Hosted on Acast. See <a style='color:grey;' target='_blank' rel='noopener noreferrer' href='https://acast.com/privacy'>acast.com/privacy</a> for more information.</p>]]></description>
+		<itunes:explicit>true</itunes:explicit>
+		<itunes:owner>
+			<itunes:name>Kate Mclennan</itunes:name>
+			<itunes:email>info+58639c0c-e4ca-4c22-8097-fc8eabee4bf9@mg-eu.acast.com</itunes:email>
+		</itunes:owner>
+		<acast:showId>58639c0c-e4ca-4c22-8097-fc8eabee4bf9</acast:showId>
+		<acast:showUrl>no-wrong-answers</acast:showUrl>
+		<acast:signature key="EXAMPLE" algorithm="aes-256-cbc"><![CDATA[wbG1Z7+6h9QOi+CR1Dv0uQ==]]></acast:signature>
+		<acast:settings><![CDATA[FYjHyZbXWHZ7gmX8Pp1rmStkiTEE0CNxIPxmLPEYNwN8JcQ4bXX8FAQw6qUVW5tXhItbJeDFCms6g/S+7uRWuy149fCgrICmeajbnXORXdWuM1vDpdrpuF9ZxdvdcfCHlCXk+F4W/yvYQ84+R3ZEbw==]]></acast:settings>
+        <acast:network id="653b5b64ab9fa20012b8a757" slug="Kate-Mclennan"><![CDATA[Kate Mclennan]]></acast:network>
+		<acast:importedFeed>https://rss.acast.com/no-wrong-answers</acast:importedFeed>
+		<itunes:type>episodic</itunes:type>
+			<itunes:image href="https://assets.pippa.io/shows/610bd1577480752611971e9e/1698810845180-acaea10c93c0570c5651aa3bd3b370ec.jpeg"/>
+			<image>
+				<url>https://assets.pippa.io/shows/610bd1577480752611971e9e/1698810845180-acaea10c93c0570c5651aa3bd3b370ec.jpeg</url>
+				<link>https://play.acast.com/s/no-wrong-answers</link>
+				<title>Only Wrong Answers.</title>
+			</image>
+			<itunes:new-feed-url>https://feeds.acast.com/public/shows/58639c0c-e4ca-4c22-8097-fc8eabee4bf9</itunes:new-feed-url>
+		<item>
+			<title><![CDATA[Episode 6: We Don't Care About Your Phd]]></title>
+			<itunes:title><![CDATA[Episode 6: We Don't Care About Your Phd]]></itunes:title>
+			<pubDate>Wed, 29 Nov 2023 20:00:41 GMT</pubDate>
+			<itunes:duration>39:07</itunes:duration>
+			<enclosure url="https://sphinx.acast.com/p/acast/s/no-wrong-answers/e/6566c23046897a00132259c1/media.mp3" length="56507710" type="audio/mpeg"/>
+			<guid isPermaLink="false">6566c23046897a00132259c1</guid>
+			<itunes:explicit>false</itunes:explicit>
+			<link>https://shows.acast.com/no-wrong-answers/episodes/episode-6-we-dont-care-about-your-phd</link>
+			<acast:episodeId>6566c23046897a00132259c1</acast:episodeId>
+			<acast:showId>58639c0c-e4ca-4c22-8097-fc8eabee4bf9</acast:showId>
+			<acast:episodeUrl>episode-6-we-dont-care-about-your-phd</acast:episodeUrl>
+			<acast:settings><![CDATA[FYjHyZbXWHZ7gmX8Pp1rmbKbhgrQiwYShz70Q9/ffXZMTtedvdcRQbP4eiLMjXzCKLPjEYLpGj+NMVKa+5C8pL4u/EOj1Vw4h5MMJYp0lCeq+z12ezapKpYuDa38568nYYpXQlSzyUJrJX7k4VOQo/xfaL+Qn3oVWnwSaiBpkqKotMuEuZwuuPCMV3mbsmoXqGHTfosAx6a3hJMyAcLo4TCxXEnmR9awoUk1udDEZyweHQqtGGVj7SZ/2Po35t7pgiNIDCnJH6oYLKoLiMIUsOBTbt7Su2M0X0Sd6aO+NE/3EuGAbzSnkTDmWrhF+7R/2w1hjk2ewJW6vXyHsqWJjUSSAaVAgRuWndrj9bUmmeT5ZVt70TxX/MQQrj0dxjJ8]]></acast:settings>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:season>1</itunes:season>
+			<itunes:episode>6</itunes:episode>
+			<itunes:image href="https://assets.pippa.io/shows/610bd1577480752611971e9e/1698810845180-acaea10c93c0570c5651aa3bd3b370ec.jpeg"/>
+			<description><![CDATA[<p>In this episode the Kates discuss creating alliances in your polyamorous relationship, finding a new "thing" when your friends also get diagnosed with ADHD, and McLennan's unfortunate first time in the U.K.</p><br><p>Follow @only_wrong_answers on instagram to ask your questions.</p><hr><p style='color:grey; font-size:0.75em;'> Hosted on Acast. See <a style='color:grey;' target='_blank' rel='noopener noreferrer' href='https://acast.com/privacy'>acast.com/privacy</a> for more information.</p>]]></description>
+			<itunes:summary><![CDATA[<p>In this episode the Kates discuss creating alliances in your polyamorous relationship, finding a new "thing" when your friends also get diagnosed with ADHD, and McLennan's unfortunate first time in the U.K.</p><br><p>Follow @only_wrong_answers on instagram to ask your questions.</p><hr><p style='color:grey; font-size:0.75em;'> Hosted on Acast. See <a style='color:grey;' target='_blank' rel='noopener noreferrer' href='https://acast.com/privacy'>acast.com/privacy</a> for more information.</p>]]></itunes:summary>
+		</item>
+		<item>
+			<title>Episode 5: Love Me, Love My Expelled Condom</title>
+			<itunes:title>Episode 5: Love Me, Love My Expelled Condom</itunes:title>
+			<pubDate>Thu, 16 Nov 2023 19:00:11 GMT</pubDate>
+			<itunes:duration>36:11</itunes:duration>
+			<enclosure url="https://sphinx.acast.com/p/acast/s/no-wrong-answers/e/6555997a17c4300012816b5f/media.mp3" length="52296034" type="audio/mpeg"/>
+			<guid isPermaLink="false">6555997a17c4300012816b5f</guid>
+			<itunes:explicit>false</itunes:explicit>
+			<link>https://shows.acast.com/no-wrong-answers/episodes/episode-5-love-me-love-my-expelled-condom</link>
+			<acast:episodeId>6555997a17c4300012816b5f</acast:episodeId>
+			<acast:showId>58639c0c-e4ca-4c22-8097-fc8eabee4bf9</acast:showId>
+			<acast:episodeUrl>episode-5-love-me-love-my-expelled-condom</acast:episodeUrl>
+			<acast:settings><![CDATA[FYjHyZbXWHZ7gmX8Pp1rmbKbhgrQiwYShz70Q9/ffXZMTtedvdcRQbP4eiLMjXzCKLPjEYLpGj+NMVKa+5C8pL4u/EOj1Vw4h5MMJYp0lCfwWiHspb03etIkGL8nbVCo+iVea5f68F5+xJSZm+vNuBdsTOIMo6FmWQCvXTSNBE6OEoqQSaK5nnmwawiroU0rMix4K2NpFJ+UWzuebfivRM1e4jRXqMWktImzD86miJ9nCe6BmqPIZo2QD/SuGfBuySTvZ+NLmQyDPBwhYBEW/CUbkiI8y2Zyobd7W7/co8ftPmTs7E3j5eh9oHujBY2OGCe2xK9wh9idZ+1LazOOIxeRL2Aqef3H1uFwir5YvfgPQlvlyj0LWa1OKIm5sfNr]]></acast:settings>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:season>1</itunes:season>
+			<itunes:episode>5</itunes:episode>
+			<itunes:image href="https://assets.pippa.io/shows/610bd1577480752611971e9e/1698810845180-acaea10c93c0570c5651aa3bd3b370ec.jpeg"/>
+			<description><![CDATA[<p>In this episode the Kates give some hard truths when it comes to hair styles, how to travel with a child in Japan, and how good Kate Box looks in a suit.</p><br><p>Follow @only_wrong_answers on instagram to ask your questions.</p><hr><p style='color:grey; font-size:0.75em;'> Hosted on Acast. See <a style='color:grey;' target='_blank' rel='noopener noreferrer' href='https://acast.com/privacy'>acast.com/privacy</a> for more information.</p>]]></description>
+			<itunes:summary><![CDATA[<p>In this episode the Kates give some hard truths when it comes to hair styles, how to travel with a child in Japan, and how good Kate Box looks in a suit.</p><br><p>Follow @only_wrong_answers on instagram to ask your questions.</p><hr><p style='color:grey; font-size:0.75em;'> Hosted on Acast. See <a style='color:grey;' target='_blank' rel='noopener noreferrer' href='https://acast.com/privacy'>acast.com/privacy</a> for more information.</p>]]></itunes:summary>
+		</item>
+		<item>
+			<title>Episode 4: Do Not Befriend the Child</title>
+			<itunes:title>Episode 4: Do Not Befriend the Child</itunes:title>
+			<pubDate>Wed, 08 Nov 2023 19:00:07 GMT</pubDate>
+			<itunes:duration>38:47</itunes:duration>
+			<enclosure url="https://sphinx.acast.com/p/acast/s/no-wrong-answers/e/654aeb6b8d43c80012d9e4e4/media.mp3" length="56016129" type="audio/mpeg"/>
+			<guid isPermaLink="false">654aeb6b8d43c80012d9e4e4</guid>
+			<itunes:explicit>true</itunes:explicit>
+			<link>https://shows.acast.com/no-wrong-answers/episodes/episode-4-do-not-befriend-the-child</link>
+			<acast:episodeId>654aeb6b8d43c80012d9e4e4</acast:episodeId>
+			<acast:showId>58639c0c-e4ca-4c22-8097-fc8eabee4bf9</acast:showId>
+			<acast:episodeUrl>episode-4-do-not-befriend-the-child</acast:episodeUrl>
+			<acast:settings><![CDATA[FYjHyZbXWHZ7gmX8Pp1rmbKbhgrQiwYShz70Q9/ffXZMTtedvdcRQbP4eiLMjXzCKLPjEYLpGj+NMVKa+5C8pL4u/EOj1Vw4h5MMJYp0lCfERQU+KAWgifzJn2Fl/JC1ta7nl+apCyt6qIvT2y6xH/s3VTuVqx9vq1jBQlvrUEfSMGcqEdaDtgZVew95mPqyvWt7DyZsuJab/PmmnAymCiavBGPZxx7J74nrmtZa6ScGQIm3ySc+hXY87bEOUOacLAXNl7oXLPolsggEjoFmgjeyb7GAeY/2VNlSo7DiYivRm+l3nl591L2QJCs6a3bwWLP1BqaylaQ3s4QTxM1x3vb+ry6HW/3bkIQSIYHqP+2SzVavzr2rv+ui9BHaSdqz]]></acast:settings>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:season>1</itunes:season>
+			<itunes:episode>4</itunes:episode>
+			<itunes:image href="https://assets.pippa.io/shows/610bd1577480752611971e9e/1698810845180-acaea10c93c0570c5651aa3bd3b370ec.jpeg"/>
+			<description><![CDATA[<p>In this episode the Kates discuss what to do when you're not invited to your friend's hens party, the perfect date night, and how to manage a relationship when your husband is a corpse.</p><br><p>Follow @only_wrong_answers on instagram to ask your questions.</p><hr><p style='color:grey; font-size:0.75em;'> Hosted on Acast. See <a style='color:grey;' target='_blank' rel='noopener noreferrer' href='https://acast.com/privacy'>acast.com/privacy</a> for more information.</p>]]></description>
+			<itunes:summary><![CDATA[<p>In this episode the Kates discuss what to do when you're not invited to your friend's hens party, the perfect date night, and how to manage a relationship when your husband is a corpse.</p><br><p>Follow @only_wrong_answers on instagram to ask your questions.</p><hr><p style='color:grey; font-size:0.75em;'> Hosted on Acast. See <a style='color:grey;' target='_blank' rel='noopener noreferrer' href='https://acast.com/privacy'>acast.com/privacy</a> for more information.</p>]]></itunes:summary>
+		</item>
+		<item>
+			<title>Episode 3: A Couple of Bulbs and a Baked Salmon</title>
+			<itunes:title>Episode 3: A Couple of Bulbs and a Baked Salmon</itunes:title>
+			<pubDate>Tue, 21 Jul 2020 07:19:47 GMT</pubDate>
+			<itunes:duration>52:17</itunes:duration>
+			<enclosure url="https://sphinx.acast.com/no-wrong-answers/episode3-acoupleofbulbsandabakedsalmon/media.mp3" length="75209415" type="audio/mpeg"/>
+			<guid isPermaLink="false">50e1adf6-4ed3-461f-a6d2-a4973b277dfb</guid>
+			<itunes:explicit>true</itunes:explicit>
+			<link>https://shows.acast.com/no-wrong-answers/episodes/episode3-acoupleofbulbsandabakedsalmon</link>
+			<acast:episodeId>50e1adf6-4ed3-461f-a6d2-a4973b277dfb</acast:episodeId>
+			<acast:showId>58639c0c-e4ca-4c22-8097-fc8eabee4bf9</acast:showId>
+			<acast:episodeUrl>episode3-acoupleofbulbsandabakedsalmon</acast:episodeUrl>
+			<acast:settings><![CDATA[FYjHyZbXWHZ7gmX8Pp1rmbKbhgrQiwYShz70Q9/ffXZMTtedvdcRQbP4eiLMjXzCL1unpT4zNch3RsOecbW2wtez8N2orrge8GXxiaUhIhwiywvjnUtAXdT+nvkJxOMCWpXQbspsxwd9Tftk62kxtLwIR6bqN8yHJa5BULt6yDqvQVW38YsX3iS+hPM2AXNW6Ttft8drC8oiuP5tcFrTyC3L6YXBpeuYNY7Jhzsz6XQwy2EiD5/AhE32xlYjKyCW1JSSUJcdJ+1TCd56ZW/82+4dwJUwC8rbmHcuxngff933n2wSJsrpOkopHJGziGlq7CTf7DOCLAYNVVqyeucJIlCHvtSp9qzCzb4Pg4Ci0cs=]]></acast:settings>
+			<itunes:subtitle>In this episode, McCartney and McLennan record 55 minutes of content and only redact 3 of them.</itunes:subtitle>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:season>1</itunes:season>
+			<itunes:episode>3</itunes:episode>
+			<itunes:image href="https://assets.pippa.io/shows/610bd1577480752611971e9e/610bd16c96a6bf001299aacc.jpg"/>
+			<description><![CDATA[In this episode, McCartney and McLennan record 55 minutes of content and only redact 3 of them.</p> <hr><p style='color:grey; font-size:0.75em;'> Hosted on Acast. See <a style='color:grey;' target='_blank' rel='noopener noreferrer' href='https://acast.com/privacy'>acast.com/privacy</a> for more information.</p>]]></description>
+			<itunes:summary><![CDATA[In this episode, McCartney and McLennan record 55 minutes of content and only redact 3 of them.</p> <hr><p style='color:grey; font-size:0.75em;'> Hosted on Acast. See <a style='color:grey;' target='_blank' rel='noopener noreferrer' href='https://acast.com/privacy'>acast.com/privacy</a> for more information.</p>]]></itunes:summary>
+		</item>
+		<item>
+			<title>Episode 2: The Carbonation</title>
+			<itunes:title>Episode 2: The Carbonation</itunes:title>
+			<pubDate>Thu, 13 Feb 2020 23:57:40 GMT</pubDate>
+			<itunes:duration>36:24</itunes:duration>
+			<enclosure url="https://sphinx.acast.com/no-wrong-answers/thecarbonation/media.mp3" length="52362721" type="audio/mpeg"/>
+			<guid isPermaLink="false">d772ad9e-1955-4a2d-9c1f-e0f4ffb31fc7</guid>
+			<itunes:explicit>true</itunes:explicit>
+			<link>https://shows.acast.com/no-wrong-answers/episodes/thecarbonation</link>
+			<acast:episodeId>d772ad9e-1955-4a2d-9c1f-e0f4ffb31fc7</acast:episodeId>
+			<acast:showId>58639c0c-e4ca-4c22-8097-fc8eabee4bf9</acast:showId>
+			<acast:episodeUrl>thecarbonation</acast:episodeUrl>
+			<acast:settings><![CDATA[FYjHyZbXWHZ7gmX8Pp1rmbKbhgrQiwYShz70Q9/ffXZMTtedvdcRQbP4eiLMjXzCKLPjEYLpGj+NMVKa+5C8pL4u/EOj1Vw4h5MMJYp0lCfAC9Os2GAV3gVXRhHKLHaOIxaGjUdh0qVQUOpvraI4rngQhNT3ZJ9N83jViFniW6gxC7965qYk2/0/OeiaGjqQFJaKCQGCa+/Ov+cS2oeYS7Hvzn0DbI2XlN1s1CqJCPi9+WUn1uZhu916Wiwzkbe1cBZWr4/yDrJS8rsPaqNiZZrFmxuRwoTr8SZ9vpPLDfF/Rao1m1rgnBSDZBFoOr2NSi6c3lATVYoiuU2nqDQeasZTBJd9vvqrnsDzWYgc6sw=]]></acast:settings>
+			<itunes:subtitle><![CDATA[It's 29 degrees and stuffy in OWA HQ, The Kates have one sip of canned wine and fail to answer any questions thereafter.]]></itunes:subtitle>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:season>1</itunes:season>
+			<itunes:episode>2</itunes:episode>
+			<itunes:image href="https://assets.pippa.io/shows/610bd1577480752611971e9e/610bd16c96a6bf001299aad3.jpg"/>
+			<description><![CDATA[It's 29 degrees and stuffy in OWA HQ, The Kates have one sip of canned wine and fail to answer any questions thereafter.</p> <hr><p style='color:grey; font-size:0.75em;'> Hosted on Acast. See <a style='color:grey;' target='_blank' rel='noopener noreferrer' href='https://acast.com/privacy'>acast.com/privacy</a> for more information.</p>]]></description>
+			<itunes:summary><![CDATA[It's 29 degrees and stuffy in OWA HQ, The Kates have one sip of canned wine and fail to answer any questions thereafter.</p> <hr><p style='color:grey; font-size:0.75em;'> Hosted on Acast. See <a style='color:grey;' target='_blank' rel='noopener noreferrer' href='https://acast.com/privacy'>acast.com/privacy</a> for more information.</p>]]></itunes:summary>
+		</item>
+		<item>
+			<title>Episode One Co-dependency and canned wine.</title>
+			<itunes:title>Episode One Co-dependency and canned wine.</itunes:title>
+			<pubDate>Sat, 21 Dec 2019 11:21:56 GMT</pubDate>
+			<itunes:duration>46:30</itunes:duration>
+			<enclosure url="https://sphinx.acast.com/no-wrong-answers/episodeoneco-dependencyandcannedwine-/media.mp3" length="44539770" type="audio/mpeg"/>
+			<guid isPermaLink="false">045866b9-1231-46d6-8d52-21821c40dac5</guid>
+			<itunes:explicit>true</itunes:explicit>
+			<link>https://shows.acast.com/no-wrong-answers/episodes/episodeoneco-dependencyandcannedwine-</link>
+			<acast:episodeId>045866b9-1231-46d6-8d52-21821c40dac5</acast:episodeId>
+			<acast:showId>58639c0c-e4ca-4c22-8097-fc8eabee4bf9</acast:showId>
+			<acast:episodeUrl>episodeoneco-dependencyandcannedwine-</acast:episodeUrl>
+			<acast:settings><![CDATA[FYjHyZbXWHZ7gmX8Pp1rmbKbhgrQiwYShz70Q9/ffXZMTtedvdcRQbP4eiLMjXzCKLPjEYLpGj+NMVKa+5C8pL4u/EOj1Vw4h5MMJYp0lCe4RS7fv0jkZpHkUxeE73k80SrHsdQvVr/fRBrTWhSnF1VyS3aaPImsPMO7/9nxRY+xQf2yQaMWnYkmMjy3r94Eu/A05Ep0nwVzP6MgHqDgxFrPrRQoZpBR1MXprMvbF6yrq+M7viu8OVXixAbijPCsPCktdN6+Mp4S5/64vqi7MFnk9a5X0s/+vImUkNVJaXWSJO8aBvXITZSNDpgoj99AwhT4wJhC5drwYxxJDjsjf2Q45GbKM/m3iR3WCzTnUiA=]]></acast:settings>
+			<itunes:subtitle><![CDATA[In this first of one episode The Kates answer listener questions about Spain, eggplant and finally, about lesbian.&nbsp;]]></itunes:subtitle>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:season>1</itunes:season>
+			<itunes:episode>1</itunes:episode>
+			<itunes:image href="https://assets.pippa.io/shows/610bd1577480752611971e9e/610bd16c96a6bf001299aada.jpg"/>
+			<description><![CDATA[In this first of one episode The Kates answer listener questions about Spain, eggplant and finally, about lesbian.&nbsp;</p> <hr><p style='color:grey; font-size:0.75em;'> Hosted on Acast. See <a style='color:grey;' target='_blank' rel='noopener noreferrer' href='https://acast.com/privacy'>acast.com/privacy</a> for more information.</p>]]></description>
+			<itunes:summary><![CDATA[In this first of one episode The Kates answer listener questions about Spain, eggplant and finally, about lesbian.&nbsp;</p> <hr><p style='color:grey; font-size:0.75em;'> Hosted on Acast. See <a style='color:grey;' target='_blank' rel='noopener noreferrer' href='https://acast.com/privacy'>acast.com/privacy</a> for more information.</p>]]></itunes:summary>
+		</item>
+    	<itunes:category text="Comedy"/>
+    </channel>
+</rss>
