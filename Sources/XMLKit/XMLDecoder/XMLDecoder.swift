@@ -191,16 +191,36 @@ class _XMLDecoder: Decoder {
   /// - Throws: A `DecodingError.dataCorrupted` error if the element's text is
   ///   missing or cannot be converted to the specified type.
   func decode<T: LosslessStringConvertible>(_ node: XMLNode, as type: T.Type, for key: some CodingKey) throws -> T {
+    guard let value = try decodeIfPresent(node, as: type, for: key) else {
+      throw DecodingError.dataCorrupted(.init(
+        codingPath: codingPath,
+        debugDescription: "Failed to decode \(type) value from key: \(key.stringValue)"
+      ))
+    }
+    return value
+  }
+
+  /// Decodes an `XMLNode` into an optional `LosslessStringConvertible` type.
+  ///
+  /// - Parameters:
+  ///   - element: The `XMLNode` to decode.
+  ///   - type: The type to decode the element as. Must conform to
+  ///     `LosslessStringConvertible`.
+  ///   - key: The `CodingKey` identifying the element to decode.
+  /// - Returns: An optional decoded value of the specified type. If the value cannot be converted it returns nil.
+  /// - Throws: A `DecodingError.dataCorrupted` error if the element's text is
+  ///   missing.
+  func decodeIfPresent<T: LosslessStringConvertible>(_ node: XMLNode, as type: T.Type, for key: some CodingKey) throws -> T? {
     guard
       let child = node.child(for: key.stringValue),
-      let text = child.text,
-      let value = T(text)
+      let text = child.text
     else {
       throw DecodingError.dataCorrupted(.init(
         codingPath: codingPath,
         debugDescription: "Failed to decode \(type) value from key: \(key.stringValue)"
       ))
     }
+    let value = T(text)
     return value
   }
 }
