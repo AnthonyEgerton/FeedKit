@@ -101,6 +101,7 @@ let package = Package(
         .process("Resources/Feeds/https-feeds-acast-com-public-shows-7894440f-2fdd-4df7-99d8-031def936196.feed"),
         .process("Resources/Feeds/https-feeds-acast-com-public-shows-burnoutadifferentkindofgapyear.feed"),
         .process("Resources/Feeds/https-feeds-acast-com-public-shows-no-wrong-answers.feed"),
+        .process("Resources/Feeds/https-feeds-blubrry-com-feeds-raywenderlich-xml.feed"),
         .process("Resources/Feeds/https-feeds-buzzsprout-com-276133-rss.feed"),
         .process("Resources/Feeds/https-feeds-buzzsprout-com-1411126-rss.feed"),
         .process("Resources/Feeds/https-feeds-buzzsprout-com-1501960-rss.feed"),

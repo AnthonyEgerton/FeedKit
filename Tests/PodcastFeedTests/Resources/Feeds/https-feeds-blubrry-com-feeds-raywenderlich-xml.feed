@@ -1,0 +1,1829 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="https://feeds.blubrry.com/assets/rssfeedstyle.xsl"?>
+<rss xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"  version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+  <channel>
+	<itunes:new-feed-url>https://feeds.blubrry.com/feeds/raywenderlich.xml</itunes:new-feed-url>
+	<rawvoice:subscribe feed="https://feeds.blubrry.com/feeds/raywenderlich.xml"  android="https://subscribeonandroid.com/feeds.blubrry.com/feeds/raywenderlich.xml"  email="https://subscribebyemail.com/feeds.blubrry.com/feeds/raywenderlich.xml"  google="https://www.google.com/podcasts?feed=aHR0cHM6Ly93d3cua29kZWNvLmNvbS9mZWVkL3BvZGNhc3Q"  spotify="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi" ></rawvoice:subscribe>
+    <atom:link href="https://feeds.blubrry.com/feeds/raywenderlich.xml" rel="self" type="application/rss+xml" />
+    <title>The Kodeco Podcast: For App Developers and Gamers</title>
+    <link>https://www.kodeco.com</link>
+    <link rel="self" href="https://feeds.blubrry.com/feeds/raywenderlich.xml" xmlns="http://www.w3.org/2005/Atom">https://www.kodeco.com</link>
+    <description>Join Dru and Susannah as they discuss every aspect of mobile app development with our amazing and inspiring guests. Season 1 of the Kodeco Podcast brings back the tech but with a nice mixture on the softer skills. Our goal is to help you learn something new each episode and level up your career!&lt;br /&gt;</description>
+    <itunes:type>episodic</itunes:type>
+    <itunes:author>Kodeco</itunes:author>
+    <itunes:summary>Join Dru and Susannah as they discuss every aspect of mobile app development with our amazing and inspiring guests. Season 1 of the Kodeco Podcast brings back the tech but with a nice mixture on the softer skills. Our goal is to help you learn something new each episode and level up your career!</itunes:summary>
+    <podcast:medium>podcast</podcast:medium>
+    <language>en-us</language>
+    <copyright>Copyright 2025 The Kodeco Podcast: For App Developers and Gamers</copyright>
+    <podcast:license>Copyright 2025 The Kodeco Podcast: For App Developers and Gamers</podcast:license>
+    <itunes:owner>
+      <itunes:name>Kodeco</itunes:name>
+    </itunes:owner>
+    <itunes:image href="https://assets.blubrry.com/coverart/orig/23455-1666621376.jpg" />
+    <image>
+      <link>https://www.kodeco.com</link>
+      <url>https://assets.blubrry.com/coverart/orig/23455-1666621376.jpg</url>
+      <title>The Kodeco Podcast: For App Developers and Gamers</title>
+      <description>Learn Mobile App Development</description>
+    </image>
+    <itunes:category text="News">
+      <itunes:category text="Tech News" />
+    </itunes:category>
+    <generator>Blubrry Podcasting: https://www.blubrry.com/</generator>
+    <itunes:explicit>false</itunes:explicit>
+    <docs>http://blogs.law.harvard.edu/tech/rss</docs>
+    <podcast:podping usesPodping="true" />
+    <podcast:guid>dc496033-f5f3-5ae9-97b4-8e6f33a89276</podcast:guid>
+    <lastBuildDate>Thu, 15 May 2025 06:00:31 -0400</lastBuildDate>
+    <pubDate>Thu, 15 May 2025 06:00:31 -0400</pubDate>
+    <item>
+      <title>Mastering Multiplatform:  Flutter vs KMP</title>
+      <link>https://blubrry.com/raywenderlich/145389708/mastering-multiplatform-flutter-vs-kmp/</link>
+      <guid>https://www.kodeco.com/?p=324890</guid>
+      <dc:creator>Kodeco</dc:creator>
+      <pubDate>Thu, 15 May 2025 06:00:31 -0400</pubDate>
+      <description><![CDATA[<p></p>
+<p>If you’ve ever wondered how to choose between Flutter and Kotlin Multiplatform—or what it’s like to use both in real-world production apps—this special double-length episode is your definitive guide. Google Developer Experts Roman Jaquez and Kevin Moore join us to unpack the realities of cross-platform mobile development. From cutting-edge healthcare apps to Bluetooth integrations and developer best practices, Roman and Kevin share deep insights, honest comparisons, and tips for mastering multi-platform dev in 2025.
+</p>
+
+<p>[<a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">Subscribe in Apple Podcasts</a>] [<a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Listen in Spotify</a>] [<a href="https://www.raywenderlich.com/feed/podcast">RSS Feed</a>]</p>
+<p>Interested in sponsoring a podcast episode? Check out our <a href="https://offers.kodeco.com/advertise-with-kodeco">Advertise With Kodeco</a> page to find out how!</p>
+Show Notes
+<p>Join Jenn and Dru for a deep dive into the world of cross-platform development with two expert guests: Roman Jaquez and Kevin Moore. From architecture to animations, this episode explores the strengths, trade-offs, and future of Flutter and Kotlin Multiplatform (KMP). The conversation also covers practical advice for testing, performance, state management, and how to future-proof your skills as a mobile developer.</p>
+<p>Highlights from this episode:</p>
+<ul>
+<li>How Flutter and Kotlin Multiplatform (KMP) compare in real-world app development—including where each shines.</li>
+<li>Roman’s journey bringing Flutter into a large healthcare organization and the productivity gains that followed.</li>
+<li>Kevin’s experience building cross-platform apps with Flutter and integrating native Bluetooth code through plugins.</li>
+<li>Best practices for managing app architecture, UI consistency, and platform-specific code in Flutter and KMP.</li>
+<li>State management options like Provider, Riverpod, and Bloc—when to use them and what to watch out for.</li>
+<li>Tools and techniques for performance optimization, testing, and debugging across platforms.</li>
+<li>Roman and Kevin’s thoughts on the future of mobile development—from hot reload to AI-driven coding tools.</li>
+</ul>
+Mentioned in This Episode
+<ul>
+<li>Kevin’s New Book: <a href="https://www.kodeco.com/books/kotlin-multiplatform-by-tutorials">Kotlin Multiplatform by Tutorials</a> – A Book about Kotlin Multiplatform.</li>
+<li>Kevin’s Book <a href="https://a.co/d/8bCT64c">Mastering Flutter: Learn to develop Flutter apps for iOS, Android, desktop and web</a>.</li>
+<li><a href="https://flutter.dev">Flutter</a> — Google’s UI toolkit for building natively compiled apps from a single codebase.</li>
+<li><a href="https://kotlinlang.org/lp/multiplatform/">Kotlin Multiplatform</a> — JetBrains’ solution for sharing code across mobile, web, and more.</li>
+<li><a href="https://pub.dev/">pub.dev</a> — Find Flutter plugins and packages.</li>
+<li><a href="https://rive.app/">Rive</a> — A powerful tool for designing and integrating interactive animations in Flutter apps.</li>
+<li><a href="https://firebase.google.com/docs/test-lab">Firebase Test Lab</a> — Run automated tests across a range of devices in the cloud.</li>
+<li><a href="https://fluttertap.com/">FlutterTap Newsletter</a> – See all the latest news about Flutter and Dart.</li>
+<li><a href="https://codewithandrea.com/">Code with Andrea Newsletter</a> – Learn Dart, Flutter and Firebase.</li>
+<li><a href="https://widgettricks.substack.com/">Widget Tricks Newsletter – A Flutter newsletter to share tips and tricks.</a></li>
+</ul>
+Contact Kevin, Roman &amp; the Hosts
+<ul>
+<li>Find Kevin on <a href="https://www.linkedin.com/in/kevin-d-moore/">LinkedIn</a>, <a href="https://bsky.app/profile/kevindavmoore.bsky.social">Bluesky</a> and <a href="https://x.com/kevindavmoore">X</a>.</li>
+<li>Find Roman everywhere:
+<ul>
+<li><a href="https://www.linkedin.com/in/roman-jaquez-8941a424/">LinkedIn</a></li>
+<li><a href="https://x.com/drcoderz">X</a></li>
+<li><a href="https://bsky.app/profile/romanjaquez.bsky.social">BlueSky</a></li>
+<li><a href="https://www.youtube.com/@romanjustcodes">YouTube</a></li>
+</ul>
+</li><li>Jenn on <a href="https://www.linkedin.com/in/jenndotcodes/">LinkedIn</a></li>
+<li>Dru on <a href="https://iosdev.space/@lordandrei">Mastodon</a>.</li>
+<li><a href="mailto:podcast@teamkodeco.com">Email the Podcast Team</a>.</li>
+</ul>
+Follow Kodeco
+<ul>
+<li><a href="https://www.linkedin.com/company/kodecodev/">Kodeco</a> on LinkedIn</li>
+<li><a href="https://x.com/kodecodev">Kodeco</a> on X/Twitter</li>
+<li><a href="https://www.facebook.com/KodecoDevelopers">Kodeco</a> on Facebook</li>
+</ul>
+Where to Go From Here?
+<p>We hope you enjoyed this episode of our podcast. Be sure to <a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">subscribe in Apple Podcasts</a> or <a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Spotify</a> to get notified when the next episode comes out.</p>
+<p>Hoping to learn more about a particular aspect of mobile development or life and work as a dev? Please write in and tell us and we’ll do our best to make that happen! Write in too if you yourself would like to be a guest or your have a particular guest request and we’ll see what we can do. Drop a comment here, or email us anytime at <a href="mailto:podcast@teamkodeco.com">podcast@teamkodeco.com</a>.</p>
+<p>The post <a href="https://www.kodeco.com/324890/multiplatform-v2-s3-e5">Kodeco Podcast: Mastering Multiplatform:  Flutter vs KMP – Podcast V2, S3 E5</a> appeared first on <a href="https://www.kodeco.com">Ray Wenderlich</a>.</p>]]></description>
+      <content:encoded><![CDATA[<p></p>
+<p>If you’ve ever wondered how to choose between Flutter and Kotlin Multiplatform—or what it’s like to use both in real-world production apps—this special double-length episode is your definitive guide. Google Developer Experts Roman Jaquez and Kevin Moore join us to unpack the realities of cross-platform mobile development. From cutting-edge healthcare apps to Bluetooth integrations and developer best practices, Roman and Kevin share deep insights, honest comparisons, and tips for mastering multi-platform dev in 2025.<br />
+</p>
+
+<p>[<a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">Subscribe in Apple Podcasts</a>] [<a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Listen in Spotify</a>] [<a href="https://www.raywenderlich.com/feed/podcast">RSS Feed</a>]</p>
+<p>Interested in sponsoring a podcast episode? Check out our <a href="https://offers.kodeco.com/advertise-with-kodeco">Advertise With Kodeco</a> page to find out how!</p>
+Show Notes
+<p>Join Jenn and Dru for a deep dive into the world of cross-platform development with two expert guests: Roman Jaquez and Kevin Moore. From architecture to animations, this episode explores the strengths, trade-offs, and future of Flutter and Kotlin Multiplatform (KMP). The conversation also covers practical advice for testing, performance, state management, and how to future-proof your skills as a mobile developer.</p>
+<p>Highlights from this episode:</p>
+<ul>
+<li>How Flutter and Kotlin Multiplatform (KMP) compare in real-world app development—including where each shines.</li>
+<li>Roman’s journey bringing Flutter into a large healthcare organization and the productivity gains that followed.</li>
+<li>Kevin’s experience building cross-platform apps with Flutter and integrating native Bluetooth code through plugins.</li>
+<li>Best practices for managing app architecture, UI consistency, and platform-specific code in Flutter and KMP.</li>
+<li>State management options like Provider, Riverpod, and Bloc—when to use them and what to watch out for.</li>
+<li>Tools and techniques for performance optimization, testing, and debugging across platforms.</li>
+<li>Roman and Kevin’s thoughts on the future of mobile development—from hot reload to AI-driven coding tools.</li>
+</ul>
+Mentioned in This Episode
+<ul>
+<li>Kevin’s New Book: <a href="https://www.kodeco.com/books/kotlin-multiplatform-by-tutorials">Kotlin Multiplatform by Tutorials</a> – A Book about Kotlin Multiplatform.</li>
+<li>Kevin’s Book <a href="https://a.co/d/8bCT64c">Mastering Flutter: Learn to develop Flutter apps for iOS, Android, desktop and web</a>.</li>
+<li><a href="https://flutter.dev">Flutter</a> — Google’s UI toolkit for building natively compiled apps from a single codebase.</li>
+<li><a href="https://kotlinlang.org/lp/multiplatform/">Kotlin Multiplatform</a> — JetBrains’ solution for sharing code across mobile, web, and more.</li>
+<li><a href="https://pub.dev/">pub.dev</a> — Find Flutter plugins and packages.</li>
+<li><a href="https://rive.app/">Rive</a> — A powerful tool for designing and integrating interactive animations in Flutter apps.</li>
+<li><a href="https://firebase.google.com/docs/test-lab">Firebase Test Lab</a> — Run automated tests across a range of devices in the cloud.</li>
+<li><a href="https://fluttertap.com/">FlutterTap Newsletter</a> – See all the latest news about Flutter and Dart.</li>
+<li><a href="https://codewithandrea.com/">Code with Andrea Newsletter</a> – Learn Dart, Flutter and Firebase.</li>
+<li><a href="https://widgettricks.substack.com/">Widget Tricks Newsletter – A Flutter newsletter to share tips and tricks.</a></li>
+</ul>
+Contact Kevin, Roman &amp; the Hosts
+<ul>
+<li>Find Kevin on <a href="https://www.linkedin.com/in/kevin-d-moore/">LinkedIn</a>, <a href="https://bsky.app/profile/kevindavmoore.bsky.social">Bluesky</a> and <a href="https://x.com/kevindavmoore">X</a>.</li>
+<li>Find Roman everywhere:
+<ul>
+<li><a href="https://www.linkedin.com/in/roman-jaquez-8941a424/">LinkedIn</a></li>
+<li><a href="https://x.com/drcoderz">X</a></li>
+<li><a href="https://bsky.app/profile/romanjaquez.bsky.social">BlueSky</a></li>
+<li><a href="https://www.youtube.com/@romanjustcodes">YouTube</a></li>
+</ul>
+</li><li>Jenn on <a href="https://www.linkedin.com/in/jenndotcodes/">LinkedIn</a></li>
+<li>Dru on <a href="https://iosdev.space/@lordandrei">Mastodon</a>.</li>
+<li><a href="mailto:podcast@teamkodeco.com">Email the Podcast Team</a>.</li>
+</ul>
+Follow Kodeco
+<ul>
+<li><a href="https://www.linkedin.com/company/kodecodev/">Kodeco</a> on LinkedIn</li>
+<li><a href="https://x.com/kodecodev">Kodeco</a> on X/Twitter</li>
+<li><a href="https://www.facebook.com/KodecoDevelopers">Kodeco</a> on Facebook</li>
+</ul>
+Where to Go From Here?
+<p>We hope you enjoyed this episode of our podcast. Be sure to <a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">subscribe in Apple Podcasts</a> or <a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Spotify</a> to get notified when the next episode comes out.</p>
+<p>Hoping to learn more about a particular aspect of mobile development or life and work as a dev? Please write in and tell us and we’ll do our best to make that happen! Write in too if you yourself would like to be a guest or your have a particular guest request and we’ll see what we can do. Drop a comment here, or email us anytime at <a href="mailto:podcast@teamkodeco.com">podcast@teamkodeco.com</a>.</p>
+<p>The post <a href="https://www.kodeco.com/324890/multiplatform-v2-s3-e5">Kodeco Podcast: Mastering Multiplatform:  Flutter vs KMP – Podcast V2, S3 E5</a> appeared first on <a href="https://www.kodeco.com">Ray Wenderlich</a>.</p>]]></content:encoded>
+      <enclosure url="https://media.blubrry.com/raywenderlich/media.blubrry.com/raywenderlich/content.blubrry.com/raywenderlich/S03E05-Mobile_Multi-Platform_mixdown.mp3" length="50435446" type="audio/mpeg" />
+      <itunes:duration>1:24:01</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Kodeco</itunes:author>
+      <itunes:subtitle> If you’ve ever wondered how to choose between Flutter and Kotlin Multiplatform—or what it’s like to use both in real-world production apps—this special double-length episode is your definitive guide. Google Developer Experts Roman Jaquez and Kevin Moo...</itunes:subtitle>
+      <itunes:summary>
+If you’ve ever wondered how to choose between Flutter and Kotlin Multiplatform—or what it’s like to use both in real-world production apps—this special double-length episode is your definitive guide. Google Developer Experts Roman Jaquez and Kevin Moore join us to unpack the realities of cross-platform mobile development. From cutting-edge healthcare apps to Bluetooth integrations and developer best practices, Roman and Kevin share deep insights, honest comparisons, and tips for mastering multi-platform dev in 2025.
+
+[Subscribe in Apple Podcasts] [Listen in Spotify] [RSS Feed]
+Interested in sponsoring a podcast episode? Check out our Advertise With Kodeco page to find out how!
+Show Notes
+Join Jenn and Dru for a deep dive into the world of cross-platform development with two expert guests: Roman Jaquez and Kevin Moore. From architecture to animations, this episode explores the strengths, trade-offs, and future of Flutter and Kotlin Multiplatform (KMP). The conversation also covers practical advice for testing, performance, state management, and how to future-proof your skills as a mobile developer.
+Highlights from this episode:
+
+* How Flutter and Kotlin Multiplatform (KMP) compare in real-world app development—including where each shines.
+* Roman’s journey bringing Flutter into a large healthcare organization and the productivity gains that followed.
+* Kevin’s experience building cross-platform apps with Flutter and integrating native Bluetooth code through plugins.
+* Best practices for managing app architecture, UI consistency, and platform-specific code in Flutter and KMP.
+* State management options like Provider, Riverpod, and Bloc—when to use them and what to watch out for.
+* Tools and techniques for performance optimization, testing, and debugging across platforms.
+* Roman and Kevin’s thoughts on the future of mobile development—from hot reload to AI-driven coding tools.
+
+Mentioned in This Episode
+
+* Kevin’s New Book: Kotlin Multiplatform by Tutorials – A Book about Kotlin Multiplatform.
+* Kevin’s Book Mastering Flutter: Learn to develop Flutter apps for iOS, Android, desktop and web.
+* Flutter — Google’s UI toolkit for building natively compiled apps from a single codebase.
+* Kotlin Multiplatform — JetBrains’ solution for sharing code across mobile, web, and more.
+* pub.dev — Find Flutter plugins and packages.
+* Rive — A powerful tool for designing and integrating interactive animations in Flutter apps.
+* Firebase Test Lab — Run automated tests across a range of devices in the cloud.
+* FlutterTap Newsletter – See all the latest news about Flutter and Dart.
+* Code with Andrea Newsletter – Learn Dart, Flutter and Firebase.
+* Widget Tricks Newsletter – A Flutter newsletter to share tips and tricks.
+
+Contact Kevin, Roman &amp; the Hosts
+
+* Find Kevin on LinkedIn, Bluesky and X.</itunes:summary>
+    </item>
+    <item>
+      <title>Getting Started with Kotlin Symbol Processing</title>
+      <link>https://blubrry.com/raywenderlich/145278040/getting-started-with-kotlin-symbol-processing/</link>
+      <guid>https://www.kodeco.com/?p=324872</guid>
+      <dc:creator>Kodeco</dc:creator>
+      <pubDate>Thu, 08 May 2025 05:00:09 -0400</pubDate>
+      <description><![CDATA[<p></p>
+<p>If you’ve ever grumbled at boilerplate code or watched your Kotlin build crawl, this episode is your shortcut to sanity. Android engineer and Kodeco veteran Dean Djermanović joins us to break down Kotlin Symbol Processing (KSP) — a powerful tool for clean code and fast builds. Whether you’re new to KSP or curious how it stacks up against kapt, Dean brings real-world insights, practical tips, and an inspiring journey from coder to conference speaker. Tune in to learn why KSP might just be your new favorite dev tool.
+</p>
+
+<p>[<a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">Subscribe in Apple Podcasts</a>] [<a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Listen in Spotify</a>] [<a href="https://www.raywenderlich.com/feed/podcast">RSS Feed</a>]</p>
+<p>Interested in sponsoring a podcast episode? Check out our <a href="https://offers.kodeco.com/advertise-with-kodeco">Advertise With Kodeco</a> page to find out how!</p>
+Show Notes
+<p>Join Jenn and Dru as they chat with Android engineer and Kodeco contributor Dean Djermanović about Kotlin Symbol Processing (KSP). Whether you’re curious about speeding up your Kotlin builds or tired of repetitive boilerplate, KSP might be the tool you didn’t know you needed. Dean walks us through how it works, when to use it, and how he’s applied it to real-world projects.</p>
+<p>Highlights from this episode:</p>
+<ul>
+<li>What Kotlin Symbol Processing (KSP) is and how it helps Kotlin developers generate code more efficiently.</li>
+<li>The differences between KSP and kapt—and why KSP is now the preferred approach.</li>
+<li>A step-by-step walkthrough of building a simple KSP processor.</li>
+<li>How Dean used KSP in production to automate mapper class generation and reduce manual updates.</li>
+<li>Tips for learning KSP, avoiding common pitfalls, and integrating it smoothly into your projects.</li>
+</ul>
+Mentioned in This Episode
+<ul>
+<li><a href="https://www.kodeco.com/33148161-write-a-symbol-processor-with-kotlin-symbol-processing">Kodeco’s Kotlin Symbol Processing Tutorial</a> — Learn how to get rid of the boilerplate code within your app by using Kotlin Symbol Processor (KSP) to generate a class for creating Fragments.</li>
+<li><a href="https://www.droidcon.com">DroidCon</a> — Conferences where Dean has presented KSP use cases in real-world apps.</li>
+<li><a href="https://slack.kotlinlang.org">Kotlin Slack</a> — Look for the #ksp channel to connect with the KSP team and other devs using it.</li>
+<li>Fuel your brain and body with <a href="https://www.thekitchn.com/eggs-in-a-basket-recipe-23198166">Eggs in a Basket</a>.
+</li></ul>
+Contact Dean and the Hosts
+<ul>
+<li>Find Dean on <a href="https://www.linkedin.com/in/deandjermanovic/">LinkedIn</a> and <a href="https://bsky.app/profile/dean995.bsky.social">Bluesky</a>.</li>
+<li>Jenn on <a href="https://www.linkedin.com/in/jenndotcodes/">LinkedIn</a></li>
+<li>Dru on <a href="https://iosdev.space/@lordandrei">Mastodon</a>.</li>
+<li><a href="mailto:podcast@teamkodeco.com">Email the Podcast Team</a>.</li>
+</ul>
+Follow Kodeco
+<ul>
+<li><a href="https://www.linkedin.com/company/kodecodev/">Kodeco</a> on LinkedIn</li>
+<li><a href="https://x.com/kodecodev">Kodeco</a> on X/Twitter</li>
+<li><a href="https://www.facebook.com/KodecoDevelopers">Kodeco</a> on Facebook</li>
+</ul>
+Where to Go From Here?
+<p>We hope you enjoyed this episode of our podcast. Be sure to <a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">subscribe in Apple Podcasts</a> or <a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Spotify</a> to get notified when the next episode comes out.</p>
+<p>Hoping to learn more about a particular aspect of mobile development or life and work as a dev? Please write in and tell us and we’ll do our best to make that happen! Write in too if you yourself would like to be a guest or your have a particular guest request and we’ll see what we can do. Drop a comment here, or email us anytime at <a href="mailto:podcast@teamkodeco.com">podcast@teamkodeco.com</a>.</p>
+<p>The post <a href="https://www.kodeco.com/324872/ksp-v2-s3-e4">Kodeco Podcast: Kotlin Symbol Processing – Podcast V2, S3 E4</a> appeared first on <a href="https://www.kodeco.com">Ray Wenderlich</a>.</p>]]></description>
+      <content:encoded><![CDATA[<p></p>
+<p>If you’ve ever grumbled at boilerplate code or watched your Kotlin build crawl, this episode is your shortcut to sanity. Android engineer and Kodeco veteran Dean Djermanović joins us to break down Kotlin Symbol Processing (KSP) — a powerful tool for clean code and fast builds. Whether you’re new to KSP or curious how it stacks up against kapt, Dean brings real-world insights, practical tips, and an inspiring journey from coder to conference speaker. Tune in to learn why KSP might just be your new favorite dev tool.<br />
+</p>
+
+<p>[<a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">Subscribe in Apple Podcasts</a>] [<a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Listen in Spotify</a>] [<a href="https://www.raywenderlich.com/feed/podcast">RSS Feed</a>]</p>
+<p>Interested in sponsoring a podcast episode? Check out our <a href="https://offers.kodeco.com/advertise-with-kodeco">Advertise With Kodeco</a> page to find out how!</p>
+Show Notes
+<p>Join Jenn and Dru as they chat with Android engineer and Kodeco contributor Dean Djermanović about Kotlin Symbol Processing (KSP). Whether you’re curious about speeding up your Kotlin builds or tired of repetitive boilerplate, KSP might be the tool you didn’t know you needed. Dean walks us through how it works, when to use it, and how he’s applied it to real-world projects.</p>
+<p>Highlights from this episode:</p>
+<ul>
+<li>What Kotlin Symbol Processing (KSP) is and how it helps Kotlin developers generate code more efficiently.</li>
+<li>The differences between KSP and kapt—and why KSP is now the preferred approach.</li>
+<li>A step-by-step walkthrough of building a simple KSP processor.</li>
+<li>How Dean used KSP in production to automate mapper class generation and reduce manual updates.</li>
+<li>Tips for learning KSP, avoiding common pitfalls, and integrating it smoothly into your projects.</li>
+</ul>
+Mentioned in This Episode
+<ul>
+<li><a href="https://www.kodeco.com/33148161-write-a-symbol-processor-with-kotlin-symbol-processing">Kodeco’s Kotlin Symbol Processing Tutorial</a> — Learn how to get rid of the boilerplate code within your app by using Kotlin Symbol Processor (KSP) to generate a class for creating Fragments.</li>
+<li><a href="https://www.droidcon.com">DroidCon</a> — Conferences where Dean has presented KSP use cases in real-world apps.</li>
+<li><a href="https://slack.kotlinlang.org">Kotlin Slack</a> — Look for the #ksp channel to connect with the KSP team and other devs using it.</li>
+<li>Fuel your brain and body with <a href="https://www.thekitchn.com/eggs-in-a-basket-recipe-23198166">Eggs in a Basket</a>.
+</li></ul>
+Contact Dean and the Hosts
+<ul>
+<li>Find Dean on <a href="https://www.linkedin.com/in/deandjermanovic/">LinkedIn</a> and <a href="https://bsky.app/profile/dean995.bsky.social">Bluesky</a>.</li>
+<li>Jenn on <a href="https://www.linkedin.com/in/jenndotcodes/">LinkedIn</a></li>
+<li>Dru on <a href="https://iosdev.space/@lordandrei">Mastodon</a>.</li>
+<li><a href="mailto:podcast@teamkodeco.com">Email the Podcast Team</a>.</li>
+</ul>
+Follow Kodeco
+<ul>
+<li><a href="https://www.linkedin.com/company/kodecodev/">Kodeco</a> on LinkedIn</li>
+<li><a href="https://x.com/kodecodev">Kodeco</a> on X/Twitter</li>
+<li><a href="https://www.facebook.com/KodecoDevelopers">Kodeco</a> on Facebook</li>
+</ul>
+Where to Go From Here?
+<p>We hope you enjoyed this episode of our podcast. Be sure to <a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">subscribe in Apple Podcasts</a> or <a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Spotify</a> to get notified when the next episode comes out.</p>
+<p>Hoping to learn more about a particular aspect of mobile development or life and work as a dev? Please write in and tell us and we’ll do our best to make that happen! Write in too if you yourself would like to be a guest or your have a particular guest request and we’ll see what we can do. Drop a comment here, or email us anytime at <a href="mailto:podcast@teamkodeco.com">podcast@teamkodeco.com</a>.</p>
+<p>The post <a href="https://www.kodeco.com/324872/ksp-v2-s3-e4">Kodeco Podcast: Kotlin Symbol Processing – Podcast V2, S3 E4</a> appeared first on <a href="https://www.kodeco.com">Ray Wenderlich</a>.</p>]]></content:encoded>
+      <enclosure url="https://media.blubrry.com/raywenderlich/media.blubrry.com/raywenderlich/content.blubrry.com/raywenderlich/S3E04-KSP.mp3" length="25071406" type="audio/mpeg" />
+      <itunes:duration>0:41:45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Kodeco</itunes:author>
+      <itunes:subtitle> If you’ve ever grumbled at boilerplate code or watched your Kotlin build crawl, this episode is your shortcut to sanity. Android engineer and Kodeco veteran Dean Djermanović joins us to break down Kotlin Symbol Processing (KSP) — a powerful tool for c...</itunes:subtitle>
+      <itunes:summary>
+If you’ve ever grumbled at boilerplate code or watched your Kotlin build crawl, this episode is your shortcut to sanity. Android engineer and Kodeco veteran Dean Djermanović joins us to break down Kotlin Symbol Processing (KSP) — a powerful tool for clean code and fast builds. Whether you’re new to KSP or curious how it stacks up against kapt, Dean brings real-world insights, practical tips, and an inspiring journey from coder to conference speaker. Tune in to learn why KSP might just be your new favorite dev tool.
+
+[Subscribe in Apple Podcasts] [Listen in Spotify] [RSS Feed]
+Interested in sponsoring a podcast episode? Check out our Advertise With Kodeco page to find out how!
+Show Notes
+Join Jenn and Dru as they chat with Android engineer and Kodeco contributor Dean Djermanović about Kotlin Symbol Processing (KSP). Whether you’re curious about speeding up your Kotlin builds or tired of repetitive boilerplate, KSP might be the tool you didn’t know you needed. Dean walks us through how it works, when to use it, and how he’s applied it to real-world projects.
+Highlights from this episode:
+
+* What Kotlin Symbol Processing (KSP) is and how it helps Kotlin developers generate code more efficiently.
+* The differences between KSP and kapt—and why KSP is now the preferred approach.
+* A step-by-step walkthrough of building a simple KSP processor.
+* How Dean used KSP in production to automate mapper class generation and reduce manual updates.
+* Tips for learning KSP, avoiding common pitfalls, and integrating it smoothly into your projects.
+
+Mentioned in This Episode
+
+* Kodeco’s Kotlin Symbol Processing Tutorial — Learn how to get rid of the boilerplate code within your app by using Kotlin Symbol Processor (KSP) to generate a class for creating Fragments.
+* DroidCon — Conferences where Dean has presented KSP use cases in real-world apps.
+* Kotlin Slack — Look for the #ksp channel to connect with the KSP team and other devs using it.
+* Fuel your brain and body with Eggs in a Basket.
+
+Contact Dean and the Hosts
+
+* Find Dean on LinkedIn and Bluesky.
+* Jenn on LinkedIn
+* Dru on Mastodon.
+* Email the Podcast Team.
+
+Follow Kodeco
+
+* Kodeco on LinkedIn
+* Kodeco on X/Twitter
+* Kodeco on Facebook
+
+Where to Go From Here?
+We hope you enjoyed this episode of our podcast. Be sure to subscribe in Apple Podcasts or Spotify to get notified when the next episode comes out.
+Hoping to learn more about a particular aspect of mobile development or life and work as a dev? Please write in and tell us and we’ll do our best to make that happen! Write in too if you yourself would like to be a guest or your have a particular guest...</itunes:summary>
+    </item>
+    <item>
+      <title>All the Conferences</title>
+      <link>https://blubrry.com/raywenderlich/144869663/all-the-conferences/</link>
+      <guid>https://www.kodeco.com/?p=324844</guid>
+      <dc:creator>Kodeco</dc:creator>
+      <pubDate>Thu, 24 Apr 2025 06:00:23 -0400</pubDate>
+      <description><![CDATA[<p></p>
+<p>Thank you for your patience as extraordinary life events turned our schedule topsy turvy. Here, at last, is our All the Conferences episode, featuring iOS community luminaries Mikalea Caron and Matt Heaney. Whether you’re a seasoned speaker or just conference-curious, this episode is packed with insights on how to choose the right events, travel smart, and even lower your costs—sometimes all the way down to zero!
+</p>
+
+<p>[<a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">Subscribe in Apple Podcasts</a>] [<a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Listen in Spotify</a>] [<a href="https://www.raywenderlich.com/feed/podcast">RSS Feed</a>]</p>
+<p>Interested in sponsoring a podcast episode? Check out our <a href="https://offers.kodeco.com/advertise-with-kodeco">Advertise With Kodeco</a> page to find out how!</p>
+Show Notes
+<p>Join Suz and Dru as they sit down with indie iOS developer Mikaela Caron and Atomic’s new mobile engineering manager Matt Heaney. These two are not only passionate conference attendees—they’re frequent speakers, community leaders, and strong advocates for developer connection and growth. From how to break into speaking, to choosing your first conference, to eating your way through the Swift world tour, there’s something here for every dev.</p>
+<p>Highlights from this episode:</p>
+<ul>
+<li>How submitting a CFP (Call for Proposals) could get you into conferences for free—and help launch your speaking career.</li>
+<li>Tips for discovering new conferences, including the magic of <a href="https://cocoaconferences.com/">CocoaConferences.com</a>.</li>
+<li>How to network at conferences, even if you’re introverted—and why just saying “it’s my first time” can be a superpower.</li>
+</ul>
+Mentioned in This Episode
+<ul>
+<li><a href="http://getfruitful.app/">Fruitful</a> — Mikaela’s app to stay connected with all the cool new friends you meet at conferences.</li>
+<li><a href="https://cocoaconferences.com/">​CocoaConferences.com</a>, a curated directory of English-language conferences tailored for developers working with Apple’s platforms—macOS, iOS, watchOS, and tvOS.</li>
+<li><a href="https://www.kodeco.com/38368229-ios-conferences-for-mobile-developers-in-2024">iOS Conferences for Mobile Developers in 2024</a>, dated now but many of these conferences recur annually.</li>
+<li><a href="https://www.kodeco.com/44176642-big-list-of-android-conferences-in-2024">Big List of Android Conferences in 2024</a>, as with the iOS resource above, this needs updating, but many of these conferences will hopefully be around for years to come.</li>
+</ul>
+Contact Matt, Mikalea, and the Hosts
+<ul>
+<li>Find Matt on <a href="https://www.linkedin.com/in/mattheaney23/">LinkedIn</a>.</li>
+<li>Learn more about Mikaela at <a href="https://mikaelacaron.com">MikaelaCaron.com</a>.</li>
+<li>Suz on <a href="https://mastodon.cloud/@SuzGupta">Mastodon</a> and <a href="https://x.com/SuzGupta">X</a>.</li>
+<li>Dru on <a href="https://iosdev.space/@lordandrei">Mastodon</a>.</li>
+<li><a href="mailto:podcast@teamkodeco.com">Email the Podcast Team</a>.</li>
+</ul>
+Follow Kodeco
+<ul>
+<li><a href="https://www.linkedin.com/company/kodecodev/">Kodeco</a> on LinkedIn</li>
+<li><a href="https://x.com/kodecodev">Kodeco</a> on X/Twitter</li>
+<li><a href="https://www.facebook.com/KodecoDevelopers">Kodeco</a> on Facebook</li>
+</ul>
+Where to Go From Here?
+<p>We hope you enjoyed this episode of our podcast. Be sure to <a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">subscribe in Apple Podcasts</a> or <a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Spotify</a> to get notified when the next episode comes out.</p>
+<p>Hoping to learn more about a particular aspect of mobile development or life and work as a dev? Please write in and tell us and we’ll do our best to make that happen! Write in too if you yourself would like to be a guest or your have a particular guest request and we’ll see what we can do. Drop a comment here, or email us anytime at <a href="mailto:podcast@teamkodeco.com">podcast@teamkodeco.com</a>.</p>
+<p>The post <a href="https://www.kodeco.com/324844/all-the-conferences-v2-s3-e3">Kodeco Podcast: All the Conferences – Podcast V2, S3 E3</a> appeared first on <a href="https://www.kodeco.com">Ray Wenderlich</a>.</p>]]></description>
+      <content:encoded><![CDATA[<p></p>
+<p>Thank you for your patience as extraordinary life events turned our schedule topsy turvy. Here, at last, is our All the Conferences episode, featuring iOS community luminaries Mikalea Caron and Matt Heaney. Whether you’re a seasoned speaker or just conference-curious, this episode is packed with insights on how to choose the right events, travel smart, and even lower your costs—sometimes all the way down to zero!<br />
+</p>
+
+<p>[<a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">Subscribe in Apple Podcasts</a>] [<a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Listen in Spotify</a>] [<a href="https://www.raywenderlich.com/feed/podcast">RSS Feed</a>]</p>
+<p>Interested in sponsoring a podcast episode? Check out our <a href="https://offers.kodeco.com/advertise-with-kodeco">Advertise With Kodeco</a> page to find out how!</p>
+Show Notes
+<p>Join Suz and Dru as they sit down with indie iOS developer Mikaela Caron and Atomic’s new mobile engineering manager Matt Heaney. These two are not only passionate conference attendees—they’re frequent speakers, community leaders, and strong advocates for developer connection and growth. From how to break into speaking, to choosing your first conference, to eating your way through the Swift world tour, there’s something here for every dev.</p>
+<p>Highlights from this episode:</p>
+<ul>
+<li>How submitting a CFP (Call for Proposals) could get you into conferences for free—and help launch your speaking career.</li>
+<li>Tips for discovering new conferences, including the magic of <a href="https://cocoaconferences.com/">CocoaConferences.com</a>.</li>
+<li>How to network at conferences, even if you’re introverted—and why just saying “it’s my first time” can be a superpower.</li>
+</ul>
+Mentioned in This Episode
+<ul>
+<li><a href="http://getfruitful.app/">Fruitful</a> — Mikaela’s app to stay connected with all the cool new friends you meet at conferences.</li>
+<li><a href="https://cocoaconferences.com/">​CocoaConferences.com</a>, a curated directory of English-language conferences tailored for developers working with Apple’s platforms—macOS, iOS, watchOS, and tvOS.</li>
+<li><a href="https://www.kodeco.com/38368229-ios-conferences-for-mobile-developers-in-2024">iOS Conferences for Mobile Developers in 2024</a>, dated now but many of these conferences recur annually.</li>
+<li><a href="https://www.kodeco.com/44176642-big-list-of-android-conferences-in-2024">Big List of Android Conferences in 2024</a>, as with the iOS resource above, this needs updating, but many of these conferences will hopefully be around for years to come.</li>
+</ul>
+Contact Matt, Mikalea, and the Hosts
+<ul>
+<li>Find Matt on <a href="https://www.linkedin.com/in/mattheaney23/">LinkedIn</a>.</li>
+<li>Learn more about Mikaela at <a href="https://mikaelacaron.com">MikaelaCaron.com</a>.</li>
+<li>Suz on <a href="https://mastodon.cloud/@SuzGupta">Mastodon</a> and <a href="https://x.com/SuzGupta">X</a>.</li>
+<li>Dru on <a href="https://iosdev.space/@lordandrei">Mastodon</a>.</li>
+<li><a href="mailto:podcast@teamkodeco.com">Email the Podcast Team</a>.</li>
+</ul>
+Follow Kodeco
+<ul>
+<li><a href="https://www.linkedin.com/company/kodecodev/">Kodeco</a> on LinkedIn</li>
+<li><a href="https://x.com/kodecodev">Kodeco</a> on X/Twitter</li>
+<li><a href="https://www.facebook.com/KodecoDevelopers">Kodeco</a> on Facebook</li>
+</ul>
+Where to Go From Here?
+<p>We hope you enjoyed this episode of our podcast. Be sure to <a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">subscribe in Apple Podcasts</a> or <a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Spotify</a> to get notified when the next episode comes out.</p>
+<p>Hoping to learn more about a particular aspect of mobile development or life and work as a dev? Please write in and tell us and we’ll do our best to make that happen! Write in too if you yourself would like to be a guest or your have a particular guest request and we’ll see what we can do. Drop a comment here, or email us anytime at <a href="mailto:podcast@teamkodeco.com">podcast@teamkodeco.com</a>.</p>
+<p>The post <a href="https://www.kodeco.com/324844/all-the-conferences-v2-s3-e3">Kodeco Podcast: All the Conferences – Podcast V2, S3 E3</a> appeared first on <a href="https://www.kodeco.com">Ray Wenderlich</a>.</p>]]></content:encoded>
+      <enclosure url="https://media.blubrry.com/raywenderlich/media.blubrry.com/raywenderlich/content.blubrry.com/raywenderlich/S3E03-All_the_Conferences_v2.mp3" length="26614135" type="audio/mpeg" />
+      <itunes:duration>0:44:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Kodeco</itunes:author>
+      <itunes:subtitle> Thank you for your patience as extraordinary life events turned our schedule topsy turvy. Here, at last, is our All the Conferences episode, featuring iOS community luminaries Mikalea Caron and Matt Heaney.</itunes:subtitle>
+      <itunes:summary>
+Thank you for your patience as extraordinary life events turned our schedule topsy turvy. Here, at last, is our All the Conferences episode, featuring iOS community luminaries Mikalea Caron and Matt Heaney. Whether you’re a seasoned speaker or just conference-curious, this episode is packed with insights on how to choose the right events, travel smart, and even lower your costs—sometimes all the way down to zero!
+
+[Subscribe in Apple Podcasts] [Listen in Spotify] [RSS Feed]
+Interested in sponsoring a podcast episode? Check out our Advertise With Kodeco page to find out how!
+Show Notes
+Join Suz and Dru as they sit down with indie iOS developer Mikaela Caron and Atomic’s new mobile engineering manager Matt Heaney. These two are not only passionate conference attendees—they’re frequent speakers, community leaders, and strong advocates for developer connection and growth. From how to break into speaking, to choosing your first conference, to eating your way through the Swift world tour, there’s something here for every dev.
+Highlights from this episode:
+
+* How submitting a CFP (Call for Proposals) could get you into conferences for free—and help launch your speaking career.
+* Tips for discovering new conferences, including the magic of CocoaConferences.com.
+* How to network at conferences, even if you’re introverted—and why just saying “it’s my first time” can be a superpower.
+
+Mentioned in This Episode
+
+* Fruitful — Mikaela’s app to stay connected with all the cool new friends you meet at conferences.
+* ​CocoaConferences.com, a curated directory of English-language conferences tailored for developers working with Apple’s platforms—macOS, iOS, watchOS, and tvOS.
+* iOS Conferences for Mobile Developers in 2024, dated now but many of these conferences recur annually.
+* Big List of Android Conferences in 2024, as with the iOS resource above, this needs updating, but many of these conferences will hopefully be around for years to come.
+
+Contact Matt, Mikalea, and the Hosts
+
+* Find Matt on LinkedIn.
+* Learn more about Mikaela at MikaelaCaron.com.
+* Suz on Mastodon and X.
+* Dru on Mastodon.
+* Email the Podcast Team.
+
+Follow Kodeco
+
+* Kodeco on LinkedIn
+* Kodeco on X/Twitter
+* Kodeco on Facebook
+
+Where to Go From Here?
+We hope you enjoyed this episode of our podcast. Be sure to subscribe in Apple Podcasts or Spotify to get notified when the next episode comes out.
+Hoping to learn more about a particular aspect of mobile development or life and work as a dev? Please write in and tell us and we’ll do our best to make that happen!</itunes:summary>
+    </item>
+    <item>
+      <title>App Marketing Secrets</title>
+      <link>https://blubrry.com/raywenderlich/140465382/app-marketing-secrets/</link>
+      <guid>https://www.kodeco.com/?p=324703</guid>
+      <dc:creator>Kodeco</dc:creator>
+      <pubDate>Mon, 30 Dec 2024 18:16:25 -0500</pubDate>
+      <description><![CDATA[<p></p>
+<p>In our final episode of 2024, we’re thrilled to welcome fellow podcasters Malin Sundberg and Kai Dombrowski of Triple Glazed Studios. With a decade of experience in iOS and Mac development, Malin and Kai share how they’ve built thriving indie apps, established roots in new communities worldwide, and achieved repeated App Store features. Tune in to learn actionable insights that can help you grow your indie app business too!
+</p>
+
+<p>[<a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">Subscribe in Apple Podcasts</a>] [<a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Listen in Spotify</a>] [<a href="https://www.raywenderlich.com/feed/podcast">RSS Feed</a>]</p>
+<p>Interested in sponsoring a podcast episode? Check out our <a href="https://offers.kodeco.com/advertise-with-kodeco">Advertise With Kodeco</a> page to find out how!</p>
+Show Notes
+<p>Join Suz, Jenn, and Dru as they chat with Malin and Kai, the creative minds behind Triple Glazed Studios, to explore what it takes to run a successful indie app business. They share how they’ve combined their passion for creating great features with marketing strategies that feel natural—even for developers who’d rather code than pitch.</p>
+<p>Highlights from this episode:</p>
+<ul>
+<li>Align your development cycles with Apple’s release calendar for maximum impact.</li>
+<li>Research bylines to find writers and creators who are passionate about your niche.</li>
+<li>Attend or host meetups to network and connect with like-minded developers (and make great friends along the way!).</li>
+</ul>
+Mentioned in This Episode
+<ul>
+<li><a href="https://timeinorbit.com/">Orbit</a> time tracking and invoicing, from <a href="">Triple Glazed Studios</a>.</li>
+<li><a href="https://mercuryweather.app/">Mercury Weather</a>, also from Triple Glazed Studios. Choose <a href="https://mercuryweather.app/press/">Press Kit</a> for an excellent example of how to put one of these together.</li>
+<li><a href="https://developer.apple.com/app-store/getting-featured/">How to get featured on the App Store</a> (updated guidelines from Apple, new since the recording of this episode).</li>
+<li>Join the <a href="https://www.meetup.com/core-coffee-a-catch-up-for-ios-and-macos-developers/">Core Coffee</a> meetup, either in person or online.</li>
+<li>Peruse the developer documentation for Apple’s weather API, <a href="https://developer.apple.com/weatherkit/">WeatherKit</a>, and <a href="https://developer.apple.com/documentation/charts/">Swift Charts</a>.</li>
+</ul>
+Contact Kai, Malin, and the Hosts
+<ul>
+<li>Find Kai on <a href="https://mastodon.social/@kaidombrowski">Mastodon</a>, <a href="https://www.threads.net/@kaidombrowski">Threads</a> or <a href="https://x.com/airkai">X</a>.</li>
+<li>Find Malin on <a href="https://mastodon.social/@malin">Mastodon</a>, <a href="https://www.threads.net/@malinsundberg">Threads</a> or <a href="https://x.com/malinsundberg">X</a>.</li>
+<li>Suz on <a href="https://mastodon.cloud/@SuzGupta">Mastodon</a> and <a href="https://x.com/SuzGupta">X</a>.</li>
+<li><a href="https://www.linkedin.com/in/jenndotcodes/">Jenn</a> on LinkedIn.</li>
+<li></li></ul>]]></description>
+      <content:encoded><![CDATA[<p></p>
+<p>In our final episode of 2024, we’re thrilled to welcome fellow podcasters Malin Sundberg and Kai Dombrowski of Triple Glazed Studios. With a decade of experience in iOS and Mac development, Malin and Kai share how they’ve built thriving indie apps, established roots in new communities worldwide, and achieved repeated App Store features. Tune in to learn actionable insights that can help you grow your indie app business too!<br />
+</p>
+
+<p>[<a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">Subscribe in Apple Podcasts</a>] [<a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Listen in Spotify</a>] [<a href="https://www.raywenderlich.com/feed/podcast">RSS Feed</a>]</p>
+<p>Interested in sponsoring a podcast episode? Check out our <a href="https://offers.kodeco.com/advertise-with-kodeco">Advertise With Kodeco</a> page to find out how!</p>
+Show Notes
+<p>Join Suz, Jenn, and Dru as they chat with Malin and Kai, the creative minds behind Triple Glazed Studios, to explore what it takes to run a successful indie app business. They share how they’ve combined their passion for creating great features with marketing strategies that feel natural—even for developers who’d rather code than pitch.</p>
+<p>Highlights from this episode:</p>
+<ul>
+<li>Align your development cycles with Apple’s release calendar for maximum impact.</li>
+<li>Research bylines to find writers and creators who are passionate about your niche.</li>
+<li>Attend or host meetups to network and connect with like-minded developers (and make great friends along the way!).</li>
+</ul>
+Mentioned in This Episode
+<ul>
+<li><a href="https://timeinorbit.com/">Orbit</a> time tracking and invoicing, from <a href="">Triple Glazed Studios</a>.</li>
+<li><a href="https://mercuryweather.app/">Mercury Weather</a>, also from Triple Glazed Studios. Choose <a href="https://mercuryweather.app/press/">Press Kit</a> for an excellent example of how to put one of these together.</li>
+<li><a href="https://developer.apple.com/app-store/getting-featured/">How to get featured on the App Store</a> (updated guidelines from Apple, new since the recording of this episode).</li>
+<li>Join the <a href="https://www.meetup.com/core-coffee-a-catch-up-for-ios-and-macos-developers/">Core Coffee</a> meetup, either in person or online.</li>
+<li>Peruse the developer documentation for Apple’s weather API, <a href="https://developer.apple.com/weatherkit/">WeatherKit</a>, and <a href="https://developer.apple.com/documentation/charts/">Swift Charts</a>.</li>
+</ul>
+Contact Kai, Malin, and the Hosts
+<ul>
+<li>Find Kai on <a href="https://mastodon.social/@kaidombrowski">Mastodon</a>, <a href="https://www.threads.net/@kaidombrowski">Threads</a> or <a href="https://x.com/airkai">X</a>.</li>
+<li>Find Malin on <a href="https://mastodon.social/@malin">Mastodon</a>, <a href="https://www.threads.net/@malinsundberg">Threads</a> or <a href="https://x.com/malinsundberg">X</a>.</li>
+<li>Suz on <a href="https://mastodon.cloud/@SuzGupta">Mastodon</a> and <a href="https://x.com/SuzGupta">X</a>.</li>
+<li><a href="https://www.linkedin.com/in/jenndotcodes/">Jenn</a> on LinkedIn.</li>
+<li></li></ul>]]></content:encoded>
+      <enclosure url="https://media.blubrry.com/raywenderlich/media.blubrry.com/raywenderlich/content.blubrry.com/raywenderlich/S03E02-MarketingYourApp_V2.mp3" length="27017319" type="audio/mpeg" />
+      <itunes:duration>0:45:00</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Kodeco</itunes:author>
+      <itunes:subtitle> In our final episode of 2024, we’re thrilled to welcome fellow podcasters Malin Sundberg and Kai Dombrowski of Triple Glazed Studios. With a decade of experience in iOS and Mac development, Malin and Kai share how they’ve built thriving indie apps,</itunes:subtitle>
+      <itunes:summary>
+In our final episode of 2024, we’re thrilled to welcome fellow podcasters Malin Sundberg and Kai Dombrowski of Triple Glazed Studios. With a decade of experience in iOS and Mac development, Malin and Kai share how they’ve built thriving indie apps, established roots in new communities worldwide, and achieved repeated App Store features. Tune in to learn actionable insights that can help you grow your indie app business too!
+
+[Subscribe in Apple Podcasts] [Listen in Spotify] [RSS Feed]
+Interested in sponsoring a podcast episode? Check out our Advertise With Kodeco page to find out how!
+Show Notes
+Join Suz, Jenn, and Dru as they chat with Malin and Kai, the creative minds behind Triple Glazed Studios, to explore what it takes to run a successful indie app business. They share how they’ve combined their passion for creating great features with marketing strategies that feel natural—even for developers who’d rather code than pitch.
+Highlights from this episode:
+
+* Align your development cycles with Apple’s release calendar for maximum impact.
+* Research bylines to find writers and creators who are passionate about your niche.
+* Attend or host meetups to network and connect with like-minded developers (and make great friends along the way!).
+
+Mentioned in This Episode
+
+* Orbit time tracking and invoicing, from Triple Glazed Studios.
+* Mercury Weather, also from Triple Glazed Studios. Choose Press Kit for an excellent example of how to put one of these together.
+* How to get featured on the App Store (updated guidelines from Apple, new since the recording of this episode).
+* Join the Core Coffee meetup, either in person or online.
+* Peruse the developer documentation for Apple’s weather API, WeatherKit, and Swift Charts.
+
+Contact Kai, Malin, and the Hosts
+
+* Find Kai on Mastodon, Threads or X.
+* Find Malin on Mastodon, Threads or X.
+* Suz on Mastodon and X.
+* Jenn on LinkedIn.
+*</itunes:summary>
+    </item>
+    <item>
+      <title>How to Read Code</title>
+      <link>https://blubrry.com/raywenderlich/138915718/how-to-read-code/</link>
+      <guid>https://www.kodeco.com/?p=324679</guid>
+      <dc:creator>Kodeco</dc:creator>
+      <pubDate>Mon, 25 Nov 2024 12:35:51 -0500</pubDate>
+      <description><![CDATA[<p></p>
+<p>In the first full-length episode of this season, we go back to basics as Senior iOS Dev Mani Ramezan takes us through, step by step, how to come up to speed on a large code base. Whether you’re just starting a new role or beginning to contribute to a new open source project, listen along to learn some useful tips.
+</p>
+
+<p>[<a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">Subscribe in Apple Podcasts</a>] [<a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Listen in Spotify</a>] [<a href="https://www.raywenderlich.com/feed/podcast">RSS Feed</a>]</p>
+<p>Interested in sponsoring a podcast episode? Check out our <a href="https://offers.kodeco.com/advertise-with-kodeco">Advertise With Kodeco</a> page to find out how!</p>
+Show Notes
+<p>Tune in as Mani, Suz, Jenn and Dru start off talking about how to read a code base and venture off into a bevy of advice for newer devs. Listen all the way to the end to learn what Mani thinks human developers, even brand new ones, can do that AI that cannot.</p>
+<p>Some highlights:</p>
+<ul>
+<li>Start with a bug, so you have a meaningful goal to guide your exploration.</li>
+<li>Struggling at step one: setting up the build environment? Improve the process, then document for the next dev.</li>
+<li>It’s OK to not know all the things. Start by treating each library as a black box.  Wait to learn it until you need to.</li>
+</ul>
+Mentioned in This Episode
+<ul>
+<li>Check out Simon B. Støvring’s <a href="https://swiftpackageindex.com/simonbs/dependency-graph">Swift package to build a dependency graph</a>.</li>
+<li>Learn <a href="https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request">how to make a pull request</a>.</li>
+<li>Use <a href="https://developer.apple.com/documentation/xcode/diagnosing-issues-in-the-appearance-of-your-running-app">Xcode’s View debugger</a> to see how a code base fits together.</li>
+<li>GitHub Copilot, <a href="https://github.blog/changelog/2024-10-29-github-copilot-code-completion-in-xcode-is-now-available-in-public-preview/">now available for Xcode</a>, is currently Mani’s favorite AI coding assistant. Proceed with caution and do not enter proprietary code or user data.</li>
+<li>Come chat with us on <a href="https://discord.com/invite/ZTUmDxX">Kodeco’s Discord</a>, where Mani’s a moderator! We never answer tech questions with just a link — we’ll always explain!
+</li></ul>
+Look at Jenn’s Debugging Buddy!
+<p class="wp-caption-text">Have fun with rubber duck debugging!</p>
+Contact Mani and the Hosts
+<ul>
+<li><a href="https://www.linkedin.com/in/maniramezan/">Mani</a> on LinkedIn</li>
+<li><a href="https://github.com/maniramezan">Mani</a> on GitHub</li>
+<li><a href="maanmaan@mastodon.social">Mani</a> on Mastodon</li>
+<li><a href="https://x.com/SuzGupta">Suz</a> on X/Twitter</li>
+<li><a href="https://www.linkedin.com/in/jenndotcodes/">Jenn</a> on LinkedIn
+</li><li>
+</li><li><a href="@lordandrei@iosdev.space">Dru</a> on Mastodon</li>
+<li><a href="mailto:podcast@teamkodeco.com">Email the Podcast Team</a></li>
+</ul>
+Follow Kodeco
+<ul>
+<li><a href="https://www.linkedin.com/company/kodecodev/">Kodeco</a> on LinkedIn</li>
+<li><a href="https://x.com/kodecodev">Kodeco</a> on X/Twitter</li>
+<li><a href="https://www.facebook.com/KodecoDevelopers">Kodeco</a> on Facebook</li>
+</ul>
+Where to Go From Here?
+<p>We hope you enjoyed this episode of our podcast. Be sure to <a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">subscribe in Apple Podcasts</a> or <a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Spotify</a> to get notified when the next episode comes out.</p>
+<p>Hoping to learn more about a particular aspect of mobile development or life and work as a dev? Please write in and tell us and we’ll do our best to make that happen! Write in too if you yourself would like to be a guest or your have a particular guest request and we’ll see what we can do. Drop a comment here, or email us anytime at <a href="mailto:podcast@teamkodeco.com">podcast@teamkodeco.com</a>.</p>
+<p>The post <a href="https://www.kodeco.com/324679/read-code-v2-s3-e1">Kodeco Podcast: How to Read Code – Podcast V2, S3 E1</a> appeared first on <a href="https://www.kodeco.com">Ray Wenderlich</a>.</p>]]></description>
+      <content:encoded><![CDATA[<p></p>
+<p>In the first full-length episode of this season, we go back to basics as Senior iOS Dev Mani Ramezan takes us through, step by step, how to come up to speed on a large code base. Whether you’re just starting a new role or beginning to contribute to a new open source project, listen along to learn some useful tips.<br />
+</p>
+
+<p>[<a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">Subscribe in Apple Podcasts</a>] [<a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Listen in Spotify</a>] [<a href="https://www.raywenderlich.com/feed/podcast">RSS Feed</a>]</p>
+<p>Interested in sponsoring a podcast episode? Check out our <a href="https://offers.kodeco.com/advertise-with-kodeco">Advertise With Kodeco</a> page to find out how!</p>
+Show Notes
+<p>Tune in as Mani, Suz, Jenn and Dru start off talking about how to read a code base and venture off into a bevy of advice for newer devs. Listen all the way to the end to learn what Mani thinks human developers, even brand new ones, can do that AI that cannot.</p>
+<p>Some highlights:</p>
+<ul>
+<li>Start with a bug, so you have a meaningful goal to guide your exploration.</li>
+<li>Struggling at step one: setting up the build environment? Improve the process, then document for the next dev.</li>
+<li>It’s OK to not know all the things. Start by treating each library as a black box.  Wait to learn it until you need to.</li>
+</ul>
+Mentioned in This Episode
+<ul>
+<li>Check out Simon B. Støvring’s <a href="https://swiftpackageindex.com/simonbs/dependency-graph">Swift package to build a dependency graph</a>.</li>
+<li>Learn <a href="https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request">how to make a pull request</a>.</li>
+<li>Use <a href="https://developer.apple.com/documentation/xcode/diagnosing-issues-in-the-appearance-of-your-running-app">Xcode’s View debugger</a> to see how a code base fits together.</li>
+<li>GitHub Copilot, <a href="https://github.blog/changelog/2024-10-29-github-copilot-code-completion-in-xcode-is-now-available-in-public-preview/">now available for Xcode</a>, is currently Mani’s favorite AI coding assistant. Proceed with caution and do not enter proprietary code or user data.</li>
+<li>Come chat with us on <a href="https://discord.com/invite/ZTUmDxX">Kodeco’s Discord</a>, where Mani’s a moderator! We never answer tech questions with just a link — we’ll always explain!
+</li></ul>
+Look at Jenn’s Debugging Buddy!
+<img src="https://files.koenig.kodeco.com/uploads/2024/11/unicorn-duck-412x500.jpg" alt="Unicorn rubber ducky" width="412" height="500" class="size-large wp-image-324689" /><p class="wp-caption-text">Have fun with rubber duck debugging!</p>
+Contact Mani and the Hosts
+<ul>
+<li><a href="https://www.linkedin.com/in/maniramezan/">Mani</a> on LinkedIn</li>
+<li><a href="https://github.com/maniramezan">Mani</a> on GitHub</li>
+<li><a href="maanmaan@mastodon.social">Mani</a> on Mastodon</li>
+<li><a href="https://x.com/SuzGupta">Suz</a> on X/Twitter</li>
+<li><a href="https://www.linkedin.com/in/jenndotcodes/">Jenn</a> on LinkedIn
+</li><li>
+</li><li><a href="@lordandrei@iosdev.space">Dru</a> on Mastodon</li>
+<li><a href="mailto:podcast@teamkodeco.com">Email the Podcast Team</a></li>
+</ul>
+Follow Kodeco
+<ul>
+<li><a href="https://www.linkedin.com/company/kodecodev/">Kodeco</a> on LinkedIn</li>
+<li><a href="https://x.com/kodecodev">Kodeco</a> on X/Twitter</li>
+<li><a href="https://www.facebook.com/KodecoDevelopers">Kodeco</a> on Facebook</li>
+</ul>
+Where to Go From Here?
+<p>We hope you enjoyed this episode of our podcast. Be sure to <a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">subscribe in Apple Podcasts</a> or <a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Spotify</a> to get notified when the next episode comes out.</p>
+<p>Hoping to learn more about a particular aspect of mobile development or life and work as a dev? Please write in and tell us and we’ll do our best to make that happen! Write in too if you yourself would like to be a guest or your have a particular guest request and we’ll see what we can do. Drop a comment here, or email us anytime at <a href="mailto:podcast@teamkodeco.com">podcast@teamkodeco.com</a>.</p>
+<p>The post <a href="https://www.kodeco.com/324679/read-code-v2-s3-e1">Kodeco Podcast: How to Read Code – Podcast V2, S3 E1</a> appeared first on <a href="https://www.kodeco.com">Ray Wenderlich</a>.</p>]]></content:encoded>
+      <enclosure url="https://media.blubrry.com/raywenderlich/media.blubrry.com/raywenderlich/content.blubrry.com/raywenderlich/S03E01-ReadingCodebase_v2.mp3" length="29168203" type="audio/mpeg" />
+      <itunes:duration>0:48:35</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Kodeco</itunes:author>
+      <itunes:subtitle> In the first full-length episode of this season, we go back to basics as Senior iOS Dev Mani Ramezan takes us through, step by step, how to come up to speed on a large code base. Whether you’re just starting a new role or beginning to contribute to a ...</itunes:subtitle>
+      <itunes:summary>
+In the first full-length episode of this season, we go back to basics as Senior iOS Dev Mani Ramezan takes us through, step by step, how to come up to speed on a large code base. Whether you’re just starting a new role or beginning to contribute to a new open source project, listen along to learn some useful tips.
+
+[Subscribe in Apple Podcasts] [Listen in Spotify] [RSS Feed]
+Interested in sponsoring a podcast episode? Check out our Advertise With Kodeco page to find out how!
+Show Notes
+Tune in as Mani, Suz, Jenn and Dru start off talking about how to read a code base and venture off into a bevy of advice for newer devs. Listen all the way to the end to learn what Mani thinks human developers, even brand new ones, can do that AI that cannot.
+Some highlights:
+
+* Start with a bug, so you have a meaningful goal to guide your exploration.
+* Struggling at step one: setting up the build environment? Improve the process, then document for the next dev.
+* It’s OK to not know all the things. Start by treating each library as a black box.  Wait to learn it until you need to.
+
+Mentioned in This Episode
+
+* Check out Simon B. Støvring’s Swift package to build a dependency graph.
+* Learn how to make a pull request.
+* Use Xcode’s View debugger to see how a code base fits together.
+* GitHub Copilot, now available for Xcode, is currently Mani’s favorite AI coding assistant. Proceed with caution and do not enter proprietary code or user data.
+* Come chat with us on Kodeco’s Discord, where Mani’s a moderator! We never answer tech questions with just a link — we’ll always explain!
+
+Look at Jenn’s Debugging Buddy!
+Contact Mani and the Hosts
+
+* Mani on LinkedIn
+* Mani on GitHub
+* Mani on Mastodon
+* Suz on X/Twitter
+* Jenn on LinkedIn
+* 
+* Dru on Mastodon
+* Email the Podcast Team
+
+Follow Kodeco
+
+* Kodeco on LinkedIn
+* Kodeco on X/Twitter
+* Kodeco on Facebook
+
+Where to Go From Here?
+We hope you enjoyed this episode of our podcast. Be sure to subscribe in Apple Podcasts or Spotify to get notified when the next episode comes out.
+Hoping to learn more about a particular aspect of mobile development or life and work as a dev? Please write in and tell us and we’ll do our best to make that happen! Write in too if you yourself would like to be a guest or your have a particular gue...</itunes:summary>
+    </item>
+    <item>
+      <title>Kodeco Podcast: Meet the Show – Podcast V2, S3 E0</title>
+      <link>https://blubrry.com/raywenderlich/137995072/kodeco-podcast-meet-the-show-podcast-v2-s3-e0/</link>
+      <guid>https://www.kodeco.com/?p=324585</guid>
+      <dc:creator>Kodeco</dc:creator>
+      <pubDate>Thu, 31 Oct 2024 04:00:20 -0400</pubDate>
+      <description><![CDATA[<p></p>
+<p>Welcome to the new season for the Kodeco Podcast! Tune in to hear Suz, Jen and Dru catch up and look forward to what we’ll cover in this season, including an episode on How to Read a Codebase and the Google I/O and WWDC livecasts.
+</p>
+
+<p>[<a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">Subscribe in Apple Podcasts</a>] [<a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Listen in Spotify</a>] [<a href="https://www.raywenderlich.com/feed/podcast">RSS Feed</a>]</p>
+<p>Interested in sponsoring a podcast episode? Check out our <a href="https://offers.kodeco.com/advertise-with-kodeco">Advertise With Kodeco</a> page to find out how!</p>
+Show Notes
+<p>Hello dear readers and listeners — hope you had a wonderful summer filled with with learning and tech and other fun stuff! We’re glad to be back with you. Listen to this brief episode to hear Suz, Jenn, and Dru discuss:</p>
+<ul>
+<li>What to look forward to this season, including an episode on How to Read Code.</li>
+<li>What your host and co-hosts have been up to since last season.</li>
+</ul><p>Note that in an attempt to strive for work-more work-life balance, this season will be audio only, with a new episode each month, um, unless we get carried away and go overboard!</p>
+Mentioned in This Episode
+<ul>
+<li>Dru’s amazing indie app that you should download right now: <a href="https://apps.apple.com/us/app/pagan-almanac/id1594861490">Pagan Almanac</a>.</li>
+<li>The Kodeco module that Suz just worked on as a Subject Matter Expert (SME): <a href="https://www.kodeco.com/ios/paths/ux-apple-intelligence/45437769-writing-tools-with-apple-intelligence">Writing Tools with Apple Intelligence</a>, part of the new Improving User Experience with Apple Intelligence track.</li>
+<li>The Kodeco module that Jenn just worked on as an SME: Text Generation with Google Gemini (link coming soon!), part of the new Introduction to Cloud-Based AI track.</li>
+<li><a href="https://gdg.community.dev/gdg-northern-colorado-androidchrome/">Google Developer Group of Northern Colorado</a></li>
+</ul>
+Contact the Hosts
+<ul>
+<li><a href="https://x.com/SuzGupta">Suz</a> on X/Twitter</li>
+<li><a href="https://www.linkedin.com/in/jenndotcodes/">Jenn</a> on LinkedIn
+</li><li>
+</li><li><a href="@lordandrei@iosdev.space">Dru</a> on Mastodon</li>
+<li><a href="mailto:podcast@teamkodeco.com">Email the Podcast Team</a></li>
+</ul>
+Follow Kodeco
+<ul>
+<li><a href="https://www.linkedin.com/company/kodecodev/">Kodeco</a> on LinkedIn</li>
+<li><a href="https://x.com/kodecodev">Kodeco</a> on X/Twitter</li>
+<li><a href="https://www.facebook.com/KodecoDevelopers">Kodeco</a> on Facebook</li>
+</ul>
+Where to Go From Here?
+<p>We hope you enjoyed this episode of our podcast. Be sure to <a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">subscribe in Apple Podcasts</a> or <a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Spotify</a> to get notified when the next episode comes out.</p>
+<p>Hoping to learn more about a particular aspect of mobile development or life and work as a dev? Please write in and tell us and we’ll do our best to make that happen! Write in too if you yourself would like to be a guest or your have a particular guest request and we’ll see what we can do. Drop a comment here, or email us anytime at <a href="mailto:podcast@teamkodeco.com">podcast@teamkodeco.com</a>.</p>
+<p>The post <a href="https://www.kodeco.com/324585/meet-the-show-v2-s3-e0">Kodeco Podcast: Meet the Show – Podcast V2, S3 E0</a> appeared first on <a href="https://www.kodeco.com">Ray Wenderlich</a>.</p>]]></description>
+      <content:encoded><![CDATA[<p></p>
+<p>Welcome to the new season for the Kodeco Podcast! Tune in to hear Suz, Jen and Dru catch up and look forward to what we’ll cover in this season, including an episode on How to Read a Codebase and the Google I/O and WWDC livecasts.<br />
+</p>
+
+<p>[<a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">Subscribe in Apple Podcasts</a>] [<a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Listen in Spotify</a>] [<a href="https://www.raywenderlich.com/feed/podcast">RSS Feed</a>]</p>
+<p>Interested in sponsoring a podcast episode? Check out our <a href="https://offers.kodeco.com/advertise-with-kodeco">Advertise With Kodeco</a> page to find out how!</p>
+Show Notes
+<p>Hello dear readers and listeners — hope you had a wonderful summer filled with with learning and tech and other fun stuff! We’re glad to be back with you. Listen to this brief episode to hear Suz, Jenn, and Dru discuss:</p>
+<ul>
+<li>What to look forward to this season, including an episode on How to Read Code.</li>
+<li>What your host and co-hosts have been up to since last season.</li>
+</ul><p>Note that in an attempt to strive for work-more work-life balance, this season will be audio only, with a new episode each month, um, unless we get carried away and go overboard!</p>
+Mentioned in This Episode
+<ul>
+<li>Dru’s amazing indie app that you should download right now: <a href="https://apps.apple.com/us/app/pagan-almanac/id1594861490">Pagan Almanac</a>.</li>
+<li>The Kodeco module that Suz just worked on as a Subject Matter Expert (SME): <a href="https://www.kodeco.com/ios/paths/ux-apple-intelligence/45437769-writing-tools-with-apple-intelligence">Writing Tools with Apple Intelligence</a>, part of the new Improving User Experience with Apple Intelligence track.</li>
+<li>The Kodeco module that Jenn just worked on as an SME: Text Generation with Google Gemini (link coming soon!), part of the new Introduction to Cloud-Based AI track.</li>
+<li><a href="https://gdg.community.dev/gdg-northern-colorado-androidchrome/">Google Developer Group of Northern Colorado</a></li>
+</ul>
+Contact the Hosts
+<ul>
+<li><a href="https://x.com/SuzGupta">Suz</a> on X/Twitter</li>
+<li><a href="https://www.linkedin.com/in/jenndotcodes/">Jenn</a> on LinkedIn
+</li><li>
+</li><li><a href="@lordandrei@iosdev.space">Dru</a> on Mastodon</li>
+<li><a href="mailto:podcast@teamkodeco.com">Email the Podcast Team</a></li>
+</ul>
+Follow Kodeco
+<ul>
+<li><a href="https://www.linkedin.com/company/kodecodev/">Kodeco</a> on LinkedIn</li>
+<li><a href="https://x.com/kodecodev">Kodeco</a> on X/Twitter</li>
+<li><a href="https://www.facebook.com/KodecoDevelopers">Kodeco</a> on Facebook</li>
+</ul>
+Where to Go From Here?
+<p>We hope you enjoyed this episode of our podcast. Be sure to <a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">subscribe in Apple Podcasts</a> or <a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Spotify</a> to get notified when the next episode comes out.</p>
+<p>Hoping to learn more about a particular aspect of mobile development or life and work as a dev? Please write in and tell us and we’ll do our best to make that happen! Write in too if you yourself would like to be a guest or your have a particular guest request and we’ll see what we can do. Drop a comment here, or email us anytime at <a href="mailto:podcast@teamkodeco.com">podcast@teamkodeco.com</a>.</p>
+<p>The post <a href="https://www.kodeco.com/324585/meet-the-show-v2-s3-e0">Kodeco Podcast: Meet the Show – Podcast V2, S3 E0</a> appeared first on <a href="https://www.kodeco.com">Ray Wenderlich</a>.</p>]]></content:encoded>
+      <enclosure url="https://media.blubrry.com/raywenderlich/media.blubrry.com/raywenderlich/content.blubrry.com/raywenderlich/S3E00-Welcome_v2.mp3" length="18640758" type="audio/mpeg" />
+      <itunes:duration>0:31:02</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Kodeco</itunes:author>
+      <itunes:subtitle>Welcome to Season Three of the Kodeco Podcast! In this episode, Suz, Jenn, and Dru fill you in on what to look forward to this season!</itunes:subtitle>
+      <itunes:summary>Welcome to Season Three of the Kodeco Podcast! In this episode, Suz, Jenn, and Dru fill you in on what to look forward to this season!</itunes:summary>
+    </item>
+    <item>
+      <title>The Power of Native Platforms in Mobile Development</title>
+      <link>https://www.kodeco.com/324049/surviving_layoffs-v2-s2-e11-2</link>
+      <guid>https://www.kodeco.com/?p=324049</guid>
+      <dc:creator>Kodeco</dc:creator>
+      <pubDate>Thu, 27 Jun 2024 14:00:08 -0400</pubDate>
+      <description><![CDATA[<p></p>
+<p>In this episode of the Kodeco podcast, hosts Dru Freeman and Susannah Skyer Gupta delve into native platforms and the implications of cross-platform development. Joined by experts Darryl Bayliss and Fuad Kamal, they discuss the sunset of <a href="https://enterprise.kodeco.com/xamarin-transition">Xamarin</a> and the broader impacts on developers and companies relying on multi-platform solutions. The conversation highlights the pros and cons of cross-platform tools, with real-world examples from the guests’ extensive experience in the field.</p>
+<p>Darryl and Fuad share valuable insights into the evolving landscape of mobile development, emphasizing the importance of staying adaptable and updated with native technologies. They touch on the challenges of hardware compatibility, performance issues, and the significance of having responsive and native-looking user interfaces. This episode serves as an informative guide for developers navigating the complexities of choosing between native and cross-platform development, while also reflecting on the future of technology and its impact on the industry.</p>
+
+<p>[<a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">Subscribe in iTunes</a>] [<a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Listen in Spotify</a>] [<a href="https://www.kodeco.com/feed/podcast">RSS Feed</a>]</p>
+This episode is sponsored by monday dev, which helps R&amp;D teams manage every aspect of their software development lifecycle on a single platform. Sprints, bugs, product roadmaps — you name it. It integrates with Jira, Github, Gitlab, and Slack. Speed up your product delivery today! See it for yourself at <a href="https://srv.buysellads.com/ads/long/x/T6X5CLSCTTTTTTFBK73NKTTTTTTGX4P4KYTTTTTTK3ZWN7ETTTTTTWIFKMLD52SYGQLF4APDP2QF5AD7ZH4NK23IFHKE">monday.com/Kodeco</a>.
+<p>Interested in sponsoring a podcast episode? Check out our <a href="https://offers.kodeco.com/advertise-with-kodeco">Advertise With Kodeco</a> page to find out how!</p>
+Show Notes
+<ul>
+<li><a href="https://enterprise.kodeco.com/xamarin-transition">Get Help Transitioning From Xamarin</a></li>
+<li><a href="https://www.infoworld.com/article/3626453/microsoft-sunsets-xamarin-toolkit.html">Microsoft Announces Xamarin Sunset</a>
+</li><li>
+</li><li><a href="https://www.kodeco.com/ios/programs/ios-essentials">Learn Native iOS Development With Our Self-Paced Certificate Program</a></li>
+</ul>
+Contact Us
+<ul>
+<li><a href="https://twitter.com/PodcastDru">Dru Freeman</a> on X (Twitter)</li>
+<li><a href="https://twitter.com/SuzGupta">Susannah Syker Gupta on X (Twitter)</a></li>
+<li><a href="https://www.linkedin.com/in/anaara/">Fuad Kamal on LinkedIn</a></li>
+<li><a href="https://www.linkedin.com/in/darrylbayliss/">Darryl Bayliss on LinkedIn</a>
+</li><li>
+</li><li><a href="mailto:podcast@teamkodeco.com">Email the Podcast Team</a></li>
+</ul>
+Where to Go From Here?
+<p>We hope you enjoyed this episode of our podcast. Be sure to <a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">subscribe in iTunes</a>, in <a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Spotify</a>, or on <a href="https://www.youtube.com/playlist?list=PL23Revp-82LJKOJBRnpwDIqJcSQ9fgsBP">YouTube</a> to get notified when the next episode comes out.</p>
+<p>We’d love to hear what you think about the podcast and any suggestions on what you’d like to hear in future episodes. Feel free to drop a comment here, or email us anytime at <a href="mailto:podcast@teamkodeco.com">podcast@teamkodeco.com</a>.</p>
+<p>The post <a href="https://www.kodeco.com/324049/surviving_layoffs-v2-s2-e11-2">Kodeco Podcast: The Power of Native Platforms (V2, S2, E11)</a> appeared first on <a href="https://www.kodeco.com">Ray Wenderlich</a>.</p>]]></description>
+      <content:encoded><![CDATA[<p></p>
+<p>In this episode of the Kodeco podcast, hosts Dru Freeman and Susannah Skyer Gupta delve into native platforms and the implications of cross-platform development. Joined by experts Darryl Bayliss and Fuad Kamal, they discuss the sunset of <a href="https://enterprise.kodeco.com/xamarin-transition">Xamarin</a> and the broader impacts on developers and companies relying on multi-platform solutions. The conversation highlights the pros and cons of cross-platform tools, with real-world examples from the guests’ extensive experience in the field.</p>
+<p>Darryl and Fuad share valuable insights into the evolving landscape of mobile development, emphasizing the importance of staying adaptable and updated with native technologies. They touch on the challenges of hardware compatibility, performance issues, and the significance of having responsive and native-looking user interfaces. This episode serves as an informative guide for developers navigating the complexities of choosing between native and cross-platform development, while also reflecting on the future of technology and its impact on the industry.</p>
+
+<p>[<a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">Subscribe in iTunes</a>] [<a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Listen in Spotify</a>] [<a href="https://www.kodeco.com/feed/podcast">RSS Feed</a>]</p>
+This episode is sponsored by monday dev, which helps R&amp;D teams manage every aspect of their software development lifecycle on a single platform. Sprints, bugs, product roadmaps — you name it. It integrates with Jira, Github, Gitlab, and Slack. Speed up your product delivery today! See it for yourself at <a href="https://srv.buysellads.com/ads/long/x/T6X5CLSCTTTTTTFBK73NKTTTTTTGX4P4KYTTTTTTK3ZWN7ETTTTTTWIFKMLD52SYGQLF4APDP2QF5AD7ZH4NK23IFHKE">monday.com/Kodeco</a>.
+<p>Interested in sponsoring a podcast episode? Check out our <a href="https://offers.kodeco.com/advertise-with-kodeco">Advertise With Kodeco</a> page to find out how!</p>
+Show Notes
+<ul>
+<li><a href="https://enterprise.kodeco.com/xamarin-transition">Get Help Transitioning From Xamarin</a></li>
+<li><a href="https://www.infoworld.com/article/3626453/microsoft-sunsets-xamarin-toolkit.html">Microsoft Announces Xamarin Sunset</a>
+</li><li>
+</li><li><a href="https://www.kodeco.com/ios/programs/ios-essentials">Learn Native iOS Development With Our Self-Paced Certificate Program</a></li>
+</ul>
+Contact Us
+<ul>
+<li><a href="https://twitter.com/PodcastDru">Dru Freeman</a> on X (Twitter)</li>
+<li><a href="https://twitter.com/SuzGupta">Susannah Syker Gupta on X (Twitter)</a></li>
+<li><a href="https://www.linkedin.com/in/anaara/">Fuad Kamal on LinkedIn</a></li>
+<li><a href="https://www.linkedin.com/in/darrylbayliss/">Darryl Bayliss on LinkedIn</a>
+</li><li>
+</li><li><a href="mailto:podcast@teamkodeco.com">Email the Podcast Team</a></li>
+</ul>
+Where to Go From Here?
+<p>We hope you enjoyed this episode of our podcast. Be sure to <a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">subscribe in iTunes</a>, in <a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Spotify</a>, or on <a href="https://www.youtube.com/playlist?list=PL23Revp-82LJKOJBRnpwDIqJcSQ9fgsBP">YouTube</a> to get notified when the next episode comes out.</p>
+<p>We’d love to hear what you think about the podcast and any suggestions on what you’d like to hear in future episodes. Feel free to drop a comment here, or email us anytime at <a href="mailto:podcast@teamkodeco.com">podcast@teamkodeco.com</a>.</p>
+<p>The post <a href="https://www.kodeco.com/324049/surviving_layoffs-v2-s2-e11-2">Kodeco Podcast: The Power of Native Platforms (V2, S2, E11)</a> appeared first on <a href="https://www.kodeco.com">Ray Wenderlich</a>.</p>]]></content:encoded>
+      <enclosure url="https://media.blubrry.com/raywenderlich/media.blubrry.com/raywenderlich/content.blubrry.com/raywenderlich/S02_E12_Native_Development_Audio.mp3" length="61698056" type="audio/mpeg" />
+      <itunes:duration>0:42:48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Kodeco</itunes:author>
+      <itunes:subtitle>In this episode of the Kodeco podcast, hosts Dru Freeman and Susannah Skyer Gupta delve into native platforms and the implications of cross-platform development. Joined by experts Darryl Bayliss and Fuad Kamal, they discuss the sunset of Xamarin.</itunes:subtitle>
+      <itunes:summary>In this episode of the Kodeco podcast, hosts Dru Freeman and Susannah Skyer Gupta delve into native platforms and the implications of cross-platform development. Joined by experts Darryl Bayliss and Fuad Kamal, they discuss the sunset of Xamarin. Listen now!</itunes:summary>
+    </item>
+    <item>
+      <title>Kodeco Podcast: Surviving Layoffs With Joey deVilla (V2, S2, E11)</title>
+      <link>https://www.kodeco.com/323802/surviving_layoffs-v2-s2-e11</link>
+      <guid>https://www.kodeco.com/?p=323802</guid>
+      <dc:creator>Kodeco</dc:creator>
+      <pubDate>Thu, 13 Jun 2024 14:54:51 -0400</pubDate>
+      <description><![CDATA[<p></p>
+<p>In this episode of the Kodeco Podcast, hosts Dru Freeman and Jennifer Bailey dive into the topic of surviving layoffs with their guest, Joey De Villa, a seasoned developer and developer advocate who has navigated the turbulent waters of job loss five times. Joey shares his unique experiences and strategies for bouncing back, from dealing with the emotional impact to practical tips on securing new opportunities. </p>
+<p>Tune in to hear his compelling stories, including the surprising coincidences and valuable lessons learned along the way. Whether you’re currently facing a layoff or just want to be prepared, this episode offers essential advice to help you turn a setback into a setup for success. Listen now for a candid conversation filled with wisdom, humor, and hope.</p>
+
+<p>[<a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">Subscribe in iTunes</a>] [<a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Listen in Spotify</a>] [<a href="https://www.kodeco.com/feed/podcast">RSS Feed</a>]</p>
+This episode is sponsored by monday dev, which helps R&amp;D teams manage every aspect of their software development lifecycle on a single platform. Sprints, bugs, product roadmaps — you name it. It integrates with Jira, Github, Gitlab, and Slack. Speed up your product delivery today! See it for yourself at <a href="monday.com/Kodeco">monday.com/Kodeco</a>.
+<p>Interested in sponsoring a podcast episode? Check out our <a href="https://offers.kodeco.com/advertise-with-kodeco">Advertise With Kodeco</a> page to find out how!</p>
+Show Notes
+<ul>
+<li><a href="https://www.kodeco.com/44653678-layoff-to-liftoff-surviving-downsizing-in-the-tech-industry">Layoff to Liftoff: Surviving Downsizing in the Tech Industry</a> by Joey deVilla</li>
+</ul>
+Contact Us
+<ul>
+<li><a href="https://twitter.com/PodcastDru">Dru Freeman</a> on X (Twitter)</li>
+<li><a href="https://www.twitter.com/JenDotCodes">Jennifer Bailey</a> on X (Twitter)</li>
+<li><a href="https://www.linkedin.com/in/joeydevilla/">Joey deVilla</a> on LinkedIn</li>
+<li><a href="mailto:podcast@teamkodeco.com">Email the Podcast Team</a></li>
+</ul>
+Where to Go From Here?
+<p>We hope you enjoyed this episode of our podcast. Be sure to <a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">subscribe in iTunes</a>, in <a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Spotify</a>, or on <a href="https://www.youtube.com/playlist?list=PL23Revp-82LJKOJBRnpwDIqJcSQ9fgsBP">YouTube</a> to get notified when the next episode comes out.</p>
+<p>We’d love to hear what you think about the podcast and any suggestions on what you’d like to hear in future episodes. Feel free to drop a comment here, or email us anytime at <a href="mailto:podcast@teamkodeco.com">podcast@teamkodeco.com</a>.</p>
+<p>The post <a href="https://www.kodeco.com/323802/surviving_layoffs-v2-s2-e11">Kodeco Podcast: Surviving Layoffs With Joey deVilla (V2, S2, E11)</a> appeared first on <a href="https://www.kodeco.com">Ray Wenderlich</a>.</p>]]></description>
+      <content:encoded><![CDATA[<p></p>
+<p>In this episode of the Kodeco Podcast, hosts Dru Freeman and Jennifer Bailey dive into the topic of surviving layoffs with their guest, Joey De Villa, a seasoned developer and developer advocate who has navigated the turbulent waters of job loss five times. Joey shares his unique experiences and strategies for bouncing back, from dealing with the emotional impact to practical tips on securing new opportunities. </p>
+<p>Tune in to hear his compelling stories, including the surprising coincidences and valuable lessons learned along the way. Whether you’re currently facing a layoff or just want to be prepared, this episode offers essential advice to help you turn a setback into a setup for success. Listen now for a candid conversation filled with wisdom, humor, and hope.</p>
+
+<p>[<a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">Subscribe in iTunes</a>] [<a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Listen in Spotify</a>] [<a href="https://www.kodeco.com/feed/podcast">RSS Feed</a>]</p>
+This episode is sponsored by monday dev, which helps R&amp;D teams manage every aspect of their software development lifecycle on a single platform. Sprints, bugs, product roadmaps — you name it. It integrates with Jira, Github, Gitlab, and Slack. Speed up your product delivery today! See it for yourself at <a href="monday.com/Kodeco">monday.com/Kodeco</a>.
+<p>Interested in sponsoring a podcast episode? Check out our <a href="https://offers.kodeco.com/advertise-with-kodeco">Advertise With Kodeco</a> page to find out how!</p>
+Show Notes
+<ul>
+<li><a href="https://www.kodeco.com/44653678-layoff-to-liftoff-surviving-downsizing-in-the-tech-industry">Layoff to Liftoff: Surviving Downsizing in the Tech Industry</a> by Joey deVilla</li>
+</ul>
+Contact Us
+<ul>
+<li><a href="https://twitter.com/PodcastDru">Dru Freeman</a> on X (Twitter)</li>
+<li><a href="https://www.twitter.com/JenDotCodes">Jennifer Bailey</a> on X (Twitter)</li>
+<li><a href="https://www.linkedin.com/in/joeydevilla/">Joey deVilla</a> on LinkedIn</li>
+<li><a href="mailto:podcast@teamkodeco.com">Email the Podcast Team</a></li>
+</ul>
+Where to Go From Here?
+<p>We hope you enjoyed this episode of our podcast. Be sure to <a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">subscribe in iTunes</a>, in <a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Spotify</a>, or on <a href="https://www.youtube.com/playlist?list=PL23Revp-82LJKOJBRnpwDIqJcSQ9fgsBP">YouTube</a> to get notified when the next episode comes out.</p>
+<p>We’d love to hear what you think about the podcast and any suggestions on what you’d like to hear in future episodes. Feel free to drop a comment here, or email us anytime at <a href="mailto:podcast@teamkodeco.com">podcast@teamkodeco.com</a>.</p>
+<p>The post <a href="https://www.kodeco.com/323802/surviving_layoffs-v2-s2-e11">Kodeco Podcast: Surviving Layoffs With Joey deVilla (V2, S2, E11)</a> appeared first on <a href="https://www.kodeco.com">Ray Wenderlich</a>.</p>]]></content:encoded>
+      <enclosure url="https://media.blubrry.com/raywenderlich/media.blubrry.com/raywenderlich/content.blubrry.com/raywenderlich/S2E11Surviving_Layoffs.mp3" length="60913316" type="audio/mpeg" />
+      <itunes:duration>0:42:14</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Kodeco</itunes:author>
+      <itunes:subtitle>Join hosts Dru Freeman and Jennifer Bailey on the Kodeco Podcast as they explore strategies for surviving layoffs with developer advocate Joey De Villa. Gain valuable insights and practical tips to navigate job loss and find new opportunities. Listen now!</itunes:subtitle>
+      <itunes:summary>Join hosts Dru Freeman and Jennifer Bailey on the Kodeco Podcast as they explore strategies for surviving layoffs with developer advocate Joey De Villa. Gain valuable insights and practical tips to navigate job loss and find new opportunities. Listen now!</itunes:summary>
+    </item>
+    <item>
+      <title>Kodeco Podcast: Making Seats at the Table (V2, S2, E10)</title>
+      <link>https://www.kodeco.com/323613/dei-v2-s2-e10</link>
+      <guid>https://www.kodeco.com/?p=323613</guid>
+      <dc:creator>Kodeco</dc:creator>
+      <pubDate>Thu, 30 May 2024 14:00:42 -0400</pubDate>
+      <description><![CDATA[<p></p>
+<p>We dig down deep as the entire podcast team is joined by Manda Frederick, formerly with Women who Code, and Aaron Douglas, head of Figma’s Desktop app engineering. We discuss the essential topics surrounding bias in the workplace.</p>
+
+<p>[<a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">Subscribe in iTunes</a>] [<a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Listen in Spotify</a>] [<a href="https://youtu.be/U63JtB7yXcI">Watch on YouTube</a>] [<a href="https://www.kodeco.com/feed/podcast">RSS Feed</a>]</p>
+<p>Interested in sponsoring a podcast episode? Check out our <a href="https://offers.kodeco.com/advertise-with-kodeco">Advertise With Kodeco</a> page to find out how!</p>
+Show Notes
+<ul>
+<li><a href="https://developers.google.com/womentechmakers/">Google Women Techmakers Program</a> – Main Page </li>
+<li><a href="https://www.youtube.com/watch?v=brjnJ1NFr1E&amp;ab_channel=MITSolve">Uncovering Hidden Biases</a> – YouTube</li>
+<li><a href="https://implicit.harvard.edu/implicit/takeatest.html">Harvard Bias Test</a> </li>
+<li><a href="https://outintech.com">Out in Tech</a> </li>
+<li><a href="https://www.amazon.com/So-You-Want-to-Talk-About-Race-audiobook/dp/B078XKB7B3">So You Want to Talk About Race</a> Ijeoma Oluo – Book</li>
+<li><a href="https://www.amazon.com/We-Should-All-Be-Feminists-audiobook/dp/B01NBMFT0I">We Should All Be Feminists</a> Chimamanda Ngoni Adichie – Book</li>
+<li><a href="https://www.amazon.com/NeuroTribes-Steve-Silberman-audiobook/dp/B013RK2D90">NeuroTribes: The Legacy of Autism and the Future of Neurodiversity</a> Steve Silberman – Book</li>
+<li><a href="https://www.amazon.com/How-Inclusive-Leader-Second-Belonging/dp/B0BFG63N4K">How to Be an Inclusive Leader</a> Jennifer Brown – Book</li>
+<li><a href="https://www.amazon.com/Diversity-Inclusion-Handbook-Sondra-Thiederman/dp/1885228619">The Diversity and Inclusion Handbook</a> Sondra Thiederman – Book </li>
+<li><a href="https://a.co/d/1KOMVve">Invisible Women: Data Bias in a World Designed for Men</a> Caroline Criado Perez – Book </li>
+<li><a href="https://a.co/d/eL9fwap">Think Black: A Memoir</a> Clyde W. Ford – Book </li>
+</ul>
+Contact Us
+<ul>
+<li><a href="https://twitter.com/PodcastDru">Dru Freeman</a> on X (Twitter)</li>
+<li><a href="https://twitter.com/SuzGupta">Susannah Skyer Gupta</a> on X (Twitter)</li>
+<li><a href="https://www.twitter.com/JenDotCodes">Jennifer Bailey</a> on X (Twitter)</li>
+<li><a href="https://www.linked.com/in/mandafrederick">Manda Frederick</a> on Linkedin</li>
+<li><a href="https://www.twitter.com/astralbodies">Aaron Douglas</a> on X (Twitter)</li>
+<li><a href="mailto:podcast@teamkodeco.com">Email the Podcast Team</a></li>
+</ul>
+Where to Go From Here?
+<p>We hope you enjoyed this episode of our podcast. Be sure to <a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">subscribe in iTunes</a>, in <a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Spotify</a>, or on <a href="https://www.youtube.com/playlist?list=PL23Revp-82LJKOJBRnpwDIqJcSQ9fgsBP">YouTube</a> to get notified when the next episode comes out.</p>
+<p>We’d love to hear what you think about the podcast, and any suggestions on what you’d like to hear in future episodes. Feel free to drop a comment here, or email us anytime at <a href="mailto:podcast@teamkodeco.com">podcast@teamkodeco.com</a>.</p>
+<p>The post <a href="https://www.kodeco.com/323613/dei-v2-s2-e10">Kodeco Podcast: Making Seats at the Table (V2, S2, E10)</a> appeared first on <a href="https://www.kodeco.com">Ray Wenderlich</a>.</p>]]></description>
+      <content:encoded><![CDATA[<p></p>
+<p>We dig down deep as the entire podcast team is joined by Manda Frederick, formerly with Women who Code, and Aaron Douglas, head of Figma’s Desktop app engineering. We discuss the essential topics surrounding bias in the workplace.</p>
+
+<p>[<a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">Subscribe in iTunes</a>] [<a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Listen in Spotify</a>] [<a href="https://youtu.be/U63JtB7yXcI">Watch on YouTube</a>] [<a href="https://www.kodeco.com/feed/podcast">RSS Feed</a>]</p>
+<p>Interested in sponsoring a podcast episode? Check out our <a href="https://offers.kodeco.com/advertise-with-kodeco">Advertise With Kodeco</a> page to find out how!</p>
+Show Notes
+<ul>
+<li><a href="https://developers.google.com/womentechmakers/">Google Women Techmakers Program</a> – Main Page </li>
+<li><a href="https://www.youtube.com/watch?v=brjnJ1NFr1E&amp;ab_channel=MITSolve">Uncovering Hidden Biases</a> – YouTube</li>
+<li><a href="https://implicit.harvard.edu/implicit/takeatest.html">Harvard Bias Test</a> </li>
+<li><a href="https://outintech.com">Out in Tech</a> </li>
+<li><a href="https://www.amazon.com/So-You-Want-to-Talk-About-Race-audiobook/dp/B078XKB7B3">So You Want to Talk About Race</a> Ijeoma Oluo – Book</li>
+<li><a href="https://www.amazon.com/We-Should-All-Be-Feminists-audiobook/dp/B01NBMFT0I">We Should All Be Feminists</a> Chimamanda Ngoni Adichie – Book</li>
+<li><a href="https://www.amazon.com/NeuroTribes-Steve-Silberman-audiobook/dp/B013RK2D90">NeuroTribes: The Legacy of Autism and the Future of Neurodiversity</a> Steve Silberman – Book</li>
+<li><a href="https://www.amazon.com/How-Inclusive-Leader-Second-Belonging/dp/B0BFG63N4K">How to Be an Inclusive Leader</a> Jennifer Brown – Book</li>
+<li><a href="https://www.amazon.com/Diversity-Inclusion-Handbook-Sondra-Thiederman/dp/1885228619">The Diversity and Inclusion Handbook</a> Sondra Thiederman – Book </li>
+<li><a href="https://a.co/d/1KOMVve">Invisible Women: Data Bias in a World Designed for Men</a> Caroline Criado Perez – Book </li>
+<li><a href="https://a.co/d/eL9fwap">Think Black: A Memoir</a> Clyde W. Ford – Book </li>
+</ul>
+Contact Us
+<ul>
+<li><a href="https://twitter.com/PodcastDru">Dru Freeman</a> on X (Twitter)</li>
+<li><a href="https://twitter.com/SuzGupta">Susannah Skyer Gupta</a> on X (Twitter)</li>
+<li><a href="https://www.twitter.com/JenDotCodes">Jennifer Bailey</a> on X (Twitter)</li>
+<li><a href="https://www.linked.com/in/mandafrederick">Manda Frederick</a> on Linkedin</li>
+<li><a href="https://www.twitter.com/astralbodies">Aaron Douglas</a> on X (Twitter)</li>
+<li><a href="mailto:podcast@teamkodeco.com">Email the Podcast Team</a></li>
+</ul>
+Where to Go From Here?
+<p>We hope you enjoyed this episode of our podcast. Be sure to <a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">subscribe in iTunes</a>, in <a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Spotify</a>, or on <a href="https://www.youtube.com/playlist?list=PL23Revp-82LJKOJBRnpwDIqJcSQ9fgsBP">YouTube</a> to get notified when the next episode comes out.</p>
+<p>We’d love to hear what you think about the podcast, and any suggestions on what you’d like to hear in future episodes. Feel free to drop a comment here, or email us anytime at <a href="mailto:podcast@teamkodeco.com">podcast@teamkodeco.com</a>.</p>
+<p>The post <a href="https://www.kodeco.com/323613/dei-v2-s2-e10">Kodeco Podcast: Making Seats at the Table (V2, S2, E10)</a> appeared first on <a href="https://www.kodeco.com">Ray Wenderlich</a>.</p>]]></content:encoded>
+      <enclosure url="https://media.blubrry.com/raywenderlich/media.blubrry.com/raywenderlich/content.blubrry.com/raywenderlich/S2E10RoomAtTheTable.mp3" length="27933243" type="audio/mpeg" />
+      <itunes:duration>0:46:31</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Kodeco</itunes:author>
+      <itunes:subtitle>We dig down deep as the entire podcast team is joined by Manda Frederick, formerly with Women who Code, and Aaron Douglas, head of Figma’s Desktop app engineering. We discuss the essential topics surrounding bias in the workplace.</itunes:subtitle>
+      <itunes:summary>We dig down deep as the entire podcast team is joined by Manda Frederick, formerly with Women who Code, and Aaron Douglas, head of Figma’s Desktop app engineering. We discuss the essential topics surrounding bias in the workplace.</itunes:summary>
+    </item>
+    <item>
+      <title>Kodeco Podcast: UIKit to SwiftUI (V2, S2, E9)</title>
+      <link>https://www.kodeco.com/323291/uikit-swiftui-v2-s2-e9</link>
+      <guid>https://www.kodeco.com/?p=323291</guid>
+      <dc:creator>Kodeco</dc:creator>
+      <pubDate>Thu, 09 May 2024 14:00:27 -0400</pubDate>
+      <description><![CDATA[<p></p>
+<p>After finding our way from XML to Jetpack Compose; Suz and Dru invite Danijela Vrzan to join them to help us see this from the iOS point of view and talk about the transition between UIKit and SwiftUI.</p>
+
+<p>[<a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">Subscribe in iTunes</a>] [<a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Listen in Spotify</a>] [<a href="https://youtu.be/U63JtB7yXcI">Watch on YouTube</a>] [<a href="https://www.kodeco.com/feed/podcast">RSS Feed</a>]</p>
+<p>Interested in sponsoring a podcast episode? Check out our <a href="https://offers.kodeco.com/advertise-with-kodeco">Advertise With Kodeco</a> page to find out how!</p>
+Show Notes
+<ul>
+<li><a href="https://www.danijelavrzan.com">Danijela’s Blog </a></li>
+<li><a href="https://bootcamp.kodeco.com/accelerator/ios-off-sale">Kodeco iOS Accelerator Bootcamp</a></li>
+<li><a href="https://developer.apple.com/documentation/swiftui/uiviewrepresentable"> UIViewRepresentable:</a> wrap a UIKit view in this in order to integrate it into a SwiftUI view</li>
+<li><a href="https://developer.apple.com/documentation/swiftui/uihostingcontroller"> UIHostingController:</a> use this to include a SwiftUI view into a UIKit view hierarchy</li>
+</ul>
+Contact Us
+<ul>
+<li><a href="https://twitter.com/PodcastDru">Dru Freeman</a> on X (Twitter)</li>
+<li><a href="https://twitter.com/SuzGupta">Susannah Skyer Gupta</a> on X (Twitter)</li>
+<li><a href="https://www.twitter.com/dvrzan">Danijela Vrzan</a> on X (Twitter)</li>
+<li><a href="mailto:podcast@teamkodeco.com">Email the Podcast Team</a></li>
+</ul>
+Where to Go From Here?
+<p>We hope you enjoyed this episode of our podcast. Be sure to <a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">subscribe in iTunes</a>, in <a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Spotify</a>, or on <a href="https://www.youtube.com/playlist?list=PL23Revp-82LJKOJBRnpwDIqJcSQ9fgsBP">YouTube</a> to get notified when the next episode comes out.</p>
+<p>We’d love to hear what you think about the podcast, and any suggestions on what you’d like to hear in future episodes. Feel free to drop a comment here, or email us anytime at <a href="mailto:podcast@teamkodeco.com">podcast@teamkodeco.com</a>.</p>
+<p>The post <a href="https://www.kodeco.com/323291/uikit-swiftui-v2-s2-e9">Kodeco Podcast: UIKit to SwiftUI (V2, S2, E9)</a> appeared first on <a href="https://www.kodeco.com">Ray Wenderlich</a>.</p>]]></description>
+      <content:encoded><![CDATA[<p></p>
+<p>After finding our way from XML to Jetpack Compose; Suz and Dru invite Danijela Vrzan to join them to help us see this from the iOS point of view and talk about the transition between UIKit and SwiftUI.</p>
+
+<p>[<a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">Subscribe in iTunes</a>] [<a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Listen in Spotify</a>] [<a href="https://youtu.be/U63JtB7yXcI">Watch on YouTube</a>] [<a href="https://www.kodeco.com/feed/podcast">RSS Feed</a>]</p>
+<p>Interested in sponsoring a podcast episode? Check out our <a href="https://offers.kodeco.com/advertise-with-kodeco">Advertise With Kodeco</a> page to find out how!</p>
+Show Notes
+<ul>
+<li><a href="https://www.danijelavrzan.com">Danijela’s Blog </a></li>
+<li><a href="https://bootcamp.kodeco.com/accelerator/ios-off-sale">Kodeco iOS Accelerator Bootcamp</a></li>
+<li><a href="https://developer.apple.com/documentation/swiftui/uiviewrepresentable"> UIViewRepresentable:</a> wrap a UIKit view in this in order to integrate it into a SwiftUI view</li>
+<li><a href="https://developer.apple.com/documentation/swiftui/uihostingcontroller"> UIHostingController:</a> use this to include a SwiftUI view into a UIKit view hierarchy</li>
+</ul>
+Contact Us
+<ul>
+<li><a href="https://twitter.com/PodcastDru">Dru Freeman</a> on X (Twitter)</li>
+<li><a href="https://twitter.com/SuzGupta">Susannah Skyer Gupta</a> on X (Twitter)</li>
+<li><a href="https://www.twitter.com/dvrzan">Danijela Vrzan</a> on X (Twitter)</li>
+<li><a href="mailto:podcast@teamkodeco.com">Email the Podcast Team</a></li>
+</ul>
+Where to Go From Here?
+<p>We hope you enjoyed this episode of our podcast. Be sure to <a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">subscribe in iTunes</a>, in <a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Spotify</a>, or on <a href="https://www.youtube.com/playlist?list=PL23Revp-82LJKOJBRnpwDIqJcSQ9fgsBP">YouTube</a> to get notified when the next episode comes out.</p>
+<p>We’d love to hear what you think about the podcast, and any suggestions on what you’d like to hear in future episodes. Feel free to drop a comment here, or email us anytime at <a href="mailto:podcast@teamkodeco.com">podcast@teamkodeco.com</a>.</p>
+<p>The post <a href="https://www.kodeco.com/323291/uikit-swiftui-v2-s2-e9">Kodeco Podcast: UIKit to SwiftUI (V2, S2, E9)</a> appeared first on <a href="https://www.kodeco.com">Ray Wenderlich</a>.</p>]]></content:encoded>
+      <enclosure url="https://media.blubrry.com/raywenderlich/media.blubrry.com/raywenderlich/content.blubrry.com/raywenderlich/S2E9_UIKit_to_SwiftUI.mp3" length="28419767" type="audio/mpeg" />
+      <itunes:duration>0:47:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Kodeco</itunes:author>
+      <itunes:subtitle>After finding our way from XML to Jetpack Compose; Suz and Dru invite Danijela Vrzan to join them to help us see this from the iOS point of view and see the transition between UIKit and SwiftUI.</itunes:subtitle>
+      <itunes:summary>After finding our way from XML to Jetpack Compose; Suz and Dru invite Danijela Vrzan to join them to help us see this from the iOS point of view and see the transition between UIKit and SwiftUI.</itunes:summary>
+    </item>
+    <item>
+      <title>Kodeco Podcast: Corporate vs Indie (V2, S2, E8)</title>
+      <link>https://www.kodeco.com/323166/corporate-indie-v2-s2-e8</link>
+      <guid>https://www.kodeco.com/?p=323166</guid>
+      <dc:creator>Kodeco</dc:creator>
+      <pubDate>Thu, 25 Apr 2024 14:00:30 -0400</pubDate>
+      <description><![CDATA[<p></p>
+<p><a href="https://www.iosdevhappyhour.com">iOSDevHappyHour</a> Host Mikaela Caron and <a href="https://www.phonepe.com">PhonePe</a> employee Bhagat Singh face off to talk about the differences between being an indie developer and a corporate developer. Join Dru and Jenn for this exciting episode!
+</p>
+
+<p>[<a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">Subscribe in iTunes</a>] [<a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Listen in Spotify</a>] [<a href="https://youtu.be/3wiWlLSewU4">Watch on YouTube</a>] [<a href="https://www.kodeco.com/feed/podcast">RSS Feed</a>]</p>
+<p>Interested in sponsoring a podcast episode? Check out our <a href="https://offers.kodeco.com/advertise-with-kodeco">Advertise With Kodeco</a> page to find out how!</p>
+Contact Us
+<ul>
+<li><a href="https://twitter.com/PodcastDru">Dru Freeman</a> on X (Twitter)</li>
+<li><a href="https://twitter.com/JennDotCodes">Jennifer Bailey</a> on X (Twitter)</li>
+<li><a href="https://mikaelacaron.com">Mikaela Caron</a> on the Internet</li>
+<li><a href="https://www.twitter.com/soulful_swift">Bhagat Singh</a> on X (Twitter)</li>
+<li><a href="mailto:podcast@teamkodeco.com">Email the Podcast Team</a></li>
+</ul>
+Where to Go From Here?
+<p>We hope you enjoyed this episode of our podcast. Be sure to <a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">subscribe in iTunes</a>, in <a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Spotify</a>, or on <a href="https://www.youtube.com/playlist?list=PL23Revp-82LJKOJBRnpwDIqJcSQ9fgsBP">YouTube</a> to get notified when the next episode comes out.</p>
+<p>We’d love to hear what you think about the podcast, and any suggestions on what you’d like to hear in future episodes. Feel free to drop a comment here, or email us anytime at <a href="mailto:podcast@teamkodeco.com">podcast@teamkodeco.com</a>.</p>
+<p>The post <a href="https://www.kodeco.com/323166/corporate-indie-v2-s2-e8">Kodeco Podcast: Corporate vs Indie (V2, S2, E8)</a> appeared first on <a href="https://www.kodeco.com">Ray Wenderlich</a>.</p>]]></description>
+      <content:encoded><![CDATA[<p></p>
+<p><a href="https://www.iosdevhappyhour.com">iOSDevHappyHour</a> Host Mikaela Caron and <a href="https://www.phonepe.com">PhonePe</a> employee Bhagat Singh face off to talk about the differences between being an indie developer and a corporate developer. Join Dru and Jenn for this exciting episode!<br />
+</p>
+
+<p>[<a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">Subscribe in iTunes</a>] [<a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Listen in Spotify</a>] [<a href="https://youtu.be/3wiWlLSewU4">Watch on YouTube</a>] [<a href="https://www.kodeco.com/feed/podcast">RSS Feed</a>]</p>
+<p>Interested in sponsoring a podcast episode? Check out our <a href="https://offers.kodeco.com/advertise-with-kodeco">Advertise With Kodeco</a> page to find out how!</p>
+Contact Us
+<ul>
+<li><a href="https://twitter.com/PodcastDru">Dru Freeman</a> on X (Twitter)</li>
+<li><a href="https://twitter.com/JennDotCodes">Jennifer Bailey</a> on X (Twitter)</li>
+<li><a href="https://mikaelacaron.com">Mikaela Caron</a> on the Internet</li>
+<li><a href="https://www.twitter.com/soulful_swift">Bhagat Singh</a> on X (Twitter)</li>
+<li><a href="mailto:podcast@teamkodeco.com">Email the Podcast Team</a></li>
+</ul>
+Where to Go From Here?
+<p>We hope you enjoyed this episode of our podcast. Be sure to <a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">subscribe in iTunes</a>, in <a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Spotify</a>, or on <a href="https://www.youtube.com/playlist?list=PL23Revp-82LJKOJBRnpwDIqJcSQ9fgsBP">YouTube</a> to get notified when the next episode comes out.</p>
+<p>We’d love to hear what you think about the podcast, and any suggestions on what you’d like to hear in future episodes. Feel free to drop a comment here, or email us anytime at <a href="mailto:podcast@teamkodeco.com">podcast@teamkodeco.com</a>.</p>
+<p>The post <a href="https://www.kodeco.com/323166/corporate-indie-v2-s2-e8">Kodeco Podcast: Corporate vs Indie (V2, S2, E8)</a> appeared first on <a href="https://www.kodeco.com">Ray Wenderlich</a>.</p>]]></content:encoded>
+      <enclosure url="https://media.blubrry.com/raywenderlich/media.blubrry.com/raywenderlich/content.blubrry.com/raywenderlich/S2E8-Freelance-v-corporate.mp3" length="26355971" type="audio/mpeg" />
+      <itunes:duration>0:43:54</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Kodeco</itunes:author>
+      <itunes:subtitle>Host Mikaela Caron and PhonePe employee Bhagat Singh face off to talk about the differences between being an indie developer and a corporate developer. Join Dru and Jenn for this exciting episode!</itunes:subtitle>
+      <itunes:summary>Host Mikaela Caron and PhonePe employee Bhagat Singh face off to talk about the differences between being an indie developer and a corporate developer. Join Dru and Jenn for this exciting episode!</itunes:summary>
+    </item>
+    <item>
+      <title>Kodeco Podcast V2, S2, E7: Favorite Apps for Mobile Development</title>
+      <link>https://www.kodeco.com/322901/favourite-apps-v2-s2-e7</link>
+      <guid>https://www.kodeco.com/?p=322901</guid>
+      <dc:creator>Kodeco</dc:creator>
+      <pubDate>Thu, 11 Apr 2024 14:00:31 -0400</pubDate>
+      <description><![CDATA[<p></p>
+<p>It’s a roundtable whirlwind when Fuad Kamal and Franklin Byaruhanga join Dru, Suz, and Jenn to discuss and list their favorite apps as developers.</p>
+<p>Fuad Kamal and Franklin Byaruhanga, seasoned contributors to Kodeco, share their insights on mobile app development tools and techniques. Fuad discusses his expertise in mobile strategies for health and fitness, while Franklin brings his background in telecommunications and open-source projects to the table. Listen in as they discuss their favorite development tools, experiences, and much more in a roundtable discussion aimed at helping developers navigate the evolving tech landscape.</p>
+
+<p>[<a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">Subscribe in iTunes</a>] [<a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Listen in Spotify</a>] [<a href="https://youtu.be/x3JzxGrS2cY">Watch on YouTube</a>] [<a href="https://www.kodeco.com/feed/podcast">RSS Feed</a>]</p>
+<p>Interested in sponsoring a podcast episode? Check out <a href="https://offers.kodeco.com/advertise-with-kodeco">Advertise With Kodeco</a> to find out how!</p>
+Show Notes
+Developers’ Favorite Apps
+IDEs
+<a href="https://developer.apple.com/xcode/">Xcode</a> Xcode 15 – Apple Developer
+<a href="https://developer.android.com/studio">Android Studio</a> Download Android Studio &amp; App Tools – Android Developers
+<a href="https://www.jetbrains.com/idea">IntelliJ IDEA</a> IntelliJ IDEA – the Leading Java and Kotlin IDE
+<a href="https://github.com/features/copilot">GitHub Copilot</a> Connect your Github account
+<a href="https://appinventor.mit.edu/">MIT App Inventor</a> MIT App Inventor
+Playgrounds
+<a href="https://developer.apple.com/swift-playgrounds/">Swift Playgrounds</a> Swift Playgrounds – Apple Developer
+<a href="https://developer.android.com/training/kotlinplayground">Kotlin Playground</a> Kotlin Playground  |  Android Developers
+UI / Design
+<a href="https://www.figma.com/">Figma</a> Figma – The Collaborative Interface Design Tool
+<a href="https://www.figma.com/figjam/">Figjam</a> The Online Collaborative Whiteboard for Teams
+<a href="https://revealapp.com/">Reveal</a> Reveal by Itty Bitty Apps
+<a href="https://www.omnigroup.com/omnigraffle/">OmniGraffle</a> Visual Communication Software To Make Pro Diagrams – OmniGraffle – The Omni Group
+<a href="https://www.canva.com/">Canva</a> Canva – Visual Suite for Everyone
+<a href="https://discord.com/invite/midjourney">Midjourney</a> Join the Midjourney Discord Server!
+Networking Endpoint / Client-Server Testing
+<a href="https://www.postman.com/">Postman</a> Postman API Platform | Sign Up for Free
+<a href="https://rapidapi.com/">RapidAPI (Previously Paw)</a> Rapid – The Next Generation API Hub
+<a href="https://swagger.io/">Swagger</a> API Documentation &amp; Design Tools for Teams | Swagger
+Examining Packet Content
+<a href="https://proxyman.io/">Proxyman</a> Proxyman · Debug, intercept &amp; mock HTTP with Proxyman
+<a href="https://www.charlesproxy.com/">Charles</a> Charles Web Debugging Proxy • HTTP Monitor / HTTP Proxy / HTTPS &amp; SSL Proxy / Reverse Proxy
+Documentation
+<a href="https://kapeli.com/dash">Dash</a> Dash for macOS – API Documentation Browser, Snippet Manager – Kapeli
+<a href="https://swiftui-lab.com/companion/">A Companion for SwiftUI</a> A Companion for SwiftUI
+Source Code Control / Git Clients
+<a href="https://www.git-tower.com/">Tower</a> Tower Git Client – The most powerful Git client for Mac and Windows
+<a href="https://git-fork.com/">Fork</a> Fork – a fast and friendly git client for Mac and Windows
+<a href="https://www.sourcetreeapp.com/">SourceTree</a> Sourcetree | Free Git GUI for Mac and Windows
+<a href="https://www.gitkraken.com/">GitKraken</a> GitKraken Legendary Git Tools | GitKraken
+<a href="https://desktop.github.com/">GitHub Desktop</a> GitHub Desktop
+<a href="https://www.atlassian.com/git/tutorials">Atlassian’s Git tutorials</a> Git Tutorials and Training | Atlassian Git Tutorial
+Comparisons / Merge Conflicts Resolution
+<a href="https://kaleidoscope.app/">Kaleidoscope</a> Git Diff and Merge Tool and Text Comparison | Kaleidoscope
+<a href="https://www.barebones.com/products/bbedit/">BBEdit</a> Bare Bones Software | BBEdit 15
+Notetaking
+<a href="https://bear.app/">Bear</a> Bear
+<a href="https://yliansoft.com/">Quiver</a> The Programmer’s Notebook – yliansoft
+<a href="https://www.barebones.com/products/bbedit/">BBEdit</a> Bare Bones Software | BBEdit 15
+TODOs
+<a href="https://habitica.com/static/home">Habitica</a> Habitica – Gamify Your Life
+Reading, Including PDFs
+<a href="https://notability.com/">Notability</a> Notability
+<a href="https://www.getnoteful.com/">Noteful</a> Noteful – Handwritten Notes, Paper &amp; PDF
+Calendaring
+<a href="https://calendly.com/">Calendly</a> Free Online Appointment Scheduling Software | Calendly
+<a href="https://flexibits.com/fantastical">Fantastical</a> Fantastical
+<a href="https://www.cozi.com/">Cozi</a> Cozi Family Organizer | Must-Have App For Families
+Contact Us
+<ul><li><a href="https://twitter.com/PodcastDru">Dru Freeman</a> on X (Twitter)</li>
+<li><a href="https://twitter.com/SuzGupta">Susannah Skyer Gupta</a> on X (Twitter)</li>
+<li><a href="https://twitter.com/JennDotCodes">Jennifer Bailey</a> on X (Twitter)</li>
+<li><a href="https://twitter.com/Flexronin">Fuad Kamal</a> on X (Twitter)</li>
+<li><a href="https://androiddev.social/@flexronin">Fuad Kamal</a> on Mastadon</li>
+<li><a href="https://www.linkedin.com/in/byaruhaf/">Franklin Byaruhanga</a> on LinkedIn</li>
+<li><a href="mailto:podcast@teamkodeco.com">Email the Podcast Team</a>
+Where to Go From Here?
+</li></ul><p>We hope you enjoyed this episode of our podcast. Be sure to <a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">subscribe in iTunes</a>, in <a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Spotify</a>, or on <a href="https://www.youtube.com/playlist?list=PL23Revp-82LJKOJBRnpwDIqJcSQ9fgsBP">YouTube</a> to get notified when the next episode comes out.</p>
+<p>We’d love to hear what you think about the podcast, and any suggestions on what you’d like to hear in future episodes. Feel free to drop a comment here, or email us anytime at <a href="mailto:podcast@teamkodeco.com">podcast@teamkodeco.com</a>.</p>
+<p>The post <a href="https://www.kodeco.com/322901/favourite-apps-v2-s2-e7">Kodeco Podcast V2, S2, E7: Favorite Apps for Mobile Development</a> appeared first on <a href="https://www.kodeco.com">Ray Wenderlich</a>.</p>]]></description>
+      <content:encoded><![CDATA[<p></p>
+<p>It’s a roundtable whirlwind when Fuad Kamal and Franklin Byaruhanga join Dru, Suz, <em>and</em> Jenn to discuss and list their favorite apps as developers.</p>
+<p>Fuad Kamal and Franklin Byaruhanga, seasoned contributors to Kodeco, share their insights on mobile app development tools and techniques. Fuad discusses his expertise in mobile strategies for health and fitness, while Franklin brings his background in telecommunications and open-source projects to the table. Listen in as they discuss their favorite development tools, experiences, and much more in a roundtable discussion aimed at helping developers navigate the evolving tech landscape.</p>
+
+<p>[<a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">Subscribe in iTunes</a>] [<a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Listen in Spotify</a>] [<a href="https://youtu.be/x3JzxGrS2cY">Watch on YouTube</a>] [<a href="https://www.kodeco.com/feed/podcast">RSS Feed</a>]</p>
+<p>Interested in sponsoring a podcast episode? Check out <a href="https://offers.kodeco.com/advertise-with-kodeco">Advertise With Kodeco</a> to find out how!</p>
+Show Notes
+Developers’ Favorite Apps
+IDEs
+<a href="https://developer.apple.com/xcode/">Xcode</a> Xcode 15 – Apple Developer
+<a href="https://developer.android.com/studio">Android Studio</a> Download Android Studio &amp; App Tools – Android Developers
+<a href="https://www.jetbrains.com/idea">IntelliJ IDEA</a> IntelliJ IDEA – the Leading Java and Kotlin IDE
+<a href="https://github.com/features/copilot">GitHub Copilot</a> Connect your Github account
+<a href="https://appinventor.mit.edu/">MIT App Inventor</a> MIT App Inventor
+Playgrounds
+<a href="https://developer.apple.com/swift-playgrounds/">Swift Playgrounds</a> Swift Playgrounds – Apple Developer
+<a href="https://developer.android.com/training/kotlinplayground">Kotlin Playground</a> Kotlin Playground  |  Android Developers
+UI / Design
+<a href="https://www.figma.com/">Figma</a> Figma – The Collaborative Interface Design Tool
+<a href="https://www.figma.com/figjam/">Figjam</a> The Online Collaborative Whiteboard for Teams
+<a href="https://revealapp.com/">Reveal</a> Reveal by Itty Bitty Apps
+<a href="https://www.omnigroup.com/omnigraffle/">OmniGraffle</a> Visual Communication Software To Make Pro Diagrams – OmniGraffle – The Omni Group
+<a href="https://www.canva.com/">Canva</a> Canva – Visual Suite for Everyone
+<a href="https://discord.com/invite/midjourney">Midjourney</a> Join the Midjourney Discord Server!
+Networking Endpoint / Client-Server Testing
+<a href="https://www.postman.com/">Postman</a> Postman API Platform | Sign Up for Free
+<a href="https://rapidapi.com/">RapidAPI (Previously Paw)</a> Rapid – The Next Generation API Hub
+<a href="https://swagger.io/">Swagger</a> API Documentation &amp; Design Tools for Teams | Swagger
+Examining Packet Content
+<a href="https://proxyman.io/">Proxyman</a> Proxyman · Debug, intercept &amp; mock HTTP with Proxyman
+<a href="https://www.charlesproxy.com/">Charles</a> Charles Web Debugging Proxy • HTTP Monitor / HTTP Proxy / HTTPS &amp; SSL Proxy / Reverse Proxy
+Documentation
+<a href="https://kapeli.com/dash">Dash</a> Dash for macOS – API Documentation Browser, Snippet Manager – Kapeli
+<a href="https://swiftui-lab.com/companion/">A Companion for SwiftUI</a> A Companion for SwiftUI
+Source Code Control / Git Clients
+<a href="https://www.git-tower.com/">Tower</a> Tower Git Client – The most powerful Git client for Mac and Windows
+<a href="https://git-fork.com/">Fork</a> Fork – a fast and friendly git client for Mac and Windows
+<a href="https://www.sourcetreeapp.com/">SourceTree</a> Sourcetree | Free Git GUI for Mac and Windows
+<a href="https://www.gitkraken.com/">GitKraken</a> GitKraken Legendary Git Tools | GitKraken
+<a href="https://desktop.github.com/">GitHub Desktop</a> GitHub Desktop
+<a href="https://www.atlassian.com/git/tutorials">Atlassian’s Git tutorials</a> Git Tutorials and Training | Atlassian Git Tutorial
+Comparisons / Merge Conflicts Resolution
+<a href="https://kaleidoscope.app/">Kaleidoscope</a> Git Diff and Merge Tool and Text Comparison | Kaleidoscope
+<a href="https://www.barebones.com/products/bbedit/">BBEdit</a> Bare Bones Software | BBEdit 15
+Notetaking
+<a href="https://bear.app/">Bear</a> Bear
+<a href="https://yliansoft.com/">Quiver</a> The Programmer’s Notebook – yliansoft
+<a href="https://www.barebones.com/products/bbedit/">BBEdit</a> Bare Bones Software | BBEdit 15
+TODOs
+<a href="https://habitica.com/static/home">Habitica</a> Habitica – Gamify Your Life
+Reading, Including PDFs
+<a href="https://notability.com/">Notability</a> Notability
+<a href="https://www.getnoteful.com/">Noteful</a> Noteful – Handwritten Notes, Paper &amp; PDF
+Calendaring
+<a href="https://calendly.com/">Calendly</a> Free Online Appointment Scheduling Software | Calendly
+<a href="https://flexibits.com/fantastical">Fantastical</a> Fantastical
+<a href="https://www.cozi.com/">Cozi</a> Cozi Family Organizer | Must-Have App For Families
+Contact Us
+<ul><li><a href="https://twitter.com/PodcastDru">Dru Freeman</a> on X (Twitter)</li>
+<li><a href="https://twitter.com/SuzGupta">Susannah Skyer Gupta</a> on X (Twitter)</li>
+<li><a href="https://twitter.com/JennDotCodes">Jennifer Bailey</a> on X (Twitter)</li>
+<li><a href="https://twitter.com/Flexronin">Fuad Kamal</a> on X (Twitter)</li>
+<li><a href="https://androiddev.social/@flexronin">Fuad Kamal</a> on Mastadon</li>
+<li><a href="https://www.linkedin.com/in/byaruhaf/">Franklin Byaruhanga</a> on LinkedIn</li>
+<li><a href="mailto:podcast@teamkodeco.com">Email the Podcast Team</a>
+Where to Go From Here?
+</li></ul><p>We hope you enjoyed this episode of our podcast. Be sure to <a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">subscribe in iTunes</a>, in <a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Spotify</a>, or on <a href="https://www.youtube.com/playlist?list=PL23Revp-82LJKOJBRnpwDIqJcSQ9fgsBP">YouTube</a> to get notified when the next episode comes out.</p>
+<p>We’d love to hear what you think about the podcast, and any suggestions on what you’d like to hear in future episodes. Feel free to drop a comment here, or email us anytime at <a href="mailto:podcast@teamkodeco.com">podcast@teamkodeco.com</a>.</p>
+<p>The post <a href="https://www.kodeco.com/322901/favourite-apps-v2-s2-e7">Kodeco Podcast V2, S2, E7: Favorite Apps for Mobile Development</a> appeared first on <a href="https://www.kodeco.com">Ray Wenderlich</a>.</p>]]></content:encoded>
+      <enclosure url="https://media.blubrry.com/raywenderlich/media.blubrry.com/raywenderlich/content.blubrry.com/raywenderlich/S2E7-FavouriteApps.mp3" length="34061256" type="audio/mpeg" />
+      <itunes:duration>0:56:43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Kodeco</itunes:author>
+      <itunes:subtitle>It's a roundtable whirlwind when Fuad Kamal and Franklin Byaruhanga join Dru, Suz,and Jenn to discuss and list their favorite apps as developers.</itunes:subtitle>
+      <itunes:summary>It's a roundtable whirlwind when Fuad Kamal and Franklin Byaruhanga join Dru, Suz,and Jenn to discuss and list their favorite apps as developers.</itunes:summary>
+    </item>
+    <item>
+      <title>Kodeco Podcast: XML vs Jetpack Compose (V2, S2, E6)</title>
+      <link>https://www.kodeco.com/322746/xml-jetpack-compose-v2-s2-e6</link>
+      <guid>https://www.kodeco.com/?p=322746</guid>
+      <dc:creator>Kodeco</dc:creator>
+      <pubDate>Thu, 28 Mar 2024 14:30:43 -0400</pubDate>
+      <description><![CDATA[<p></p>
+<p>Dru and Jenn are joined by AlexSullivan and Filip Babic to help understand the transition developers are making from old XML UIs into the new Jetpack Compose world.</p>
+
+<p>[<a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">Subscribe in iTunes</a>] [<a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Listen in Spotify</a>] [<a href="https://youtu.be/CfWs_ZFW_zg">Watch on YouTube</a>] [<a href="https://www.kodeco.com/feed/podcast">RSS Feed</a>]</p>
+Special thanks to this episode’s sponsor, <a href="https://porkbun.com/land/app-domain-dev-domain-foo-domain?coupon=APPDEVFOO1&amp;utm_source=Kodeco&amp;utm_medium=podcast&amp;utm_campaign=AppDevFoo24">Porkbun.com</a>. Porkbun is offering .app, .dev, or .foo domain names for only a dollar for the first year! They’re the perfect domain extensions for iOS, Android, or Flutter, developers creating the next great mobile app for 2024 and beyond. Showcase your latest project with instant credibility in the tech community and get your hard work noticed.
+<p>Interested in sponsoring a podcast episode? Check out our <a href="https://offers.kodeco.com/advertise-with-kodeco">Advertise With Kodeco</a> page to find out how!</p>
+Show Notes
+XML vs Jetpack Compose
+<ul><li><a href="https://www.kodeco.com/books/jetpack-compose-by-tutorials">Jetpack Compose by Tutorials</a> Book – Kodeco</li>
+<li><a href="https://www.kodeco.com/40153513-jetpack-compose-tutorial-for-android-getting-started">Getting Started with Jetpack Compose</a> Article – Kodeco</li>
+</ul>
+Contact Us
+<ul><li><a href="https://twitter.com/PodcastDru">Dru Freeman</a> on X (Twitter)</li>
+<li><a href="https://twitter.com/JennDotCodes">Jennifer Bailey</a> on X (Twitter)</li>
+<li><a href="https://twitter.com/AlexSullivan444">Alex Sullivan</a> on X (Twitter)</li>
+<li><a href="https://www.linkedin.com/in/filbabic/">Filip Babic</a> on LinkedIn</li>
+<li><a href="mailto:podcast@teamkodeco.com">Email the Podcast Team</a></li>
+</ul>
+Where to Go From Here?
+<p>We hope you enjoyed this episode of our podcast. Be sure to <a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">subscribe in iTunes</a>, in <a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Spotify</a>, or on <a href="https://www.youtube.com/playlist?list=PL23Revp-82LJKOJBRnpwDIqJcSQ9fgsBP">YouTube</a> to get notified when the next episode comes out.</p>
+<p>We’d love to hear what you think about the podcast, and any suggestions on what you’d like to hear in future episodes. Feel free to drop a comment here, or email us anytime at <a href="mailto:podcast@teamkodeco.com">podcast@teamkodeco.com</a>.</p>
+<p>The post <a href="https://www.kodeco.com/322746/xml-jetpack-compose-v2-s2-e6">Kodeco Podcast: XML vs Jetpack Compose (V2, S2, E6)</a> appeared first on <a href="https://www.kodeco.com">Ray Wenderlich</a>.</p>]]></description>
+      <content:encoded><![CDATA[<p></p>
+<p>Dru and Jenn are joined by AlexSullivan and Filip Babic to help understand the transition developers are making from old XML UIs into the new Jetpack Compose world.<br /></p>
+
+<p>[<a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">Subscribe in iTunes</a>] [<a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Listen in Spotify</a>] [<a href="https://youtu.be/CfWs_ZFW_zg">Watch on YouTube</a>] [<a href="https://www.kodeco.com/feed/podcast">RSS Feed</a>]</p>
+Special thanks to this episode’s sponsor, <a href="https://porkbun.com/land/app-domain-dev-domain-foo-domain?coupon=APPDEVFOO1&amp;utm_source=Kodeco&amp;utm_medium=podcast&amp;utm_campaign=AppDevFoo24">Porkbun.com</a>. Porkbun is offering .app, .dev, or .foo domain names for only a dollar for the first year! They’re the perfect domain extensions for iOS, Android, or Flutter, developers creating the next great mobile app for 2024 and beyond. Showcase your latest project with instant credibility in the tech community and get your hard work noticed.
+<p>Interested in sponsoring a podcast episode? Check out our <a href="https://offers.kodeco.com/advertise-with-kodeco">Advertise With Kodeco</a> page to find out how!</p>
+Show Notes
+XML vs Jetpack Compose
+<ul><li><a href="https://www.kodeco.com/books/jetpack-compose-by-tutorials">Jetpack Compose by Tutorials</a> Book – Kodeco</li>
+<li><a href="https://www.kodeco.com/40153513-jetpack-compose-tutorial-for-android-getting-started">Getting Started with Jetpack Compose</a> Article – Kodeco</li>
+</ul>
+Contact Us
+<ul><li><a href="https://twitter.com/PodcastDru">Dru Freeman</a> on X (Twitter)</li>
+<li><a href="https://twitter.com/JennDotCodes">Jennifer Bailey</a> on X (Twitter)</li>
+<li><a href="https://twitter.com/AlexSullivan444">Alex Sullivan</a> on X (Twitter)</li>
+<li><a href="https://www.linkedin.com/in/filbabic/">Filip Babic</a> on LinkedIn</li>
+<li><a href="mailto:podcast@teamkodeco.com">Email the Podcast Team</a></li>
+</ul>
+Where to Go From Here?
+<p>We hope you enjoyed this episode of our podcast. Be sure to <a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">subscribe in iTunes</a>, in <a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Spotify</a>, or on <a href="https://www.youtube.com/playlist?list=PL23Revp-82LJKOJBRnpwDIqJcSQ9fgsBP">YouTube</a> to get notified when the next episode comes out.</p>
+<p>We’d love to hear what you think about the podcast, and any suggestions on what you’d like to hear in future episodes. Feel free to drop a comment here, or email us anytime at <a href="mailto:podcast@teamkodeco.com">podcast@teamkodeco.com</a>.</p>
+<p>The post <a href="https://www.kodeco.com/322746/xml-jetpack-compose-v2-s2-e6">Kodeco Podcast: XML vs Jetpack Compose (V2, S2, E6)</a> appeared first on <a href="https://www.kodeco.com">Ray Wenderlich</a>.</p>]]></content:encoded>
+      <enclosure url="https://media.blubrry.com/raywenderlich/media.blubrry.com/raywenderlich/content.blubrry.com/raywenderlich/S2E6-XML_Jetpack_mixdown.mp3" length="24612470" type="audio/mpeg" />
+      <itunes:duration>0:41:00</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Kodeco</itunes:author>
+      <itunes:subtitle>Dru and Jenn are joined by AlexSullivan and Filip Babic to help understand the transition developers are making from old XML UIs into the new Jetpack Compose world.</itunes:subtitle>
+      <itunes:summary>Dru and Jenn are joined by AlexSullivan and Filip Babic to help understand the transition developers are making from old XML UIs into the new Jetpack Compose world.</itunes:summary>
+    </item>
+    <item>
+      <title>Kodeco Podcast: Getting Your App in the App Store (V2, S2, E5)</title>
+      <link>https://www.kodeco.com/322238/app-in-app-store-v2-s2-e5</link>
+      <guid>https://www.kodeco.com/?p=322238</guid>
+      <dc:creator>Kodeco</dc:creator>
+      <pubDate>Thu, 15 Feb 2024 14:30:10 -0500</pubDate>
+      <description><![CDATA[<p></p>
+<p>Professor Brad Ashburn joins Dru and Suz to talk about the trials and tribulations in his journey from writing an iOS app to getting it published in the Apple App Store.</p>
+
+<p>[<a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">Subscribe in iTunes</a>] [<a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Listen in Spotify</a>] [<a href="https://youtu.be/CfWs_ZFW_zg">Watch on YouTube</a>] [<a href="https://www.kodeco.com/feed/podcast">RSS Feed</a>]</p>
+Special thanks to this episode’s sponsor, <a href="https://porkbun.com/land/app-domain-dev-domain-foo-domain?coupon=APPDEVFOO1&amp;utm_source=Kodeco&amp;utm_medium=podcast&amp;utm_campaign=AppDevFoo24">Porkbun.com</a>. Porkbun is offering .app, .dev, or .foo domain names for only a dollar for the first year! They’re the perfect domain extensions for iOS, Android, or Flutter, developers creating the next great mobile app for 2024 and beyond. Showcase your latest project with instant credibility in the tech community and get your hard work noticed.
+<p>Interested in sponsoring a podcast episode? Check out our <a href="https://offers.kodeco.com/advertise-with-kodeco">Advertise With Kodeco</a> page to find out how!</p>
+Show Notes
+Get Your App in the App Store
+<ul><li><a href="https://www.kodeco.com/books/ios-app-distribution-best-practices">iOS App Distribution &amp; Best Practices</a> Book – Kodeco</li>
+<li><a href="https://www.kodeco.com/books/android-app-distribution">Android App Distribution</a> Book – Kodeco</li>
+<li><a href="https://www.kodeco.com/39089753-ios-app-distribution">iOS App Distribution</a> Course – Kodeco</li>
+<li><a href="https://discord.com/invite/ZTUmDxX">Kodeco Discord Channel for app beta testers</a> Discord – Kodeco</li>
+<li><a href="https://www.bradashburn.com/">Brad Ashburn and his Apps</a> Home Page – Brad Ashburn</li>
+<li><a href="https://developer.apple.com/app-store-connect/">App Store Connect</a> Web Portal – Apple</li>
+<li><a href="https://developer.apple.com/app-store/review/guidelines/">App Store Guidelines</a> Developer Documentation – Apple</li>
+<li><a href="https://searchads.apple.com/">Apple Search Ads</a> Web Portal – Apple</li>
+</ul>
+Contact Us
+<ul><li><a href="https://twitter.com/PodcastDru">Dru Freeman</a> on X (Twitter)</li>
+<li><a href="https://twitter.com/SuzGupta">Susannah Skyer Gupta</a> on X (Twitter)</li>
+<li><a href="https://twitter.com/BradAshburn">Brad Ashburn</a> on X (Twitter)</li>
+<li><a href="mailto:podcast@teamkodeco.com">Email the Podcast Team</a></li>
+</ul>
+Where to Go From Here?
+<p>We hope you enjoyed this episode of our podcast. Be sure to <a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">subscribe in iTunes</a>, in <a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Spotify</a>, or on <a href="https://www.youtube.com/playlist?list=PL23Revp-82LJKOJBRnpwDIqJcSQ9fgsBP">YouTube</a> to get notified when the next episode comes out.</p>
+<p>We’d love to hear what you think about the podcast, and any suggestions on what you’d like to hear in future episodes. Feel free to drop a comment here, or email us anytime at <a href="mailto:podcast@teamkodeco.com">podcast@teamkodeco.com</a>.</p>
+<p>The post <a href="https://www.kodeco.com/322238/app-in-app-store-v2-s2-e5">Kodeco Podcast: Getting Your App in the App Store (V2, S2, E5)</a> appeared first on <a href="https://www.kodeco.com">Ray Wenderlich</a>.</p>]]></description>
+      <content:encoded><![CDATA[<p></p>
+<p>Professor Brad Ashburn joins Dru and Suz to talk about the trials and tribulations in his journey from writing an iOS app to getting it published in the Apple App Store.<br /></p>
+
+<p>[<a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">Subscribe in iTunes</a>] [<a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Listen in Spotify</a>] [<a href="https://youtu.be/CfWs_ZFW_zg">Watch on YouTube</a>] [<a href="https://www.kodeco.com/feed/podcast">RSS Feed</a>]</p>
+Special thanks to this episode’s sponsor, <a href="https://porkbun.com/land/app-domain-dev-domain-foo-domain?coupon=APPDEVFOO1&amp;utm_source=Kodeco&amp;utm_medium=podcast&amp;utm_campaign=AppDevFoo24">Porkbun.com</a>. Porkbun is offering .app, .dev, or .foo domain names for only a dollar for the first year! They’re the perfect domain extensions for iOS, Android, or Flutter, developers creating the next great mobile app for 2024 and beyond. Showcase your latest project with instant credibility in the tech community and get your hard work noticed.
+<p>Interested in sponsoring a podcast episode? Check out our <a href="https://offers.kodeco.com/advertise-with-kodeco">Advertise With Kodeco</a> page to find out how!</p>
+Show Notes
+Get Your App in the App Store
+<ul><li><a href="https://www.kodeco.com/books/ios-app-distribution-best-practices">iOS App Distribution &amp; Best Practices</a> Book – Kodeco</li>
+<li><a href="https://www.kodeco.com/books/android-app-distribution">Android App Distribution</a> Book – Kodeco</li>
+<li><a href="https://www.kodeco.com/39089753-ios-app-distribution">iOS App Distribution</a> Course – Kodeco</li>
+<li><a href="https://discord.com/invite/ZTUmDxX">Kodeco Discord Channel for app beta testers</a> Discord – Kodeco</li>
+<li><a href="https://www.bradashburn.com/">Brad Ashburn and his Apps</a> Home Page – Brad Ashburn</li>
+<li><a href="https://developer.apple.com/app-store-connect/">App Store Connect</a> Web Portal – Apple</li>
+<li><a href="https://developer.apple.com/app-store/review/guidelines/">App Store Guidelines</a> Developer Documentation – Apple</li>
+<li><a href="https://searchads.apple.com/">Apple Search Ads</a> Web Portal – Apple</li>
+</ul>
+Contact Us
+<ul><li><a href="https://twitter.com/PodcastDru">Dru Freeman</a> on X (Twitter)</li>
+<li><a href="https://twitter.com/SuzGupta">Susannah Skyer Gupta</a> on X (Twitter)</li>
+<li><a href="https://twitter.com/BradAshburn">Brad Ashburn</a> on X (Twitter)</li>
+<li><a href="mailto:podcast@teamkodeco.com">Email the Podcast Team</a></li>
+</ul>
+Where to Go From Here?
+<p>We hope you enjoyed this episode of our podcast. Be sure to <a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">subscribe in iTunes</a>, in <a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Spotify</a>, or on <a href="https://www.youtube.com/playlist?list=PL23Revp-82LJKOJBRnpwDIqJcSQ9fgsBP">YouTube</a> to get notified when the next episode comes out.</p>
+<p>We’d love to hear what you think about the podcast, and any suggestions on what you’d like to hear in future episodes. Feel free to drop a comment here, or email us anytime at <a href="mailto:podcast@teamkodeco.com">podcast@teamkodeco.com</a>.</p>
+<p>The post <a href="https://www.kodeco.com/322238/app-in-app-store-v2-s2-e5">Kodeco Podcast: Getting Your App in the App Store (V2, S2, E5)</a> appeared first on <a href="https://www.kodeco.com">Ray Wenderlich</a>.</p>]]></content:encoded>
+      <enclosure url="https://media.blubrry.com/raywenderlich/media.blubrry.com/raywenderlich/content.blubrry.com/raywenderlich/S02E05_AppStore.mp3" length="27030060" type="audio/mpeg" />
+      <itunes:duration>0:45:01</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Kodeco</itunes:author>
+      <itunes:subtitle>Professor Brad Ashburn joins Dru and Suz to talk about the trials and tribulations in his journey from writing an iOS app to getting it published in the Apple AppStore.</itunes:subtitle>
+      <itunes:summary>Professor Brad Ashburn joins Dru and Suz to talk about the trials and tribulations in his journey from writing an iOS app to getting it published in the Apple AppStore.</itunes:summary>
+    </item>
+    <item>
+      <title>Kodeco Podcast: Leveling Up as a Developer (V2, S2 E4)</title>
+      <link>https://www.kodeco.com/322187/leveling-up-v2-s2-e4</link>
+      <guid>https://www.kodeco.com/?p=322187</guid>
+      <dc:creator>Kodeco</dc:creator>
+      <pubDate>Thu, 01 Feb 2024 17:31:55 -0500</pubDate>
+      <description><![CDATA[<p></p>
+<p>How do you level up in your development career? If you’re interested in how to upskill from a junior-level developer to a senior dev, you’ll get great advice here from people who have been there themselves. Guests rain down on us as Harlan Kellaway, Ben MacKinnon, and Adrian Strahan join Jenn and Dru to talk about the path from climbing the developer rungs from Junior to Senior.</p>
+
+<p>[<a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">Subscribe in iTunes</a>] [<a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Listen in Spotify</a>] [<a href="https://youtu.be/CfWs_ZFW_zg">Watch on YouTube</a>] [<a href="https://www.kodeco.com/feed/podcast">RSS Feed</a>]</p>
+<p>Interested in sponsoring a podcast episode? Check out our <a href="https://offers.kodeco.com/advertise-with-kodeco">Advertise With Kodeco</a> page to find out how!</p>
+Show Notes
+Leveling Up
+<ul><li><a href="https://www.kodeco.com/books/hack-your-job-search">Hack Your Job Search</a> – Kodeco</li>
+<li><a href="https://www.kodeco.com/39765245-continuous-learning-strategies-for-successful-developers">Continuous Learning Strategies for Successful Developers</a> – Kodeco</li>
+<li><a href="https://www.kodeco.com/38327766-when-can-i-call-myself-a-senior-developer">When Can I Call Myself a Senior Developer</a> – Kodeco</li>
+</ul>
+Contact Us
+<ul><li><a href="https://twitter.com/PodcastDru">Dru Freeman</a> on Twitter</li>
+<li><a href="https://twitter.com/SuzGupta">Susannah Skyer Gupta</a> on Twitter</li>
+<li><a href="https://twitter.com/JennDotCodes">Jennifer Bailey</a> on Twitter</li>
+<li><a href="https://twitter.com/HarlanKellaway">Harlan Kellaway</a> on Twitter
+</li><li>
+</li><li><a href="https://twitter.com/Dover8">Ben MacKinnon</a> on Twitter
+</li><li>
+</li><li><a href="https://twitter.com/adrianstrahan">Adrian Strahan</a> on Twitter
+</li><li>
+</li><li><a href="mailto:podcast@teamkodeco.com">Email the Podcast Team</a></li>
+</ul>
+Where to Go From Here?
+<p>We hope you enjoyed this episode of our podcast. Be sure to <a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">subscribe in iTunes</a>, in <a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Spotify</a>, or on <a href="https://www.youtube.com/playlist?list=PL23Revp-82LJKOJBRnpwDIqJcSQ9fgsBP">YouTube</a> to get notified when the next episode comes out.</p>
+<p>We’d love to hear what you think about the podcast, and any suggestions on what you’d like to hear in future episodes. Feel free to drop a comment here, or email us anytime at <a href="mailto:podcast@teamkodeco.com">podcast@teamkodeco.com</a>.</p>
+<p>The post <a href="https://www.kodeco.com/322187/leveling-up-v2-s2-e4">Kodeco Podcast: Leveling Up as a Developer (V2, S2 E4)</a> appeared first on <a href="https://www.kodeco.com">Ray Wenderlich</a>.</p>]]></description>
+      <content:encoded><![CDATA[<p></p>
+<p>How do you level up in your development career? If you’re interested in how to upskill from a junior-level developer to a senior dev, you’ll get great advice here from people who have been there themselves. Guests rain down on us as Harlan Kellaway, Ben MacKinnon, and Adrian Strahan join Jenn and Dru to talk about the path from climbing the developer rungs from Junior to Senior.<br /></p>
+
+<p>[<a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">Subscribe in iTunes</a>] [<a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Listen in Spotify</a>] [<a href="https://youtu.be/CfWs_ZFW_zg">Watch on YouTube</a>] [<a href="https://www.kodeco.com/feed/podcast">RSS Feed</a>]</p>
+<p>Interested in sponsoring a podcast episode? Check out our <a href="https://offers.kodeco.com/advertise-with-kodeco">Advertise With Kodeco</a> page to find out how!</p>
+Show Notes
+Leveling Up
+<ul><li><a href="https://www.kodeco.com/books/hack-your-job-search">Hack Your Job Search</a> – Kodeco</li>
+<li><a href="https://www.kodeco.com/39765245-continuous-learning-strategies-for-successful-developers">Continuous Learning Strategies for Successful Developers</a> – Kodeco</li>
+<li><a href="https://www.kodeco.com/38327766-when-can-i-call-myself-a-senior-developer">When Can I Call Myself a Senior Developer</a> – Kodeco</li>
+</ul>
+Contact Us
+<ul><li><a href="https://twitter.com/PodcastDru">Dru Freeman</a> on Twitter</li>
+<li><a href="https://twitter.com/SuzGupta">Susannah Skyer Gupta</a> on Twitter</li>
+<li><a href="https://twitter.com/JennDotCodes">Jennifer Bailey</a> on Twitter</li>
+<li><a href="https://twitter.com/HarlanKellaway">Harlan Kellaway</a> on Twitter
+</li><li>
+</li><li><a href="https://twitter.com/Dover8">Ben MacKinnon</a> on Twitter
+</li><li>
+</li><li><a href="https://twitter.com/adrianstrahan">Adrian Strahan</a> on Twitter
+</li><li>
+</li><li><a href="mailto:podcast@teamkodeco.com">Email the Podcast Team</a></li>
+</ul>
+Where to Go From Here?
+<p>We hope you enjoyed this episode of our podcast. Be sure to <a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">subscribe in iTunes</a>, in <a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Spotify</a>, or on <a href="https://www.youtube.com/playlist?list=PL23Revp-82LJKOJBRnpwDIqJcSQ9fgsBP">YouTube</a> to get notified when the next episode comes out.</p>
+<p>We’d love to hear what you think about the podcast, and any suggestions on what you’d like to hear in future episodes. Feel free to drop a comment here, or email us anytime at <a href="mailto:podcast@teamkodeco.com">podcast@teamkodeco.com</a>.</p>
+<p>The post <a href="https://www.kodeco.com/322187/leveling-up-v2-s2-e4">Kodeco Podcast: Leveling Up as a Developer (V2, S2 E4)</a> appeared first on <a href="https://www.kodeco.com">Ray Wenderlich</a>.</p>]]></content:encoded>
+      <enclosure url="https://media.blubrry.com/raywenderlich/media.blubrry.com/raywenderlich/content.blubrry.com/raywenderlich/V2_S2_E4_LevelingUp.mp3" length="27554082" type="audio/mpeg" />
+      <itunes:duration>0:45:54</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Kodeco</itunes:author>
+      <itunes:subtitle>Guests rain down on us as Harlan Kellaway, Ben MacKinnon, and Adrian Strahan join Jenn and Dru to talk about the path from climbing the developer rungs from Junior to Senior.</itunes:subtitle>
+      <itunes:summary>Guests rain down on us as Harlan Kellaway, Ben MacKinnon, and Adrian Strahan join Jenn and Dru to talk about the path from climbing the developer rungs from Junior to Senior.</itunes:summary>
+    </item>
+    <item>
+      <title>Kodeco Podcast: Putting AI to Use in Software Development (V2, S2 E3)</title>
+      <link>https://www.kodeco.com/322069/look-into-ai-v2-s2-e3</link>
+      <guid>https://www.kodeco.com/?p=322069</guid>
+      <dc:creator>Kodeco</dc:creator>
+      <pubDate>Thu, 18 Jan 2024 14:00:18 -0500</pubDate>
+      <description><![CDATA[<p></p>
+<p>It’s all AI this episode as Mina Gerges and Dan Ilies take all three of our hosts down the rabbit hole. Join Dru, Suz, and Jenn for an amazing episode.</p>
+
+<p>[<a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">Subscribe in iTunes</a>] [<a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Listen in Spotify</a>] [<a href="https://youtu.be/ciQ7Pm97z_g">Watch on YouTube</a>] [<a href="https://www.kodeco.com/feed/podcast">RSS Feed</a>]</p>
+<p>Interested in sponsoring a podcast episode? Check out our <a href="https://offers.kodeco.com/advertise-with-kodeco">Advertise With Kodeco</a> page to find out how!</p>
+Show Notes
+AI
+<ul><li><a href="https://openai.com/blog/introducing-gpts">Introducing GPTs</a></li>
+<li><a href="https://www.kodeco.com/41989083-the-do-s-and-don-ts-of-using-ai-in-software-development">The Do’s and Don’ts of Using AI in Software Development</a></li>
+<li><a href="https://youtu.be/P_ZWMfokA2Y?si=KpbO-roxkBvep-Nn">Building a Mobile App in 2 DAYS with AI + speaking on stage about it.</a></li>
+<li><a href="https://code.visualstudio.com/docs/editor/github-copilot">GitHub Copilot in Visual Studio Code</a></li>
+<li><a href="http://playground.ai/">Playground AI image generator</a></li>
+<li><a href="https://help.figma.com/hc/en-us/articles/16822138920343-Use-AI-tools-in-Figma">FigJam: Figma AI</a></li>
+<li><a href="https://xcode-ai.com">CodeAI: AI for Xcode</a></li>
+</ul>
+Contact Us
+<ul><li><a href="https://twitter.com/PodcastDru">Dru Freeman</a> on Twitter</li>
+<li><a href="https://twitter.com/SuzGupta">Susannah Skyer Gupta</a> on Twitter</li>
+<li><a href="https://twitter.com/JennDotCodes">Jennifer Bailey</a> on Twitter</li>
+<li><a href="https://twitter.com/m_gerges13">Mina Gerges</a> on Twitter
+</li><li>
+</li><li><a href="https://www.instagram.com/mobiledevlife/">Dan Ilies</a> on Instagram
+</li><li>
+</li><li><a href="mailto:podcast@teamkodeco.com">Email the Podcast Team</a></li>
+</ul>
+Where to Go From Here?
+<p>We hope you enjoyed this episode of our podcast. Be sure to <a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">subscribe in iTunes</a>, in <a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Spotify</a>, or on <a href="https://www.youtube.com/playlist?list=PL23Revp-82LJKOJBRnpwDIqJcSQ9fgsBP">YouTube</a> to get notified when the next episode comes out.</p>
+<p>We’d love to hear what you think about the podcast, and any suggestions on what you’d like to hear in future episodes. Feel free to drop a comment here, or email us anytime at <a href="mailto:podcast@teamkodeco.com">podcast@teamkodeco.com</a>.</p>
+<p>The post <a href="https://www.kodeco.com/322069/look-into-ai-v2-s2-e3">Kodeco Podcast: Putting AI to Use in Software Development (V2, S2 E3)</a> appeared first on <a href="https://www.kodeco.com">Ray Wenderlich</a>.</p>]]></description>
+      <content:encoded><![CDATA[<p></p>
+<p>It’s all AI this episode as Mina Gerges and Dan Ilies take all three of our hosts down the rabbit hole. Join Dru, Suz, and Jenn for an amazing episode.<br /></p>
+
+<p>[<a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">Subscribe in iTunes</a>] [<a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Listen in Spotify</a>] [<a href="https://youtu.be/ciQ7Pm97z_g">Watch on YouTube</a>] [<a href="https://www.kodeco.com/feed/podcast">RSS Feed</a>]</p>
+<p>Interested in sponsoring a podcast episode? Check out our <a href="https://offers.kodeco.com/advertise-with-kodeco">Advertise With Kodeco</a> page to find out how!</p>
+Show Notes
+AI
+<ul><li><a href="https://openai.com/blog/introducing-gpts">Introducing GPTs</a></li>
+<li><a href="https://www.kodeco.com/41989083-the-do-s-and-don-ts-of-using-ai-in-software-development">The Do’s and Don’ts of Using AI in Software Development</a></li>
+<li><a href="https://youtu.be/P_ZWMfokA2Y?si=KpbO-roxkBvep-Nn">Building a Mobile App in 2 DAYS with AI + speaking on stage about it.</a></li>
+<li><a href="https://code.visualstudio.com/docs/editor/github-copilot">GitHub Copilot in Visual Studio Code</a></li>
+<li><a href="http://playground.ai/">Playground AI image generator</a></li>
+<li><a href="https://help.figma.com/hc/en-us/articles/16822138920343-Use-AI-tools-in-Figma">FigJam: Figma AI</a></li>
+<li><a href="https://xcode-ai.com">CodeAI: AI for Xcode</a></li>
+</ul>
+Contact Us
+<ul><li><a href="https://twitter.com/PodcastDru">Dru Freeman</a> on Twitter</li>
+<li><a href="https://twitter.com/SuzGupta">Susannah Skyer Gupta</a> on Twitter</li>
+<li><a href="https://twitter.com/JennDotCodes">Jennifer Bailey</a> on Twitter</li>
+<li><a href="https://twitter.com/m_gerges13">Mina Gerges</a> on Twitter
+</li><li>
+</li><li><a href="https://www.instagram.com/mobiledevlife/">Dan Ilies</a> on Instagram
+</li><li>
+</li><li><a href="mailto:podcast@teamkodeco.com">Email the Podcast Team</a></li>
+</ul>
+Where to Go From Here?
+<p>We hope you enjoyed this episode of our podcast. Be sure to <a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">subscribe in iTunes</a>, in <a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Spotify</a>, or on <a href="https://www.youtube.com/playlist?list=PL23Revp-82LJKOJBRnpwDIqJcSQ9fgsBP">YouTube</a> to get notified when the next episode comes out.</p>
+<p>We’d love to hear what you think about the podcast, and any suggestions on what you’d like to hear in future episodes. Feel free to drop a comment here, or email us anytime at <a href="mailto:podcast@teamkodeco.com">podcast@teamkodeco.com</a>.</p>
+<p>The post <a href="https://www.kodeco.com/322069/look-into-ai-v2-s2-e3">Kodeco Podcast: Putting AI to Use in Software Development (V2, S2 E3)</a> appeared first on <a href="https://www.kodeco.com">Ray Wenderlich</a>.</p>]]></content:encoded>
+      <enclosure url="https://media.blubrry.com/raywenderlich/media.blubrry.com/raywenderlich/content.blubrry.com/raywenderlich/Kodeco_V2_S2_E3_AI_v2.mp3" length="26895171" type="audio/mpeg" />
+      <itunes:duration>0:44:48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Kodeco</itunes:author>
+      <itunes:subtitle>It's all AI this episode as Mina Gerges and Dan Ilies take all three of our hosts down the rabbit hole. Join Dru, Suz, and Jenn for an amazing episode.</itunes:subtitle>
+      <itunes:summary>It's all AI this episode as Mina Gerges and Dan Ilies take all three of our hosts down the rabbit hole. Join Dru, Suz, and Jenn for an amazing episode.</itunes:summary>
+    </item>
+    <item>
+      <title>Kodeco Podcast: Moving to Godot – Podcast V2, S2 E2</title>
+      <link>https://www.kodeco.com/321799/moving-to-godot-v2-s2-e2</link>
+      <guid>https://www.kodeco.com/?p=321799</guid>
+      <dc:creator>Kodeco</dc:creator>
+      <pubDate>Tue, 12 Dec 2023 14:00:13 -0500</pubDate>
+      <description><![CDATA[<p></p>
+<p>Dru and Jennifer are joined by Eric Van de Kerckhove to talk about the indie gave developer shift from Unity to Godot as a game development and engine platform.</p>
+
+<p>[<a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">Subscribe in iTunes</a>] [<a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Listen in Spotify</a>] [<a href="https://www.kodeco.com/43749530-kodeco-podcast-moving-to-godot-podcast-v2-s2-e2">Watch on YouTube</a>] [<a href="https://www.kodeco.com/feed/podcast">RSS Feed</a>]</p>
+<p>Interested in sponsoring a podcast episode? Check out our <a href="https://offers.kodeco.com/advertise-with-kodeco">Advertise With Kodeco</a> page to find out how!</p>
+Show Notes
+#StandWithUkraine
+<ul><li><a href="https://www.npr.org/2022/02/25/1082992947/ukraine-support-help">Help Support Ukraine</a> – NPR</li>
+<li><a href="https://donate.unhcr.org/int/en/ukraine-emergency">UN Refugee Agency</a> – UNHCR</li>
+<li><a href="https://www.icrc.org/en/donate/ukraine">Ukraine Support</a> – Red Cross</li>
+<li><a href="https://www.rescue.org/">International Rescue Committee</a> – IRC</li>
+<li><a href="https://voices.org.ua/en/">Voices of Children</a></li>
+<li><a href="https://wck.org/">World Central Kitchen</a></li>
+</ul>
+Moving to Godot From Unity
+<ul><li><a href="https://www.kodeco.com/42418371-getting-started-with-godot-for-unity-developers">Getting Started With Godot for Unity Developers by Eric Van de Kerckhove</a></li>
+<li><a href="https://godotengine.org">Godot Game Engine</a></li>
+<li><a href="https://www.thegamecreators.com/product/dark-basic-pro-open-source">DARKBasic Professional, Now Open-Surce</a></li>
+<li><a href="https://gamemaker.io/en">GameMaker: Free 2D Game Engine</a></li>
+<li><a href="https://create.unity.com/">Unity</a></li>
+<li><a href="https://unity.com/how-to/learning-c-sharp-unity-beginners">Learn C# for Unity</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Microsoft_XNA">Remembering XNA</a></li>
+<li><a href="https://www.unrealengine.com/">Unreal Engine</a></li>
+<li><a href="https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_basics.html">GDScript reference</a></li>
+</ul>
+Contact Us
+<ul><li><a href="https://twitter.com/PodcastDru">Dru Freeman</a> on Twitter</li>
+<li><a href="https://twitter.com/SuzGupta">Susannah Skyer Gupta</a> on Twitter</li>
+<li><a href="https://twitter.com/BlackDragonBE">Eric Van de Kerckhove</a> on Twitter
+</li><li>
+</li><li><a href="mailto:podcast@teamkodeco.com">Email the Podcast Team</a></li>
+</ul>
+Where to Go From Here?
+<p>We hope you enjoyed this episode of our podcast. Be sure to <a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">subscribe in iTunes</a>, in <a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Spotify</a>, or on <a href="https://www.youtube.com/playlist?list=PL23Revp-82LJKOJBRnpwDIqJcSQ9fgsBP">YouTube</a> to get notified when the next episode comes out.</p>
+<p>We’d love to hear what you think about the podcast, and any suggestions on what you’d like to hear in future episodes. Feel free to drop a comment here, or email us anytime at <a href="mailto:podcast@teamkodeco.com">podcast@teamkodeco.com</a>.</p>
+<p>The post <a href="https://www.kodeco.com/321799/moving-to-godot-v2-s2-e2">Kodeco Podcast: Moving to Godot – Podcast V2, S2 E2</a> appeared first on <a href="https://www.kodeco.com">Ray Wenderlich</a>.</p>]]></description>
+      <content:encoded><![CDATA[<p></p>
+<p>Dru and Jennifer are joined by Eric Van de Kerckhove to talk about the indie gave developer shift from Unity to Godot as a game development and engine platform.<br /></p>
+
+<p>[<a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">Subscribe in iTunes</a>] [<a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Listen in Spotify</a>] [<a href="https://www.kodeco.com/43749530-kodeco-podcast-moving-to-godot-podcast-v2-s2-e2">Watch on YouTube</a>] [<a href="https://www.kodeco.com/feed/podcast">RSS Feed</a>]</p>
+<p>Interested in sponsoring a podcast episode? Check out our <a href="https://offers.kodeco.com/advertise-with-kodeco">Advertise With Kodeco</a> page to find out how!</p>
+Show Notes
+#StandWithUkraine
+<ul><li><a href="https://www.npr.org/2022/02/25/1082992947/ukraine-support-help">Help Support Ukraine</a> – NPR</li>
+<li><a href="https://donate.unhcr.org/int/en/ukraine-emergency">UN Refugee Agency</a> – UNHCR</li>
+<li><a href="https://www.icrc.org/en/donate/ukraine">Ukraine Support</a> – Red Cross</li>
+<li><a href="https://www.rescue.org/">International Rescue Committee</a> – IRC</li>
+<li><a href="https://voices.org.ua/en/">Voices of Children</a></li>
+<li><a href="https://wck.org/">World Central Kitchen</a></li>
+</ul>
+Moving to Godot From Unity
+<ul><li><a href="https://www.kodeco.com/42418371-getting-started-with-godot-for-unity-developers">Getting Started With Godot for Unity Developers by Eric Van de Kerckhove</a></li>
+<li><a href="https://godotengine.org">Godot Game Engine</a></li>
+<li><a href="https://www.thegamecreators.com/product/dark-basic-pro-open-source">DARKBasic Professional, Now Open-Surce</a></li>
+<li><a href="https://gamemaker.io/en">GameMaker: Free 2D Game Engine</a></li>
+<li><a href="https://create.unity.com/">Unity</a></li>
+<li><a href="https://unity.com/how-to/learning-c-sharp-unity-beginners">Learn C# for Unity</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Microsoft_XNA">Remembering XNA</a></li>
+<li><a href="https://www.unrealengine.com/">Unreal Engine</a></li>
+<li><a href="https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_basics.html">GDScript reference</a></li>
+</ul>
+Contact Us
+<ul><li><a href="https://twitter.com/PodcastDru">Dru Freeman</a> on Twitter</li>
+<li><a href="https://twitter.com/SuzGupta">Susannah Skyer Gupta</a> on Twitter</li>
+<li><a href="https://twitter.com/BlackDragonBE">Eric Van de Kerckhove</a> on Twitter
+</li><li>
+</li><li><a href="mailto:podcast@teamkodeco.com">Email the Podcast Team</a></li>
+</ul>
+Where to Go From Here?
+<p>We hope you enjoyed this episode of our podcast. Be sure to <a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">subscribe in iTunes</a>, in <a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Spotify</a>, or on <a href="https://www.youtube.com/playlist?list=PL23Revp-82LJKOJBRnpwDIqJcSQ9fgsBP">YouTube</a> to get notified when the next episode comes out.</p>
+<p>We’d love to hear what you think about the podcast, and any suggestions on what you’d like to hear in future episodes. Feel free to drop a comment here, or email us anytime at <a href="mailto:podcast@teamkodeco.com">podcast@teamkodeco.com</a>.</p>
+<p>The post <a href="https://www.kodeco.com/321799/moving-to-godot-v2-s2-e2">Kodeco Podcast: Moving to Godot – Podcast V2, S2 E2</a> appeared first on <a href="https://www.kodeco.com">Ray Wenderlich</a>.</p>]]></content:encoded>
+      <enclosure url="https://media.blubrry.com/raywenderlich/media.blubrry.com/raywenderlich/content.blubrry.com/raywenderlich/Kodeco_V2_S2_E2_Godot_m2.mp3" length="26279990" type="audio/mpeg" />
+      <itunes:duration>0:43:46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Kodeco</itunes:author>
+      <itunes:subtitle>Dru and Jennifer are joined by Eric Van de Kerckhove to talk about the indie gave developer shift from Unity to Godot as a game development and engine platform.</itunes:subtitle>
+      <itunes:summary>Dru and Jennifer are joined by Eric Van de Kerckhove to talk about the indie gave developer shift from Unity to Godot as a game development and engine platform.</itunes:summary>
+    </item>
+    <item>
+      <title>Kodeco Podcast: Let’s Talk Vision Pro – Podcast V2, S2 E1</title>
+      <link>https://www.kodeco.com/321686/lets-talk-vision-v2-s2-e1</link>
+      <guid>https://www.kodeco.com/?p=321686</guid>
+      <dc:creator>Kodeco</dc:creator>
+      <pubDate>Tue, 28 Nov 2023 15:00:27 -0500</pubDate>
+      <description><![CDATA[<p></p>
+<p>Friend of the show Tim Mitra joins us to talk about the new Vision Pro coming from Apple! And he’s got course materials too! Tim not only has 20 years of iOS experience, but he was recently invited to Apple’s Vision Pro Lab to try out the new tech. Find out what he thought about the Vision Pro and how you will be able to incorporate visionOS into your own apps in the near future.</p>
+
+<p>[<a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">Subscribe in iTunes</a>] [<a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Listen in Spotify</a>] [<a href="https://www.youtube.com/watch?v=zb6tklLTPQ0">Watch on YouTube</a>] [<a href="https://www.kodeco.com/feed/podcast">RSS Feed</a>]</p>
+<p>This episode is sponsored by the Kodeco Black Friday sale!</p>
+<p>Interested in sponsoring a podcast episode? Check out our <a href="https://offers.kodeco.com/advertise-with-kodeco">Advertise With Kodeco</a> page to find out how!</p>
+Show Notes
+#StandWithUkraine
+<ul><li><a href="https://www.npr.org/2022/02/25/1082992947/ukraine-support-help">Help Support Ukraine</a> – NPR</li>
+<li><a href="https://donate.unhcr.org/int/en/ukraine-emergency">UN Refugee Agency</a> – UNHCR</li>
+<li><a href="https://www.icrc.org/en/donate/ukraine">Ukraine Support</a> – Red Cross</li>
+<li><a href="https://www.rescue.org/">International Rescue Committee</a> – IRC</li>
+<li><a href="https://voices.org.ua/en/">Voices of Children</a></li>
+<li><a href="https://wck.org/">World Central Kitchen</a></li>
+</ul>
+Vision Pro and XR
+<ul><li><a href="https://developer.apple.com/visionos/">Apple’s landing page for all things visionOS</a></li>
+<li><a href="https://www.kodeco.com/ios/paths/introduction-to-visionos">Introduction to visionOS</a></li>
+<li><a href="https://www.kodeco.com/20591636-face-tracking-with-realitykit">Face Tracking with Reality Kit</a></li>
+<li><a href="https://www.kodeco.com/books/apple-augmented-reality-by-tutorials">Apple Augmented Reality by Tutorials</a></li>
+<li><a href="https://www.blender.org/">Blender (for making 3D objects)</a></li>
+<li><a href="https://www.kodeco.com/21459096-blender-tutorial-for-beginners-how-to-make-a-mushroom">Blender: How to Make a Mushroom</a></li>
+<li><a href="https://www.kodeco.com/3721-beginning-3d-modeling-with-blender/lessons/1">Beginning 3D Modeling With Blender</a></li>
+<li><a href="https://apps.apple.com/us/app/nomad-sculpt/id1519508653">Nomad Sculpt on iPad</a></li>
+<li><a href="https://www.tinkercad.com/">Tinkered</a></li>
+<li><a href="https://developer.apple.com/augmented-reality/quick-look/">Quick Look Gallery</a></li>
+<li><a href="https://developer.apple.com/documentation/visionos/designing-realitykit-content-with-reality-composer-pro">Designing RealityKit Content With Reality Composer Pro</a></li>
+</ul>
+Contact Us
+<ul><li><a href="https://twitter.com/PodcastDru">Dru Freeman</a> on Twitter</li>
+<li><a href="https://twitter.com/SuzGupta">Susannah Skyer Gupta</a> on Twitter</li>
+<li><a href="https://twitter.com/TimMitra">Tim Mitra</a> on Twitter
+</li><li>
+</li><li><a href="mailto:podcast@teamkodeco.com">Email the Podcast Team</a></li>
+</ul>
+Where to Go From Here?
+<p>We hope you enjoyed this episode of our podcast. Be sure to <a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">subscribe in iTunes</a>, on <a href="https://www.youtube.com/playlist?list=PL23Revp-82LJKOJBRnpwDIqJcSQ9fgsBP">YouTube</a>, or in <a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Spotify</a> to get notified when the next episode comes out.</p>
+<p>We’d love to hear what you think about the podcast, and any suggestions on what you’d like to hear in future episodes. Feel free to drop a comment here, or email us anytime at <a href="mailto:podcast@teamkodeco.com">podcast@teamkodeco.com</a>.</p>
+<p>The post <a href="https://www.kodeco.com/321686/lets-talk-vision-v2-s2-e1">Kodeco Podcast: Let’s Talk Vision Pro – Podcast V2, S2 E1</a> appeared first on <a href="https://www.kodeco.com">Ray Wenderlich</a>.</p>]]></description>
+      <content:encoded><![CDATA[<p></p>
+<p>Friend of the show Tim Mitra joins us to talk about the new Vision Pro coming from Apple! And he’s got course materials too! Tim not only has 20 years of iOS experience, but he was recently invited to Apple’s Vision Pro Lab to try out the new tech. Find out what he thought about the Vision Pro and how you will be able to incorporate visionOS into your own apps in the near future.<br /></p>
+
+<p>[<a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">Subscribe in iTunes</a>] [<a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Listen in Spotify</a>] [<a href="https://www.youtube.com/watch?v=zb6tklLTPQ0">Watch on YouTube</a>] [<a href="https://www.kodeco.com/feed/podcast">RSS Feed</a>]</p>
+<p>This episode is sponsored by the Kodeco Black Friday sale!</p>
+<p>Interested in sponsoring a podcast episode? Check out our <a href="https://offers.kodeco.com/advertise-with-kodeco">Advertise With Kodeco</a> page to find out how!</p>
+Show Notes
+#StandWithUkraine
+<ul><li><a href="https://www.npr.org/2022/02/25/1082992947/ukraine-support-help">Help Support Ukraine</a> – NPR</li>
+<li><a href="https://donate.unhcr.org/int/en/ukraine-emergency">UN Refugee Agency</a> – UNHCR</li>
+<li><a href="https://www.icrc.org/en/donate/ukraine">Ukraine Support</a> – Red Cross</li>
+<li><a href="https://www.rescue.org/">International Rescue Committee</a> – IRC</li>
+<li><a href="https://voices.org.ua/en/">Voices of Children</a></li>
+<li><a href="https://wck.org/">World Central Kitchen</a></li>
+</ul>
+Vision Pro and XR
+<ul><li><a href="https://developer.apple.com/visionos/">Apple’s landing page for all things visionOS</a></li>
+<li><a href="https://www.kodeco.com/ios/paths/introduction-to-visionos">Introduction to visionOS</a></li>
+<li><a href="https://www.kodeco.com/20591636-face-tracking-with-realitykit">Face Tracking with Reality Kit</a></li>
+<li><a href="https://www.kodeco.com/books/apple-augmented-reality-by-tutorials">Apple Augmented Reality by Tutorials</a></li>
+<li><a href="https://www.blender.org/">Blender (for making 3D objects)</a></li>
+<li><a href="https://www.kodeco.com/21459096-blender-tutorial-for-beginners-how-to-make-a-mushroom">Blender: How to Make a Mushroom</a></li>
+<li><a href="https://www.kodeco.com/3721-beginning-3d-modeling-with-blender/lessons/1">Beginning 3D Modeling With Blender</a></li>
+<li><a href="https://apps.apple.com/us/app/nomad-sculpt/id1519508653">Nomad Sculpt on iPad</a></li>
+<li><a href="https://www.tinkercad.com/">Tinkered</a></li>
+<li><a href="https://developer.apple.com/augmented-reality/quick-look/">Quick Look Gallery</a></li>
+<li><a href="https://developer.apple.com/documentation/visionos/designing-realitykit-content-with-reality-composer-pro">Designing RealityKit Content With Reality Composer Pro</a></li>
+</ul>
+Contact Us
+<ul><li><a href="https://twitter.com/PodcastDru">Dru Freeman</a> on Twitter</li>
+<li><a href="https://twitter.com/SuzGupta">Susannah Skyer Gupta</a> on Twitter</li>
+<li><a href="https://twitter.com/TimMitra">Tim Mitra</a> on Twitter
+</li><li>
+</li><li><a href="mailto:podcast@teamkodeco.com">Email the Podcast Team</a></li>
+</ul>
+Where to Go From Here?
+<p>We hope you enjoyed this episode of our podcast. Be sure to <a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">subscribe in iTunes</a>, on <a href="https://www.youtube.com/playlist?list=PL23Revp-82LJKOJBRnpwDIqJcSQ9fgsBP">YouTube</a>, or in <a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Spotify</a> to get notified when the next episode comes out.</p>
+<p>We’d love to hear what you think about the podcast, and any suggestions on what you’d like to hear in future episodes. Feel free to drop a comment here, or email us anytime at <a href="mailto:podcast@teamkodeco.com">podcast@teamkodeco.com</a>.</p>
+<p>The post <a href="https://www.kodeco.com/321686/lets-talk-vision-v2-s2-e1">Kodeco Podcast: Let’s Talk Vision Pro – Podcast V2, S2 E1</a> appeared first on <a href="https://www.kodeco.com">Ray Wenderlich</a>.</p>]]></content:encoded>
+      <enclosure url="https://media.blubrry.com/raywenderlich/media.blubrry.com/raywenderlich/content.blubrry.com/raywenderlich/Kodeco_V2S2E1M2-VisionOS.mp3" length="26599084" type="audio/mpeg" />
+      <itunes:duration>0:44:18</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Kodeco</itunes:author>
+      <itunes:subtitle>Friend of the show Tim Mitra joins us to talk about the new Vision Pro coming from Apple! And he's got course materials too!</itunes:subtitle>
+      <itunes:summary>Friend of the show Tim Mitra joins us to talk about the new Vision Pro coming from Apple! And he's got course materials too!</itunes:summary>
+    </item>
+    <item>
+      <title>Kodeco Podcast: Meet the Show – Podcast V2, S2 E0</title>
+      <link>https://www.kodeco.com/321680/meet-the-show-v2-s2-e0</link>
+      <guid>https://www.kodeco.com/?p=321680</guid>
+      <dc:creator>Kodeco</dc:creator>
+      <pubDate>Thu, 23 Nov 2023 15:00:14 -0500</pubDate>
+      <description><![CDATA[<p></p>
+<p>Welcome to the new season for the Kodeco Podcast! In this episode, Dru and Suz fill you in on some of the wonderful changes going on. We also welcome back Jenn Bailey as a second episode co-host!</p>
+
+<p>[<a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">Subscribe in iTunes</a>] [<a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Listen in Spotify</a>] [<a href="https://youtu.be/rccCTGRG1z0?si=NPhjDXfdIZgi3JVA">Watch on YouTube</a>] [<a href="https://www.raywenderlich.com/feed/podcast">RSS Feed</a>]</p>
+<p>Interested in sponsoring a podcast episode? Check out our <a href="https://offers.kodeco.com/advertise-with-kodeco">Advertise With Kodeco</a> page to find out how!</p>
+Show Notes
+#StandWithUkraine
+<ul><li><a href="https://www.npr.org/2022/02/25/1082992947/ukraine-support-help">Help Support Ukraine</a> – NPR</li>
+<li><a href="https://donate.unhcr.org/int/en/ukraine-emergency">UN Refugee Agency</a> – UNHCR</li>
+<li><a href="https://www.icrc.org/en/donate/ukraine">Ukraine Support</a> – Red Cross</li>
+<li><a href="https://www.rescue.org/">International Rescue Committee</a> – IRC</li>
+<li><a href="https://voices.org.ua/en/">Voices of Children</a></li>
+<li><a href="https://wck.org/">World Central Kitchen</a></li>
+</ul>
+About the Show
+<ul><li>Learn to make apps for your Apple Watch with <a href="https://www.kodeco.com/books/watchos-with-swiftui-by-tutorials/">watchOS With SwiftUI by Tutorials</a>.</li>
+<li>Grab some laser-engraved concurrency earrings or other excellent programming-related crafts <a href="https://www.kodeco.com/u/designatednerd">@DesignatedNerd</a>‘s <a href="https://www.etsy.com/shop/DesignatedNerd">Etsy store</a>.</li>
+<li>Learn about <a href="https://scratch.mit.edu/">Scratch</a> and then level up to Unity with the new <a href="https://www.kodeco.com/books/unity-apprentice">Unity Apprentice</a> book.</li>
+</ul>
+Contact Us
+<ul><li><a href="https://twitter.com/PodcastDru">Dru Freeman</a> on Twitter</li>
+<li><a href="https://twitter.com/SuzGupta">Susannah Skyer Gupta</a> on Twitter</li>
+<li><a href="https://twitter.com/JennDotCodes">Jennifer Bailey</a> on Twitter
+</li><li>
+</li><li><a href="mailto:podcast@teamkodeco.com">Email the Podcast Team</a></li>
+</ul>
+Where to Go From Here?
+<p>We hope you enjoyed this episode of our podcast. Be sure to <a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">subscribe in iTunes</a>, <a href="https://www.youtube.com/playlist?list=PL23Revp-82LJKOJBRnpwDIqJcSQ9fgsBP">YouTube</a>, or <a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Spotify</a> to get notified when the next episode comes out.</p>
+<p>We’d love to hear what you think about the podcast, and any suggestions on what you’d like to hear in future episodes. Feel free to drop a comment here, or email us anytime at <a href="mailto:podcast@teamkodeco.com">podcast@teamkodeco.com</a>.</p>
+<p>The post <a href="https://www.kodeco.com/321680/meet-the-show-v2-s2-e0">Kodeco Podcast: Meet the Show – Podcast V2, S2 E0</a> appeared first on <a href="https://www.kodeco.com">Ray Wenderlich</a>.</p>]]></description>
+      <content:encoded><![CDATA[<p></p>
+<p>Welcome to the new season for the Kodeco Podcast! In this episode, Dru and Suz fill you in on some of the wonderful changes going on. We also welcome back Jenn Bailey as a second episode co-host!<br /></p>
+
+<p>[<a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">Subscribe in iTunes</a>] [<a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Listen in Spotify</a>] [<a href="https://youtu.be/rccCTGRG1z0?si=NPhjDXfdIZgi3JVA">Watch on YouTube</a>] [<a href="https://www.raywenderlich.com/feed/podcast">RSS Feed</a>]</p>
+<p>Interested in sponsoring a podcast episode? Check out our <a href="https://offers.kodeco.com/advertise-with-kodeco">Advertise With Kodeco</a> page to find out how!</p>
+Show Notes
+#StandWithUkraine
+<ul><li><a href="https://www.npr.org/2022/02/25/1082992947/ukraine-support-help">Help Support Ukraine</a> – NPR</li>
+<li><a href="https://donate.unhcr.org/int/en/ukraine-emergency">UN Refugee Agency</a> – UNHCR</li>
+<li><a href="https://www.icrc.org/en/donate/ukraine">Ukraine Support</a> – Red Cross</li>
+<li><a href="https://www.rescue.org/">International Rescue Committee</a> – IRC</li>
+<li><a href="https://voices.org.ua/en/">Voices of Children</a></li>
+<li><a href="https://wck.org/">World Central Kitchen</a></li>
+</ul>
+About the Show
+<ul><li>Learn to make apps for your Apple Watch with <a href="https://www.kodeco.com/books/watchos-with-swiftui-by-tutorials/">watchOS With SwiftUI by Tutorials</a>.</li>
+<li>Grab some laser-engraved concurrency earrings or other excellent programming-related crafts <a href="https://www.kodeco.com/u/designatednerd">@DesignatedNerd</a>‘s <a href="https://www.etsy.com/shop/DesignatedNerd">Etsy store</a>.</li>
+<li>Learn about <a href="https://scratch.mit.edu/">Scratch</a> and then level up to Unity with the new <a href="https://www.kodeco.com/books/unity-apprentice">Unity Apprentice</a> book.</li>
+</ul>
+Contact Us
+<ul><li><a href="https://twitter.com/PodcastDru">Dru Freeman</a> on Twitter</li>
+<li><a href="https://twitter.com/SuzGupta">Susannah Skyer Gupta</a> on Twitter</li>
+<li><a href="https://twitter.com/JennDotCodes">Jennifer Bailey</a> on Twitter
+</li><li>
+</li><li><a href="mailto:podcast@teamkodeco.com">Email the Podcast Team</a></li>
+</ul>
+Where to Go From Here?
+<p>We hope you enjoyed this episode of our podcast. Be sure to <a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">subscribe in iTunes</a>, <a href="https://www.youtube.com/playlist?list=PL23Revp-82LJKOJBRnpwDIqJcSQ9fgsBP">YouTube</a>, or <a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Spotify</a> to get notified when the next episode comes out.</p>
+<p>We’d love to hear what you think about the podcast, and any suggestions on what you’d like to hear in future episodes. Feel free to drop a comment here, or email us anytime at <a href="mailto:podcast@teamkodeco.com">podcast@teamkodeco.com</a>.</p>
+<p>The post <a href="https://www.kodeco.com/321680/meet-the-show-v2-s2-e0">Kodeco Podcast: Meet the Show – Podcast V2, S2 E0</a> appeared first on <a href="https://www.kodeco.com">Ray Wenderlich</a>.</p>]]></content:encoded>
+      <enclosure url="https://media.blubrry.com/raywenderlich/media.blubrry.com/raywenderlich/content.blubrry.com/raywenderlich/Kodeco_S2_E0_Meet_the_Host.mp3" length="9818226" type="audio/mpeg" />
+      <itunes:duration>0:16:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Kodeco</itunes:author>
+      <itunes:subtitle>Welcome to the new season for the Kodeco Podcast! In this episode, Dru and Suz fill you in on some of the wonderful changes going on. We also welcome back Jenn Bailey as a second episode co-host!</itunes:subtitle>
+      <itunes:summary>Welcome to the new season for the Kodeco Podcast! In this episode, Dru and Suz fill you in on some of the wonderful changes going on. We also welcome back Jenn Bailey as a second episode co-host!</itunes:summary>
+    </item>
+    <item>
+      <title>Kodeco Podcast: Mark Powell and Josh Steele- Swift Data and Widgets – Podcast Vol2, S1 E13</title>
+      <link>https://www.kodeco.com/320321/swift-data-widgets-v2-s1-e13</link>
+      <guid>https://www.kodeco.com/?p=320321</guid>
+      <dc:creator>Kodeco</dc:creator>
+      <pubDate>Thu, 13 Jul 2023 14:12:53 -0400</pubDate>
+      <description><![CDATA[<p>In this extended episode: Dru returns from the Corona-virus and he and Suz talk about some new WWDC technologies. Josh Steele talks about Swift Data and Mark Powell talks about all the changes to Widgets.</p>
+
+<p>[<a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">Subscribe on Apple Podcasts</a>] [<a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Listen in Spotify</a>] [<a href="https://www.raywenderlich.com/feed/podcast">RSS Feed</a>]</p>
+<p>Interested in sponsoring a podcast episode? Email <a href="mailto:advertise@kodeco.com">here</a> to find out how!</p>
+<p>This episode’s sponsor: <a href="https://www.split.io/kodeco/">Split.io</a></p>
+Show Notes
+#StandWithUkraine
+<ul><li><a href="https://www.npr.org/2022/02/25/1082992947/ukraine-support-help">Help Support Ukraine</a> – NPR</li>
+<li><a href="https://donate.unhcr.org/int/en/ukraine-emergency">UN Refugee Agency</a> – UNHCR</li>
+<li><a href="https://www.icrc.org/en/donate/ukraine">Ukraine Support</a> – Red Cross</li>
+<li><a href="https://www.rescue.org/">International Rescue Committee</a> – IRC</li>
+<li><a href="https://voices.org.ua/en/">Voices of Children</a></li>
+<li><a href="https://wck.org/">World Central Kitchen</a></li>
+</ul>
+Swift Data and Widgets
+<ul><li><a href="https://www.kodeco.com/40504096-swiftdata-simplifying-persistence-in-ios-apps">SwiftData: Simplifying Persistence in iOS Apps</a> – Josh Steele’s recent article on getting started with SwiftData, which links to the WWDC SwiftData videos.</li>
+<li><a href="https://www.wwdcnotes.com/notes/wwdc23/10027/">WWDCNotes for Bring Widgets to New Places</a> – Community-authored notes that link to the WWDC23 video.</li>
+<li><a href="https://www.wwdcnotes.com/notes/wwdc23/10028/">WWDCNotes for Bring Widgets to Life</a> – Community-authored notes that link to the WWDC23 video.</li>
+</ul>
+Contact Us
+<ul><li><a href="https://twitter.com/PodcastDru">Dru Freeman</a> on Twitter</li>
+<li><a href="https://twitter.com/SuzGupta">Susannah Skyer Gupta</a> on Twitter</li>
+<li> “@drmarkpowell@iosdev.space” – Mark Powell on Mastodon</li>
+<li><a href="https://twitter.com/HoCoCoder">Josh Steele</a> on Twitter</li>
+<li><a href="mailto:podcast@teamkodeco.com">Email the Podcast Team</a></li>
+</ul>
+Where To Go From Here?
+<p>We hope you enjoyed this episode of our podcast. Be sure to <a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">subscribe on Apple Podcasts</a> or in <a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Spotify</a> to get notified when the next episode comes out.</p>
+Tell Us What You Think!
+<p>We’d love to hear what you think about the podcast, and any suggestions on what you’d like to hear in future episodes. Feel free to drop a comment here, or email us anytime at <a href="mailto:podcast@teamkodeco.com">podcast@teamkodeco.com</a>.</p>
+<p>You can also take our <a href="https://surveys.blubrry.com/raywenderlich">PODCAST SURVEY</a> and give us feedback.</p>
+<p>The post <a href="https://www.kodeco.com/320321/swift-data-widgets-v2-s1-e13">Kodeco Podcast: Mark Powell and Josh Steele- Swift Data and Widgets – Podcast Vol2, S1 E13</a> appeared first on <a href="https://www.kodeco.com">Ray Wenderlich</a>.</p>]]></description>
+      <content:encoded><![CDATA[<p>In this <strong>extended</strong> episode: Dru returns from the Corona-virus and he and Suz talk about some new WWDC technologies. Josh Steele talks about Swift Data and Mark Powell talks about all the changes to Widgets.<br /></p>
+
+<p>[<a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">Subscribe on Apple Podcasts</a>] [<a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Listen in Spotify</a>] [<a href="https://www.raywenderlich.com/feed/podcast">RSS Feed</a>]</p>
+<p>Interested in sponsoring a podcast episode? Email <a href="mailto:advertise@kodeco.com">here</a> to find out how!</p>
+<p>This episode’s sponsor: <a href="https://www.split.io/kodeco/">Split.io</a></p>
+Show Notes
+#StandWithUkraine
+<ul><li><a href="https://www.npr.org/2022/02/25/1082992947/ukraine-support-help">Help Support Ukraine</a> – NPR</li>
+<li><a href="https://donate.unhcr.org/int/en/ukraine-emergency">UN Refugee Agency</a> – UNHCR</li>
+<li><a href="https://www.icrc.org/en/donate/ukraine">Ukraine Support</a> – Red Cross</li>
+<li><a href="https://www.rescue.org/">International Rescue Committee</a> – IRC</li>
+<li><a href="https://voices.org.ua/en/">Voices of Children</a></li>
+<li><a href="https://wck.org/">World Central Kitchen</a></li>
+</ul>
+Swift Data and Widgets
+<ul><li><a href="https://www.kodeco.com/40504096-swiftdata-simplifying-persistence-in-ios-apps">SwiftData: Simplifying Persistence in iOS Apps</a> – Josh Steele’s recent article on getting started with SwiftData, which links to the WWDC SwiftData videos.</li>
+<li><a href="https://www.wwdcnotes.com/notes/wwdc23/10027/">WWDCNotes for Bring Widgets to New Places</a> – Community-authored notes that link to the WWDC23 video.</li>
+<li><a href="https://www.wwdcnotes.com/notes/wwdc23/10028/">WWDCNotes for Bring Widgets to Life</a> – Community-authored notes that link to the WWDC23 video.</li>
+</ul>
+Contact Us
+<ul><li><a href="https://twitter.com/PodcastDru">Dru Freeman</a> on Twitter</li>
+<li><a href="https://twitter.com/SuzGupta">Susannah Skyer Gupta</a> on Twitter</li>
+<li> “@drmarkpowell@iosdev.space” – Mark Powell on Mastodon</li>
+<li><a href="https://twitter.com/HoCoCoder">Josh Steele</a> on Twitter</li>
+<li><a href="mailto:podcast@teamkodeco.com">Email the Podcast Team</a></li>
+</ul>
+Where To Go From Here?
+<p>We hope you enjoyed this episode of our podcast. Be sure to <a href="https://itunes.apple.com/us/podcast/raywenderlich.com-podcast/id773910890">subscribe on Apple Podcasts</a> or in <a href="https://open.spotify.com/show/7FoclmfzgcWDDMSwpNurUi">Spotify</a> to get notified when the next episode comes out.</p>
+Tell Us What You Think!
+<p>We’d love to hear what you think about the podcast, and any suggestions on what you’d like to hear in future episodes. Feel free to drop a comment here, or email us anytime at <a href="mailto:podcast@teamkodeco.com">podcast@teamkodeco.com</a>.</p>
+<p>You can also take our <a href="https://surveys.blubrry.com/raywenderlich">PODCAST SURVEY</a> and give us feedback.</p>
+<p>The post <a href="https://www.kodeco.com/320321/swift-data-widgets-v2-s1-e13">Kodeco Podcast: Mark Powell and Josh Steele- Swift Data and Widgets – Podcast Vol2, S1 E13</a> appeared first on <a href="https://www.kodeco.com">Ray Wenderlich</a>.</p>]]></content:encoded>
+      <enclosure url="https://media.blubrry.com/raywenderlich/media.blubrry.com/raywenderlich/content.blubrry.com/raywenderlich/V2S1E13-MarkAndJosh.mp3" length="39967118" type="audio/mpeg" />
+      <itunes:duration>1:06:37</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Kodeco</itunes:author>
+      <itunes:subtitle>In this extended episode: Dru returns from the Corona-virus and he and Suz talk about some new WWDC technologies. Josh Steele talks about Swift Data and Markl Powell talks about all the changes to Widgets.</itunes:subtitle>
+      <itunes:summary>In this extended episode: Dru returns from the Corona-virus and he and Suz talk about some new WWDC technologies. Josh Steele talks about Swift Data and Markl Powell talks about all the changes to Widgets.</itunes:summary>
+    </item>
+  </channel>
+</rss>
